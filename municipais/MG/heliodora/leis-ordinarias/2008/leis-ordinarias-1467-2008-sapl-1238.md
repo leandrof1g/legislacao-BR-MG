@@ -1,0 +1,66 @@
+---
+titulo: "Lei Ordinária nº 1467, de 30/12/2008"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "1467"
+data: "2008-12-30"
+ementa: "DISPÕE SOBRE A ABERTURA DE CRÉDITO SUPLEMENTAR E DÁ OUTRAS PROVIDÊNCIAS."
+municipio: "Heliodora"
+uf: "MG"
+codigo_ibge: "3129202"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.heliodora.mg.leg.br/norma/1238"
+fonte_texto: "https://sapl.heliodora.mg.leg.br/media/sapl/public/normajuridica/2008/1238/1238_texto_integral.pdf"
+sha256_fonte: "64737453b9cb9c5e55b7a0d4ffde95a5dd35c8714b13e3b2a9999dd3a3e20869"
+baixado_em: "2026-11-28"
+---
+
+# Lei Ordinária nº 1467, de 30/12/2008
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+PREFEITURA MUNICIPANDE HELODORA Estero colllias Coxis
+
+LEINº 1.467 DE 30 DE DEZEMBRO DE 2008
+
+OUTRAS PROVIDÊNCIAS”
+
+“DISPÕE SOBRE A ABERTURA DE CRÉDITO SUPLEMENTAR E DÁ
+
+A Câmara Municipal de Heliodora, Estado de Minas Gerais, por seus representantes, aprova e o chefe do Executivo
+
+sanciona e promulga a seguinte lei:
+
+**Art. 1º** - Fica o Prefeito Municipal autorizado a efetuar a abertura de Crédito Suplementar no
+
+Orçamento do corrente exercício, à seguinte dotação:
+
+UNID. FICHA CONTA
+
+DESCRIÇÃO
+
+VALOR
+
+0209 0181 319011 VENCIMENTOS E VANTAGENS FIXAS — P.CIVIL
+
+35.027,48
+
+**Art. 2º** - Para dar atendimento ao Crédito Suplementar em evidência, fica cancelada igual quantia da
+
+seguinte dotação do orçamento vigente:
+
+UNID. FICHA CONTA DESCRIÇÃO VALOR 0202 0013 339039 | OUTROS SERVIÇOS DE TERCEIROS - P.JURÍDICA 1.091,33 0202 0021 339030 | MATERIAL DE CONSUMO: ............................ 2.132,38 0202 0023 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 3.339,34 0204 0049 339035 | SERVIÇOS DE CONSULTORIA: ..................n nn 1.290,60 0204 0050 339039 | OUTROS SERVIÇOS DE TERCEIROS - P. JURÍDICA 20,41 0205 0071 339039 | OUTROS SERVIÇOS DE TERCEIROS - P.JURÍDICA 10,00 0205 0074 339039 | OUTROS SERVIÇOS DE TERCEIROS —P.JURÍDICA 152,431 0205 |- 0087 339030 | MATERIAL DE CONSUMO:.................... se 64,90 0205 0088 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 884,44 0206 0098 339030 | MATERIAL DE CONSUMO... 620,00 0206 0099 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 2.140,65 0206 0105 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 32,07 0207 0117 339039 | OUTROS SERVIÇOS DE TERCEIROS -— P.JURÍDICA 2.067,13 0207 0125 3190 16 | OUTRAS DESPESAS VARIÁVEIS — P. CIVIL: ............. 925,77 0207 0128 33 9039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 98,82 0207 0133 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 5,60 0208 0139 339036 | OUTROS SERVIÇOS DE TERCEIROS — P.FÍSICA: 666,00 0209 0152 339039 | OUTROS SERVIÇOS DE TERCEIROS - P.JURÍDICA 549,07 0209 0171 339039 | OUTROS SERVIÇOS DE TERCEIROS - P.JURÍDICA 382,22 0209 0173 319011 | VENCIMENTOS E VANTAGENS FIXAS — P.CIVIL: .... 3.788,22 0209 0176 339036 | OUTROS SERVIÇOS DE TERCEIROS — P. FÍSICA: 7.960,00 0209 0203 339030 | MATERIAL DE CONSUMO: .................... o 209,10 0210 0219 312013 | OBRIGAÇÕES PATRONAIS: ................. inner 3.825,71 0210 0226 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 351,48 0210 0234 339030 | MATERIAL DE CONSUMO: ..................eireesenneees 32,78 0210 0236 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 31,93 0210 0248 339039 | OUTROS SERVIÇOS DE TERCEIROS — P.JURÍDICA 126,20 0212 0285 332047 | OBRIGAÇÕES TRIBUTÁRIAS E CONTRIBUTIVAS 886,17 0212 0288 339039 | OUTROS SERVIÇOS DE TERCEIROS - P.JURÍDICA 1.342,73 TOTAL 35.027,48
+
+15SG SEIENES PCDS BEE CERTO ALILIEIADEE) CEPALEL O CE ETALCAOL PENELA AIES
+
+E RETEITORAMUNICIPADE HELIODORA Esteço Colinas Coseis
+
+Art 3º - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.
+
+MANDO, PORTANTO, A QUEM O CONHECIMENTO E EXECUÇÃO DESTA LEI PERTENCER, QUE A CUMPRA E A = FAÇA CUMPRIR TÃO INTEIRAMENTE COMO NELA SE CONTÉM.
+
+- Prefeitura Municipal de Heliodora, Estado de Minas Gerais, 30 (trinta) de dezembro de 2008.
+
+Luiz Rol e Souza Prefeito Municipal.
+
+. SS ERENÇO ES Lop O PES + Couão ALESEVEE) CEPALEL o CE ERLEELDL ENCECRSADES

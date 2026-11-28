@@ -1,0 +1,48 @@
+---
+titulo: "Lei Ordinária nº 920, de 10/07/1996"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "920"
+data: "1996-07-10"
+ementa: "ACRESCENTA ALÍNEA C AO PARÁGRAFO 1º DO ARTIGO 3º DA LEI Nº 867 DE 17/05/1.994."
+municipio: "Heliodora"
+uf: "MG"
+codigo_ibge: "3129202"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.heliodora.mg.leg.br/norma/855"
+fonte_texto: "https://sapl.heliodora.mg.leg.br/media/sapl/public/normajuridica/1996/855/855_texto_integral.pdf"
+sha256_fonte: "2a7d96a96a724df725ff1cc4726609885122504cf6d3581efe36e526fb630ed4"
+baixado_em: "2026-11-28"
+---
+
+# Lei Ordinária nº 920, de 10/07/1996
+
+PREFEITURA MUNICIPAL DE HELIODORA ESTADO DE MINAS GERAIS - CGC/MF. Nº 18.712133/0001-56
+
+Lei nº 920 de 10 de julho de 1996
+
+“ACRESCENTA ALÍNEA C AO PARÁGRAFO 1º DO ARTIGO 3º DA LEI Nº 867 DE 17/05/1.994.”
+
+A CÂMARA MUNICIPAL DE HELIODORA, ESTADO DE MINAS GERAIS, APROVA E O CHEFE DO EXECUTIVO SANCIONA E PROMULGA A SEGUINTE LEI:
+
+ARTIGO PRIMEIRO FICA ACRESCIDA A SEGUINTE ALÍNEA C, AO PARÁGRAFO 1 º DO ARTIGO 3º DA LEI 867, 17 DE MAIO DE 1994:
+
+Art. 3º) . . . . . . . .
+
+**§ 1º** - . . . . . . .
+
+a) . . . . . . . .
+
+b) . . . . . . . .
+
+c) A CONTRATAÇÃO REFERIR - SE AO CARGO DE PROFESSOR, CASO EM QUE SE ESTENDERÁ AO PRAZO MÁXIMO DE UM ANO LETIVO .
+
+ARTIGO SEGUNDO - REVOGADAS AS DISPOSIÇÕES EM CONTRÁRIO, ESTA LEI ENTRA EM VIGOR NA DATA DE SUA PUBLICAÇÃO.
+
+MANDO, PORTANTO, A QUEM O CONHECIMENTO E EXECUÇÃO DESTA LEI PERTENCER, QUE A CUMPRA E A FAÇA CUMPRIR TÃO E INTEIRAMENTE COMO NELA SE CONTÉM.
+
+HELIODORA, ESTADO DE MINAS GERAIS, EM 10 DE JULHO DE 1996.
+
+JOSÉ DAMASCENO FERREIRA PREFEITO MUNICIPAL
+
+Av. Alvarenga Peixoto, nº 336 - Telefax (035) 457- 1261/1262 -CEP. 37.484-000 Heliodora - Estado de Minas Gerais.

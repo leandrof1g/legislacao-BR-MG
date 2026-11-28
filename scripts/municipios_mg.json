@@ -254,7 +254,7 @@
    "sapl_manual": false
   },
   "3111507": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Campos Altos",
    "normas_na_fonte": 3318,
    "pasta": "campos-altos",
