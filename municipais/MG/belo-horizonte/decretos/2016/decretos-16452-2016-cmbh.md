@@ -12,10 +12,10 @@ codigo_ibge: "3106200"
 id_norma: "2c907f7657e80a8d0157fb363df5001a"
 versao_texto: "atualizada (CMBH)"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16452/2016"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769d91c139019dba78fe2400ff"
-id_documento: "2c907f769d91c139019dba78fe2400ff"
-sha256_fonte: "79ebe1350c3105cecb8b109c1095a971cf0fab8a60586f6c6d11e28a89e44624"
-baixado_em: "2026-10-23"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1821db064025d"
+id_documento: "2c907f76a10b73fb01a1821db064025d"
+sha256_fonte: "97bee0c56df324852f44adb82db9646396f3a37489f7812bbf044e488206a9cd"
+baixado_em: "2026-11-29"
 ---
 
 # Decreto nº 16452/2016
@@ -182,7 +182,15 @@ f) um membro da Secretaria Municipal de Política Urbana;
 
 Alínea “f” com redação dada pelo Decreto nº 16.886, de 10/4/2018 (Art. 5º)
 
+f) 01 (um) membro da Secretaria Municipal de Desenvolvimento Urbano;
+
+Alínea “f” com redação dada pelo Decreto nº 19.805, de 27/10/2026 (Art. 1º)
+
 g) 01 (um) membro da Secretaria Municipal de Esporte e Lazer;
+
+g) 01 (um) membro da Secretaria Municipal de Esportes e Lazer;
+
+Alínea “g” com redação dada pelo Decreto nº 19.805, de 27/10/2026 (Art. 1º)
 
 h) 01 (um) membro da Empresa Municipal de Turismo de Belo Horizonte S.A. - BELOTUR;
 
@@ -199,6 +207,10 @@ Alínea “j” com redação dada pelo Decreto nº 17.039, de 21/12/2018 (Art. 
 j) 01 (um) membro da Secretaria Municipal de Relações Institucionais;
 
 Alínea “j” com redação dada pelo Decreto nº 19.565, de 22/4/2026 (Art. 1º)
+
+j) 01 (um) membro da Secretaria Municipal de Desenvolvimento Econômico e Trabalho;
+
+Alínea “j” com redação dada pelo Decreto nº 19.805, de 27/10/2026 (Art. 1º)
 
 k) 01 (um) membro da Secretaria Municipal de Segurança Alimentar e Nutricional;
 
