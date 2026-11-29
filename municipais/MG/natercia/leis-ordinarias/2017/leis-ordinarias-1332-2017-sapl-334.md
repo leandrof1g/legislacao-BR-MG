@@ -1,0 +1,174 @@
+---
+titulo: "Lei Ordinária nº 1332, de 07/12/2017"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "1332"
+data: "2017-12-07"
+ementa: "\"Altera a Lei Municipal nº 1.323, de 30 de Junho de 2017 que dispõe sobre as diretrizes para elaboração da proposta orçamentária para o exercício financeiro de 2018 e dá outras providências.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/334"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/2017/334/lei_1332-2017.pdf"
+sha256_fonte: "faaaa66d77d5e0b32fdcfcf6051ca033c802b5032e866948de80b63e3146b4dc"
+baixado_em: "2026-11-29"
+---
+
+# Lei Ordinária nº 1332, de 07/12/2017
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+PREFEITURA MUNICIPAL DE NATÉRCIA ESTADO DE MINAS GERAIS
+
+LEI Nº 1332/2017
+
+Altera a Lei Municipal n.º 1.323, de 30 de Junho de 2017 que dispõe sobre as diretrizes para elaboração da proposta orçamentária para o exercício
+
+financeiro de 2018 e dá outras providências.
+
+A Câmara Municipal de Natércia, Estado de Minas Gerais aprovou, e eu
+
+Prefeito Municipal sanciono a seguinte Lei:
+
+**Art. 1º** - Fica autorizada a alteração dos Anexos, da Lei Municipal 1.323 de 30
+
+de Junho de 2017, Lei de Diretrizes Orçamentárias para o exercício de 2018.
+
+**Art. 2º** - As demais legislações orçamentárias municipais, especialmente a Lei
+
+Orçamentária Anual de 2018, quando necessário, deverão ser compatibilizadas com esta Lei.
+
+**Art. 3º** - Esta Lei entrará em vigor a partir da data de sua publicação,
+
+revogadas as disposições em contrário.
+
+Natércia, 07 de Dezembro de 2017.
+
+PREFEITO MUNICIP
+
+CERTIFICO para os cievidos fins, que em conformidade. com o Art. 91 da Lei Orgânica Municipal, o (a) x 214 foi publicado no átrio da Prefeitura Municipal de Natércia
+
+emQd (12.1 J3. Por ser expressão da verdade, firmo o
+
+presente. Natércia)3/ 42/39. ual og
+
+Praça Prefeito Justino Lisboa Carneiro, 100 - CNP): 17.935.412/0001-16 - Natércia - MG TELEFAX: (35) 3456-1238 - CEP: 37524-000
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTIDIA pEDMELENITA LOPES FERNANDES GONÇALVES
+
+DEMONSTRATIVO 1 - METAS ANUAIS
+
+AMF - Demonstrativo 1 (LRF, art. 4,81) Valores em R$1,00 2018 2019 2020 ESPECIFICAÇÃO VALOR VALOR % PIB VALOR VALOR % PIB VALOR VALOR % PIB CORRENTE (a) CONSTANTE Ê CORRENTE (b) CONSTANTE É CORRENTE (c) CONSTANTE + Receita Total 20.000.000,00 18.867.924,53 0,00 16.500.000,00 14.824.797,84 0,00 17.000.000,00 14.546.699,18 | 0,00 Receitas Primárias (1) 19.920.100,00 18.792.547,17 | 0,00 16.420.200,00 14.753.099,73 0,00 16.921.200,00 14.479.270,95 0,00 Despesa Total 20.000.000,00 18.867.924,53 | 0,00 14.500.000,00 13.027.852,65 0,00 15.500.000,00 13.263.166,90 0,00 Despesas Primárias (Il) 19.898.000,00 18.771.698,11 | 0,00 14.270.000,00 12.821.203,95 0,00 15.270.000,00 13.066.358,62 0,00 Resultado Primário (Ill )= (1 -Il) 22.100,00 20.849,06 | 0,00 | 2.150.200,00 1.931.895,78 0,00 1.651.200,00 1.412.912,33 0,00 Resultado Nominal -340.000,00 -320.754,72 | 0,00 40.000,00 35.938,90 0,00 -160.000,00 -136.910,11 0,00 Divida Pública Consolidada 240.000,00 226.415,09 | 0,00 180.000,00 161.725,07 0,00 120.000,00 102.682,58 0,00 Divida Consolidada Líquida 0,00 0,00 | 0,00 0,00 0,00 0,00 | 0,00 0,00 0,00 Receitas Primárias advindas de PPP (IV) 0,00 0,00 | 0,00 0,00 0,00 0,00 0,00 0,00 0,00 | Despesas Primárias geradas por PPP (V) 0,00 0,00 | 0,00 0,00 0,00 0,00 0,00 0,00 0,00 Impacto do saldo das PPP (VI) 0,00 0,00 | 0,00 0,00 0,00 0,00 0,00 || 0,00 0,00
+
+\* Valor Corrente / PIB x 100
+
+PRODUTO INTERNO BRUTO ( PIB) - VALORES PREVISTOS ( EM REAIS )
+
+2018 2019 2020
+
+407.027.743.034,00 407.027.743.034,00 407.027.743.034,00
+
+ÍNDICES DE INFLAÇÃO -- VALORES PREVISTOS ( EM % )
+
+2018 2019 : 2020
+
+6,00 5,00 5,00
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTINIA BIDMELENITA LOPES FERNANDES GONÇALVES versão 1 154
+
+DEMONSTRATIVO 2 - AVALIAÇÃO DO CUMPRIMENTO DAS METAS FISCAIS DO EXERCÍCIO ANTERIOR
+
+AMF - Demonstrativo 2 ( LRF, art. 4º, 82º, Inciso |) Valores em R$1,00 ESPECIFICAÇÃO METAS PREVISTAS % | METAS REALIZADAS | % VARIAÇÃO EM 2016 - (a) PIB | EM 2016 - (b) | PIB (c)=(b-a) N(cla)\*100 Receita Total 12.200.000,00 0,00 | 14.612.859,37 0,00 2.412.859,37 19,78 Receitas Primárias (|) 12.168.800,00 0,00 | 14.202.231,85 0,00 2.033.431,85 16,71 Despesa Total 12.450.000,00 | 0,00 | 12.932.875,11 0,00 482.875,11 3,88 | Despesas Primárias (Il) 12.062.000,00 0,00 | 12.620.602,85 | 0,00 558.602,85 4,63 | Resultado Primário (Ill )= (1-1) 106.800,00 0,00 | 1.581.629,00 | 0,00 1.474.829,00 1.380,93 Resultado Nominal -41.000,00 0,00 | -1.450.506,07 | 0,00 -1.409.506,07 3.437,82 Divida Pública Consolidada 550.000,00 0,00 | 422.434,16 0,00 -127.565,84 -23,19 Divida Consolidada Liquida 244.000,00 0,00 | 0,00 | 0,00 -244.000,00 -100,00 PRODUTO INTERNO BRUTO ( PIB ) - EXERCÍCIO DE 2016 ( EM REAIS ) VALOR PREVISTO VALOR REALIZADO Lo 402.987.790.436,00 402.987.790.436,00
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTINDIA PEDMELENITA LOPES FERNANDES GONÇALVES versão 1.154
+
+AMF - Demonstrativo 3 ( LRF, art. 4º, 8 2º, Inciso Il)
+
+DEMONSTRATIVO 3 - METAS FISCAIS ATUAIS COMPARADAS COM AS FIXADAS NOS TRÊS EXERCÍCIOS ANTERIORES
+
+Valores em R$1,00
+
+ESPECIFICAÇÃO VALORES A PREÇOS CORRENTES 2015 2016 % 2017 - % 2018 % 2019 % 2020 % Receita Total 12.200.000,00 12.200.000,00 0,00 15.559.000,00 27,53 20.000.000,00 2854! — 16.500.000,00| 17,50 17.000.000,00 3,03 Receitas Primárias (1) 12.173.200,00 12.168.800,00 -0,04 15.504.500,00 | 27,41 19.920.100,00 28,48 16.420.200,00| «17,57 16.921.200,00 3,05 Despesa Total 12.160.000,00 12.450.000,00 2,38 12.200.000,00 201 20.000.000,00 63,93 14.500.000,00 | -27,50 15.500.000,00 6,90 Despesas Primárias ( Il) 11.755.600,00 12.062.000,00 2,61 11.866.000,00 1,62 19.898.000,00 67,69 14.270.000,00 | -28,28 15.270.000,00 7,01 Resultado Primário (Il) =(1-11) 417.600,00 106.800,00 | -74,43 3.638.500,00 | 3.306,84 22.100,00) -99,39 2.150.200,00 | 9.629,41 1.651.200,00 | -23,21 Resultado Nominal -241.000,00 -41.000,00 | -82,99 -169.000,00 | 312,20 -340.000,00 | 101,18 40.000,00 | -111,76 -160.000,00 | -500,00 Divida Pública Consolidada 600.000,00 550.000,00 -8,33 300.000,00 | -45,45 240.000,00 | -20,00 180.000,00 | -25,00 120.000,00 | -33,33 Divida Consolidada Líquida 285.000,00 244.000,00 | 14,39 75.000,00 | 69,26 -265.000,00 | -453,33 -225.000,00 | -15,09 -385.000,00 71,11 ESPECIFICAÇÃO VALORES A PREÇOS CONSTANTES 2015 2016. % 2017 % 2018 % — 2019 ER (a SADO) % Receita Total 13.745.422,80 12.932.000,00 -5,92 15.559.000,00 | 20,31 18.867.924,53 21,27 14.824. 797,84| 21,43 14.546.699,18 1,88 Receitas Primárias (1) 13.715.227,94 12.898.928,00 -5,95 15.504.500,00 | 20,20 18.792.547,17 21,21 14.753.099,73| 21,49 14.479.270,95 -1,86 Despesa Total 13.700.355,84 13.197.000,00 -3,67 12.200.000,00 7,55 18.867.924,53 54,66 13.027.852,65| -30,95 13.263.166,90 1,81 Despesas Primárias (1) 13.244.728,87 12.785.720,00 3,47 11.866.000,00 749 18.771.698,11 58,20 12821.203,95| -31,70 13.066.358,62 1,91 Resultado Primário (Ill) = (1-11) 470.499,06 113.208,00 | -75,94 3.638.500,00 | 3.114,00 20.849,06) -99,43 1.931.895,78 | 9.166,10 141291233] -26,86 Resultado Nominal -271.528,43 -43.460,00 | -83,99 -169.000,00 | 288,86 -320.754,72 89,80 35.938,90 | 411,20 -136.910,11 | -480,95 Divida Pública Consolidada 676.004,40 583.000,00 | 13,76 300.000,00 | -48,54 226.415,09| -24,53 161.725,07 | -28,57 102.682,58] -36,51 Divida Consolidada Liquida 321.102,09 258.640,00| 19,45 75.000,00 | 71,00 -250.000,00 | -433,33 202.156,33] 19,14 -329.439,95 62,96 o ÍNDICES DE INFLAÇÃO ( EM %) | E 2015 2016 2017 2018 2019 2020 Ro 10,67 629 6,00 o 6,00 5,00 = 5,00
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTICA LTDA
+
+emitido por HELENITA LOPES FERNANDES GONÇALVES
+
+versão 7.154
+
+DEMONSTRATIVO 4 - EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO
+
+AMF - Demonstrativo 4 ( LRF, art. 4º, 8 2º, Inciso Ill) Valores em R$1,00 PATRIMÔNIO LÍQUIDO 2016 % 2015 % 2014 | % | Patrimônio / Capital 9.194.282,33 100,00 6.069.639,15 100,00 5.255.189,56 | 100,00 | Reservas 0,00 0,00 0,00 0,00 0,00] 0,00 | Resultado Acumulado | 0,00 0,00 0,00 0,00 0,00 | 0,00 | TOTAL 9.194.282,33 100,00 6.069.639,15 100,00 5.255.189,56 | 100,00 |
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTINBA PEDMELENITA LOPES FERNANDES GONÇALVES
+
+versão 1.154
+
+AMF - Demonstrativo 5 ( LRF, art. 4º, 8 2º, Inciso Ill)
+
+DEMONSTRATIVO 5 - ORIGEM E APLICAÇÃO DOS RECURSOS OBTIDOS COM A ALIENAÇÃO DE ATIVOS
+
+Valores em R$1,00
+
+RECEITAS REALIZADAS 2016 (a) | 2015 (b) 2014(c) RECEITAS DE CAPITAL ALIENAÇÃO DE ATIVOS (1) 44.364,67 | 132.109,21 198.637,76 Alienação de bens Móveis \* 0,00 | 132.109,21 198.637,76 Alienação de bens Imóveis 44.364,67 | 0,00 0,00 DESPESAS EXECUTADAS 2016 (d) 2015(e) 2014 (f) APLICAÇÃO DOS RECURSOS DA ALIENAÇÃO DE ATIVOS (Il) 40.628,77 | 130.997,84 208.113,13 Despesas de Capital 40.628,77 | 130.997,84 208.113,13 Investimentos 40.628,77 | 130.997,84 0,00 Inversões Financeiras 0,00 | 0,00 0,00 Amortização/Refinanciamento da Divida 0,00 | 0,00 208.113,13 Despesas Correntes do Regime de Previdência 0,00 0,00 0,00 SALDO FINANCEIRO 2016 (g)=(la-lid+Illh) | 2015(h)=(Ib-lle + li) 2014( i)=(le- HF) SALDO FINANCEIRO DO EXERCÍCIO ANTERIOR (Il) 2.153,74 1.042,37 10.517,74 | VALOR (IV) = (1-1 +11) 5.889,64 2.153,74 1.042,37 |
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMA pPEDMELENITA LOPES FERNANDES GONÇALVES
+
+versão 1.154
+
+DEMONSTRATIVO 8 - MARGEM DE EXPANSÃO DAS DESPESAS OBRIGATÓRIAS DE CARÁTER CONTINUADO AMF - Demonstrativo 8 (LRF, art. 4º, 8 2º, Inciso V) Valores em R$1,00 ,
+
+Entidade: PREFEITURA MUNICIPAL DE NATERCIA MG
+
+EVENTOS | Valor Previsto para 2018 SALDO FINAL DO AUMENTO PERMANENTE DE RECEITA (|) | 0,00 MARGEM BRUTA (Ill) = (1 +11) | 0,00 SALDO UTILIZADO (IV) | 0,00. MARGEM LÍQUIDA DE EXPANSÃO DE DOCC (Ill -IV ) | 0,00 Entidade: CAMARA MUNICIPAL DE NATERCIA - MG
+
+EVENTOS | Valor Previsto para 2018 SALDO FINAL DO AUMENTO PERMANENTE DE RECEITA (1) | 0,00 | MARGEM BRUTA (Il) = (1 +11) | 0,00 SALDO UTILIZADO (IV) — 000 MARGEM LÍQUIDA DE EXPANSÃO DE DOCC (Ill - IV ) 0,00
+
+(O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMAÁTIBIA PIDMELENITA LOPES FERNANDES GONÇALVES versão 1.154
+
+ANEXO DE RISCOS FISCAIS
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMAÁTIA BIDMELENITA LOPES FERNANDES GONÇALVES
+
+DEMONSTRATIVO 9
+
+ANEXO DE RISCOS FISCAIS
+
+- RISCOS FISCAIS E PROVIDÊNCIAS
+
+ARF (LRF, art. 4º, 8 3º) R$1,00 CAMARA MUNICIPAL DE NATERCIA - MG PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor Descrição Valor Demandas Judiciais É 0,00 0,00 Dividas em Processo de Reconhecimento 0,00 0,00 Avais e Garantias Concedidas 0,00 0,00 Assuncao de Passivos 0,00 . E 0,00 Assistencias Diversas 0,00 0,00 Outros Passivos Contingentes 0,00 0,00 SUB-TOTAL 0,00 0,00 DEMAIS RISCOS FISCAIS PASSIVOS “PROVIDÊNCIAS Descrição Valor Descrição Valor Frustracao de Arrecadacao 0,00 0,00 Restituicao de Tributos a Maior 0,00 o 0,00 Discrepancia de Projecoes 0,00 E o o 0,00 Outros Riscos Fiscais 0,00 0,00 SUB-TOTAL 0,00 TRE 0,00 TOTAL 0,00 0,00 PREFEITURA MUNICIPAL DE NATERCIA MG PASSIVOS CONTINGENTES PROVIDÊNCIAS Descrição Valor Descrição Valor Demandas Judiciais o 30.000,00 | Pagamento de possíveis sentenças judiciais 30.000,00 Dividas em Processo de Reconhecimento 0,00 0,00 Avais e Garantias Concedidas 0,00 = 0,00 Assuncao de Passivos E 0,00 E o 0,00 Assistencias Diversas o no o ooo” “0,00 . no . E o o "0,00 Outros Passivos Contingentes 20.000,00 20.000,00 Inundações e demais impresvistos 20.000,00 | Redução de despesas Es 20.000,00 SUB-TOTAL 50.000,00 50.000,00 DEMAIS RISCOS FISCAIS PASSIVOS E PROVIDÊNCIAS Doo RREO Descrição Valor Descrição Valor
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTICA LTDA
+
+emitido por HELENITA LOPES FERNANDES GONÇALVES
+
+versão 1.154
+
+ANEXO DE RISCOS FISCAIS DEMONSTRATIVO 9 - RISCOS FISCAIS E PROVIDÊNCIAS
+
+Frustracao de Arrecadacao 0,00 0,00 Restituicao de Tributos a Maior 0,00 0,00 Discrepancia de Projecoes 0,00 0,00 Outros Riscos Fiscais 0,00 = E 0,00 | SUB-TOTAL 0,00 0,00 TOTAL 50.000,00 50.000,00
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTICA LTDA emitido por HELENITA LOPES FERNANDES GONÇALVES
+
+versão 1.154
+
+METAS E PRIORIDADES DA ADMINISTRAÇÃO MUNICIPAL
+
+E INFORMbTilA PBDMELENITA LOPES FERNANDES GONÇALVES
+
+LEI DE DIRETRIZES ORÇAMENTÁRIAS - 2018 DEMONSTRATIVO DAS METAS E PRIORIDADES DA ADMINISTRAÇÃO MUNICIPAL
+
+ENTIDADE: PREFEITURA MUNICIPAL DE NATERCIA MG
+
+PROGRAMA: 0017 PROGRAMA CONSTIREADEQ. PRÉDIOS E ESPAÇOS PÚBLICOS OBJETIVO: REALIZAR AÇÕES ENVOLVENDO A CONSTRUÇÃO, MANUTENÇÃO, REFORMA E
+
+ADEQUAÇÃO DE PRÉDIOS PÚBLICOS.
+
+AÇÃO : DESCRIÇÃO UNIDADE DE MEDIDA META RESULTADO ESPERADO 1.002 | CONST. UNIDADE DE EDUCAÇÃO INF. PROINFÂNCIA UN 1,00 UNIDADE EDUCAÇÃO INFANTIL CONSTRUÍDA
+
+1.003 CONST JAMPLIAÇÃO/ADEQUAÇÃO PRÉDIOS ENS. FUND % 100,00 ADEQUAÇÃO PRÉDIO ENS. FUNDAMENTAL o
+
+1.007 | REVITALIZAÇÃO/REFORMA DE PRAÇAS E CANTEIROS UN 2,00 PRAÇAS REVITALIZADAS E
+
+O UNIÃO - ASSESSORIA, CONSULTORIA, TREINAMENTO E INFORMÁTICA LTDA emitido por HELENITA LOPES FERNANDES GONÇALVES versão 1.154

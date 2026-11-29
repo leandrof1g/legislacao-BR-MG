@@ -1,0 +1,38 @@
+---
+titulo: "Lei Ordinária nº 116, de 22/04/1954"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei Ordinária"
+numero: "116"
+data: "1954-04-22"
+ementa: "Concede auxílio a Santa Casa de Misericórdia de Itajubá."
+municipio: "Delfim Moreira"
+uf: "MG"
+codigo_ibge: "3121100"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.delfimmoreira.mg.leg.br/norma/1418"
+fonte_texto: "https://sapl.delfimmoreira.mg.leg.br/media/sapl/public/normajuridica/1954/1418/lei_no_116_-_1954_dig.pdf"
+sha256_fonte: "b59432facb5bb8a22b98b73111c1b4d3907a9bbe1ed193f1219726de214bd817"
+baixado_em: "2026-11-29"
+---
+
+# Lei Ordinária nº 116, de 22/04/1954
+
+ESTADO DE MINAS GERAIS
+
+MUNICÍPIO DE DELFIM MOREIRA CNPJ nº 18.025.924/0001-08
+
+LEI Nº 116
+
+Concede auxílio à Santa Casa de Misericórdia de Itajubá.
+
+A Câmara Municipal de Delfim Moreira decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º.** Fica o Poder Executivo autorizado a conceder à Santa Casa de Misericórdia de Itajubá, um auxílio de Cr$ 7.000,00 (sete mil cruzeiros).
+
+**Art. 2º.** O auxílio a que se refere o artigo anterior correrá por conta de Subvenções Extraordinárias consignadas no orçamento do corrente exercício.
+
+**Art. 3º.** Revogam-se as disposições em contrário, entrando esta Lei em vigor na data de sua publicação.
+
+Gabinete da Prefeitura Municipal de Delfim Moreira, 22 de abril de 1954.
+
+Benedito Rodrigues Ferreira Prefeito Municipal

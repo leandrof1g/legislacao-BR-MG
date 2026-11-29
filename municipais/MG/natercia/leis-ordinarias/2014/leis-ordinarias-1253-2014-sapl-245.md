@@ -1,0 +1,120 @@
+---
+titulo: "Lei Ordinária nº 1253, de 29/12/2014"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "1253"
+data: "2014-12-29"
+ementa: "\"Aprova Perímetro Urbano.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/245"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/2014/245/lei_1253-2014.pdf"
+sha256_fonte: "793210b5af771bf9de4a45b54160892a7c143ced74c8385353408e32deae9051"
+baixado_em: "2026-11-29"
+---
+
+# Lei Ordinária nº 1253, de 29/12/2014
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+PREFEITURA MUNICIPAL DE NATÉRCIA ESTADO DE MINAS GERAIS
+
+LEI Nº 1253/2014
+
+"Aprova Perímetro Urbano"
+
+A CÂMARA MUNICIPAL DE NATÉRCIA, ESTADO DE MINAS GERAIS, APROVOU E EU PREFEITO MUNICIPAL, SANCIONO A
+
+SEGUINTE LEI:
+
+Artlº. O perímetro urbano do município passa a ser considerado o constante do mapa e memorial descritivo que passa a fazer parte integrante desta
+
+lei.
+
+**Art. 2º.** Revogadas as disposições em contrário, em especial a Lei
+
+950/2005, esta lei entra em vigor na data de sua publicação.
+
+oo Ludo
+
+nicipal de Natércia
+
+Pressão da verdade, firm
+
+É [Gg
+
+Natércia, 29 de dezembro de 2014.
+
+Feia),
+
+Presente, Naté
+
+Praça Prefeito Justino Lisboa Carneiro, 100 - CNPJ: 17.935.412/0001-16 - Natércia - MG TELEFAX: (35) 3456-1238 - CEP: 37524-000
+
+| II |
+
+VERTICE MO1 - INICIA-SE NO CANTO DO LOTEAMENDO JARDIM DAS AVES-BAIRRO CHAPADA
+
+VERTICE MO2 - INICIA-SE NO LOTEAMENTO CHAPADÃO BAIRRO CHAPADA
+
+VERTICE MO3 - INICIA-SE NA CAPITAÇÃO DE AGUA, HÁ 4m AO LADO POSTE ESQUERDO ESTRADA NATERCIA/CONC.PEDRAS VERTICE MO4 - INICIA-SE CANTO SUPERIOR ESQUERDO, DENTRO DA ESTAÇÃO TRATAMENTO DAGUA BAIRRO CHAPADA
+
+VERTICE MOS - INICIA-SE LADO DIREITO DO RESERVATORIO DE AGUA FINAL RUA BATISTA EUFRASIO DE CARVALHO
+
+VERTICE M06 - INICIA-SE LADO DIREITO FAZENDA PEDRO ZOTE SAIDA NATERCIA/USINA
+
+VERTICE MOZ7 - INICIA-SE LADO DIREITO DO PICO DO AMOR SAIDA NATERCIA /USINA
+
+VERTICE MO8 - INICIA-SE LADO DIREITO DO RESERVADORIO DE AGUA DO CONJUTO LUIZ LOPES FERNANDES II
+
+VERTICE MO9 - INICIA-SE AO FINAL DA RUA JOSE RODRIGUES DA SILVA BAIRRO CACHOEIRINHA
+
+VERTICE M10 - INICIA-SE AO LADO ESQUERDO DO FINAL DA RUA VEREADOR SEBASTIÃO FERNANDES DE FREITAS CHACARA JOÃO BUIQUE VERTICE M11 - INICIA-SE AO LADO DIREITO DO MATADOURO MUNICIPAL ANTES DO RIO SAO BERNADO BAIRRO CACHOEIRINHA VERTICE M12 - INICIA-SE AO LADO DIREITO DO MATADOURO MUNICIPAL APOS O RIO SAO BERNADO BAIRRO CACHOEIRINHA VERTICE M13 - INICIA-SE AO LADO DIREITO DA PONTE SOBRE O RIO SAO BERNADO ESTRADA NATERCIA/ HELIODORA
+
+VERTICE M14 - INICIA-SE AO LADO DIREITO DA PONTE SOBRE O RIO SAO BERNADO NA ENTRADA PARA O MORRO DO CRUZEIRO
+
+VERTICE M15 - INICIA-SE AO LADO DIREITO PROXIMO DA ANTENA DE TELEFONIA NO MORRO DO CRUZEIRO wu
+
+>
+
+ÁREA :206,22,11 ha
+
+1 ressemovmesma o vÉRTICE vitTUm had = COCADENADES 5 veRTCES ones | Pontos X Y
+
+= NO RA MOI 44
+
+a = | mes MO2 :
+
+ma, El nro MOS
+
+= =| ma” | MDS 4 1381 7 ] OE MM CA MOS e EE MO6 44541 1.761 116 EC OE Z [uo7 | ssear5.008 o
+
+= - oO | meme. -MO8 :
+
+- CMC E aa —— 1 4 1: 1 CI CIR E me: FEIST,
+
+Led m e - e | ms | mam] 5
+
+a -s e
+
+e Cas CS MIA MAE
+
+O CSA ua |
+
+LEVANTAMENTO TOPOGRÁFICO
+
+Imóvel: | Propriftário Municipio MATÉRIA
+
+Estado (UF): MINAS GERAIS (MG)
+
+Data Data Levantamento:
+
+ASSINATURAS
+
+QUADRO DE ARTAS
+
+ma)
+
+208,23, ta
