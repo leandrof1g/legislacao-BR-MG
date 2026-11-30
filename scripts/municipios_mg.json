@@ -200,7 +200,7 @@
    "sapl_manual": false
   },
   "3109451": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Cabeceira Grande",
    "normas_na_fonte": 1548,
    "pasta": "cabeceira-grande",
@@ -416,7 +416,7 @@
    "sapl_manual": false
   },
   "3121100": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Delfim Moreira",
    "normas_na_fonte": 2127,
    "pasta": "delfim-moreira",
@@ -1361,7 +1361,7 @@
    "sapl_manual": false
   },
   "3164407": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "São Sebastião da Bela Vista",
    "normas_na_fonte": 1901,
    "pasta": "sao-sebastiao-da-bela-vista",
@@ -1424,7 +1424,7 @@
    "sapl_manual": false
   },
   "3168101": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Tapira",
    "normas_na_fonte": 178,
    "pasta": "tapira",
@@ -1460,7 +1460,7 @@
    "sapl_manual": false
   },
   "3169059": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Tocos do Moji",
    "normas_na_fonte": 1517,
    "pasta": "tocos-do-moji",
