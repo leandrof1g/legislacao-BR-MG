@@ -10,12 +10,12 @@ municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
 id_norma: "2c907f76a10b73fb01a14427d71200ea"
-versao_texto: "publicada pela CMBH"
+versao_texto: "atualizada (CMBH)"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19787/2026"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a14428812900f0"
-id_documento: "2c907f76a10b73fb01a14428812900f0"
-sha256_fonte: "2a954a61280f0fd718435b17d8a958f12025843889a91b6a5d94f173c3038b70"
-baixado_em: "2026-10-23"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1822fedd7026c"
+id_documento: "2c907f76a10b73fb01a1822fedd7026c"
+sha256_fonte: "e1696f8cc20e2a320510e7b82b6e256a352784f0b42ab9872d731265b9286408"
+baixado_em: "2026-11-30"
 ---
 
 # Decreto nº 19787/2026
@@ -66,6 +66,10 @@ VII – justificativa para a não observância do prazo originalmente estabeleci
 
 **§ 4º** – A partir da data prevista no caput, ficam os limites estabelecidos no Decreto nº 19.531, de 30 de março de 2026, contingenciados aos valores necessários ao cumprimento das obrigações já contratadas.
 
+**§ 5º** – O prazo para a emissão de empenhos estabelecido no caput tem por finalidade contribuir para o cumprimento das metas fiscais e para a manutenção do equilíbrio entre receitas e despesas, em observância ao disposto no art. 9º da Lei Complementar Federal nº 101, de 4 de maio de 2000.
+
+**§ 5º** acrescentado pelo Decreto nº 19.806, de 27/10/2026 (Art. 1º)
+
 **Art. 3º** – Os bens e os valores públicos existentes em tesouraria em 31 de dezembro de 2026 serão inventariados por comissão especialmente designada pelos dirigentes dos órgãos e das entidades do Poder Executivo.
 
 **Art. 4º** – As despesas regularmente empenhadas em 2026 e não pagas até 31 de dezembro serão objeto de inscrição em restos a pagar, observados os requisitos legais e as disposições deste decreto.
@@ -84,7 +88,7 @@ II – expedir instruções complementares necessárias à execução deste decr
 
 **Art. 8º** – Este decreto entra em vigor na data de sua publicação.
 
-Belo Horizonte, 15 de outubro de 2026.
+Belo Horizonte, 15 de outubro de 2026
 
 Álvaro Damião
 
