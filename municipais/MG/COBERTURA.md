@@ -9,7 +9,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Contagem | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3637 | completa |
 | Juiz de Fora | 540.756 | **sem fonte automática** | 0 | — |
 | Montes Claros | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 24 | completa |
-| Betim | 411.846 | **sem fonte automática** | 455 | — |
+| Betim | 411.846 | **sem fonte automática** | 457 | — |
 | Uberaba | 337.836 | **sem fonte automática** | 0 | — |
 | Ribeirão das Neves | 329.794 | **sem fonte automática** | 2 | — |
 | Governador Valadares | 257.171 | **sem fonte automática** | 0 | — |
@@ -29,7 +29,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Barbacena | 125.317 | **sem fonte automática** | 0 | — |
 | Araguari | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 93 | completa |
 | Itabira | 113.343 | **sem fonte automática** | 0 | — |
-| Passos | 111.939 | **sem fonte automática** | 9157 | — |
+| Passos | 111.939 | **sem fonte automática** | 10810 | — |
 | Nova Lima | 111.697 | SAPL ([sapl.novalima.mg.leg.br](https://sapl.novalima.mg.leg.br)) | 26 | completa |
 | Araxá | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9576 | completa |
 | Nova Serrana | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | completa |
@@ -40,9 +40,9 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Ituiutaba | 102.217 | **sem fonte automática** | 0 | — |
 | Itaúna | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7145 | completa |
 | Pará de Minas | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | completa |
-| Paracatu | 94.023 | **sem fonte automática** | 716 | — |
+| Paracatu | 94.023 | **sem fonte automática** | 817 | — |
 | Itajubá | 93.073 | **sem fonte automática** | 0 | — |
-| Manhuaçu | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 5961 | em andamento |
+| Manhuaçu | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 5975 | em andamento |
 | São João del Rei | 90.225 | **sem fonte automática** | 0 | — |
 | Patrocínio | 89.826 | SAPL ([sapl.patrocinio.mg.leg.br](https://sapl.patrocinio.mg.leg.br)) | 3069 | completa |
 | Caratinga | 87.360 | **sem fonte automática** | 0 | — |
@@ -89,7 +89,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Santa Rita do Sapucaí | 40.635 | **sem fonte automática** | 0 | — |
 | Andradas | 40.553 | SAPL ([sapl.andradas.mg.leg.br](https://sapl.andradas.mg.leg.br)) | 945 | completa |
 | Almenara | 40.364 | **sem fonte automática** | 0 | — |
-| Salinas | 40.178 | **sem fonte automática** | 3228 | — |
+| Salinas | 40.178 | **sem fonte automática** | 3236 | — |
 | Boa Esperança | 39.848 | **sem fonte automática** | 0 | — |
 | Capelinha | 39.626 | **sem fonte automática** | 0 | — |
 | Oliveira | 39.262 | **sem fonte automática** | 0 | — |
@@ -112,7 +112,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Taiobeiras | 33.050 | **sem fonte automática** | 0 | — |
 | Itamarandiba | 32.948 | SAPL ([sapl.itamarandiba.mg.leg.br](https://sapl.itamarandiba.mg.leg.br)) | 11 | completa |
 | Guanhães | 32.244 | **sem fonte automática** | 0 | — |
-| Ouro Fino | 32.094 | SAPL ([sapl.ourofino.mg.leg.br](https://sapl.ourofino.mg.leg.br)) | 4326 | em andamento |
+| Ouro Fino | 32.094 | SAPL ([sapl.ourofino.mg.leg.br](https://sapl.ourofino.mg.leg.br)) | 4435 | em andamento |
 | Brasília de Minas | 32.025 | **sem fonte automática** | 0 | — |
 | Carangola | 31.240 | SAPL ([sapl.carangola.mg.leg.br](https://sapl.carangola.mg.leg.br)) | 1 | completa |
 | Pompéu | 31.047 | SAPL ([sapl.pompeu.mg.leg.br](https://sapl.pompeu.mg.leg.br)) | 0 | completa |
@@ -171,16 +171,16 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Nova União | 5.909 | **sem fonte automática** | 0 | — |
 | Bonfinópolis de Minas | 5.528 | SAPL ([sapl.bonfinopolisdeminas.mg.leg.br](https://sapl.bonfinopolisdeminas.mg.leg.br)) | 1 | em andamento |
 | Cana Verde | 5.272 | SAPL ([sapl.canaverde.mg.leg.br](https://sapl.canaverde.mg.leg.br)) | 682 | completa |
-| Natércia | 4.691 | SAPL ([sapl.natercia.mg.leg.br](https://sapl.natercia.mg.leg.br)) | 1149 | em andamento |
-| Claraval | 4.658 | SAPL ([sapl.claraval.mg.leg.br](https://sapl.claraval.mg.leg.br)) | 788 | em andamento |
-| Santana do Jacaré | 4.214 | SAPL ([sapl.santanadojacare.mg.leg.br](https://sapl.santanadojacare.mg.leg.br)) | 318 | em andamento |
+| Natércia | 4.691 | SAPL ([sapl.natercia.mg.leg.br](https://sapl.natercia.mg.leg.br)) | 1402 | em andamento |
+| Claraval | 4.658 | SAPL ([sapl.claraval.mg.leg.br](https://sapl.claraval.mg.leg.br)) | 1111 | em andamento |
+| Santana do Jacaré | 4.214 | SAPL ([sapl.santanadojacare.mg.leg.br](https://sapl.santanadojacare.mg.leg.br)) | 394 | em andamento |
 | Tapira | 4.118 | SAPL ([sapl.tapira.mg.leg.br](https://sapl.tapira.mg.leg.br)) | 178 | completa |
 | Tocos do Moji | 3.826 | SAPL ([sapl.tocosdomoji.mg.leg.br](https://sapl.tocosdomoji.mg.leg.br)) | 1515 | completa |
-| Dom Bosco | 3.697 | SAPL ([sapl.dombosco.mg.leg.br](https://sapl.dombosco.mg.leg.br)) | 242 | em andamento |
-| Pequeri | 3.351 | SAPL ([sapl.pequeri.mg.leg.br](https://sapl.pequeri.mg.leg.br)) | 154 | em andamento |
-| Uruana de Minas | 3.282 | SAPL ([sapl.uruanademinas.mg.leg.br](https://sapl.uruanademinas.mg.leg.br)) | 38 | em andamento |
-| Olímpio Noronha | 2.555 | SAPL ([sapl.olimpionoronha.mg.leg.br](https://sapl.olimpionoronha.mg.leg.br)) | 1 | em andamento |
-| Sem-Peixe | 2.433 | SAPL ([sapl.sempeixe.mg.leg.br](https://sapl.sempeixe.mg.leg.br)) | 8 | em andamento |
-| Senador José Bento | 2.068 | SAPL ([sapl.senadorjosebento.mg.leg.br](https://sapl.senadorjosebento.mg.leg.br)) | 1 | em andamento |
+| Dom Bosco | 3.697 | SAPL ([sapl.dombosco.mg.leg.br](https://sapl.dombosco.mg.leg.br)) | 570 | completa |
+| Pequeri | 3.351 | SAPL ([sapl.pequeri.mg.leg.br](https://sapl.pequeri.mg.leg.br)) | 272 | completa |
+| Uruana de Minas | 3.282 | SAPL ([sapl.uruanademinas.mg.leg.br](https://sapl.uruanademinas.mg.leg.br)) | 242 | em andamento |
+| Olímpio Noronha | 2.555 | SAPL ([sapl.olimpionoronha.mg.leg.br](https://sapl.olimpionoronha.mg.leg.br)) | 100 | em andamento |
+| Sem-Peixe | 2.433 | SAPL ([sapl.sempeixe.mg.leg.br](https://sapl.sempeixe.mg.leg.br)) | 113 | completa |
+| Senador José Bento | 2.068 | SAPL ([sapl.senadorjosebento.mg.leg.br](https://sapl.senadorjosebento.mg.leg.br)) | 39 | em andamento |
 
 **73 municípios sem fonte automática.** A câmara ou a prefeitura não usa o SAPL no endereço padrão; cada um precisa de um coletor próprio ou do endereço correto em `scripts/municipios_mg.json` (campo `sapl`, com `sapl_manual: true`).

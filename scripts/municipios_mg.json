@@ -443,7 +443,7 @@
    "sapl_manual": false
   },
   "3122470": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Dom Bosco",
    "normas_na_fonte": 594,
    "pasta": "dom-bosco",
@@ -1100,7 +1100,7 @@
    "sapl_manual": false
   },
   "3149507": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Pequeri",
    "normas_na_fonte": 262,
    "pasta": "pequeri",
@@ -1388,7 +1388,7 @@
    "sapl_manual": false
   },
   "3165560": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Sem-Peixe",
    "normas_na_fonte": 113,
    "pasta": "sem-peixe",
