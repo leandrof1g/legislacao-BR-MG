@@ -1,0 +1,208 @@
+---
+titulo: "Lei Ordinária nº 422, de 01/07/2013"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "422"
+data: "2013-07-01"
+ementa: "AUTORIZA A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO ORÇAMENTO DO EXERCÍCIO FINANCEIRO DE 2013."
+municipio: "Uruana de Minas"
+uf: "MG"
+codigo_ibge: "3170479"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.uruanademinas.mg.leg.br/norma/574"
+fonte_texto: "https://sapl.uruanademinas.mg.leg.br/media/sapl/public/normajuridica/2013/574/574_texto_integral.pdf"
+sha256_fonte: "2746318599adfb843ba9c27b4e7c6f4d508f96da77dd74dba7ca99929a53266f"
+baixado_em: "2026-12-03"
+---
+
+# Lei Ordinária nº 422, de 01/07/2013
+
+,~~ GOVERNO MUNICIPAL
+
+-i.• ,,~URUANA PREFEITURA MUNICIPAL DE "n "DE MINAS ~ "ADMINISTRAÇÃO
+
+A Fo't§a do- POf/O' &f(, AfÃo' 2013-2016
+
+LEI MUNICIPAL N.o 422, DE 01 DE JULHO DE 2013.
+
+AUTORIZA A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO ORÇAMENTO DO EXERCíCIO FINANCEIRO DE 2013.
+
+A PREFEITA MUNICIPAL DE URUANA DE MINAS (MG),
+
+Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+
+**Art. 1°** - Fica o Poder Executivo municipal autorizado a abrir Crédito Adicional Especial 'no orçamento vigente no valor de R$379,.920,OO (trezentos e setenta e nove mil, novecentos e vinte reais) ,nas seguintes dotações orçamentárias:
+
+SECRETARIA MUNICIPAL DE GOVERNO
+
+DIREÇÃO SUPERIOR DA POLíTICA DE GOVERNO 113·2 6 FUNCIONAAL ELEMENTO FONTE F:, ~ VALOR 02.12.01.04.122.0003 3.1.90.04.00 l 1.00.00 ~ 10,00 3.1.90.11.00 1.00.00 20.000,00 3.1.90.13.00 1.00.00 4.600,00
+
+3.3.90.14.00 1.00.00 2.000,00 3.3.90.30.00 1.00.00 2.000,00 3.3.90.36.00 1.00.00 1.000,00 3.3.90.39.00 1.00.00 1.000,00
+
+EQUIPAMENTOS DIREÇÃO SUPERIOR POLíTICA GOVERNO
+
+02.12.01.04.122.0003 4.4.90.52.00 1.00.00 1.000,00
+
+ATIVIDADES CONTROLADORIA GERAL DO MUNiCíPIO
+
+FUNCIONAAL . ELEMENTO
+
+prefeitu ra@uruanademinas.mg.gov.br --;tF----4Af!ww.uruanademinas,rrlg.gov,br
+
+,~~ GOVERNO MUNICIPAL
+
+n"LYURUANA -i.• I. --" DE MINAS PREFEITURA MUNICIPAL DE ~ "'
+
+A F~ db- fIN, eMt AgãIr ADMINISTRAÇÃO 2013-2016
+
+02.12.01.04.122.0003 3.1.90.04.00 1.00.00 10,00 3.1.90.11.00 1.00.00 20.000,00 3.1.90.13.00 1.00.00 4.600,00
+
+3.3.90.14.00 1.00.00 1.000,00 3.3.90.30.00 1.00.00 1.000,00 3.3.90.36.00 1.00.00 500,00 3.3.90.39.00 1.00.00 500,00
+
+EQUIPAMENTOS CONTROLADORIA GERAL DO MUNiCíPIO
+
+FUNCIONAAL ELEMENTO FONTE 02.12.01.04.122.0003 4.4.90.52.00 1.00.00
+
+ATIVIDADES DA PROCURADORIA JURíDICA • t> FUNCIONAL ELEMENTO FONTE I VALOR 02.12.01.04.122.0003 3.1.90.04.00 3.1.90.11.00 ! , 1.00.00 1.00.00 l\_ ./L I I i\ ! 10,00 10,00 '---J • 10,00 I l i II 3.1.90.13.00 1.00.00 r1' I (j U U ,,-.~ 3.1.90.16.00 I 1.00.00 I iI J f 1 '10,00 J !J I U ~:~--' r 3.3.90.14.00 I 1.00.00 ..J I 10,00 3.3.90.30.00 '" l 1.00.00 LLrL ~O,OO 3.3.90.36.00 1.00.00 ~TR. ) 'J() 10,OD \_. -
+
+EQUIPAMENTOS PARA PROCURADORIA JURíDICA
+
+02.12.01.04.122.0003 4.4.90.52.00 1.00.00
+
+ATIVIDADES DA SECRETARIA EXECUTIVA
+
+02.12.01.04.122.0003 3.1.90.04.00 1.00.00 10,00 3.1.90.11.00 1.00.00 5.000,00 3.1.90.13.00 1.00.00 1.000,00 3.1.90.16.00 1.00.00 100,00 3.3.90.14.00 1.00.00 100,00 3.3.90.30.00 1.00.00 100,00 3.3.90.36.00 1.00.00 100,00 3.3.90.39.00 1.00.00 100,00 CD prefeitura @uruanademinas.mg.gov.br t.> www.uruanademinas.mg. gov.br
+
+Uruana de Minas - MG - Fone: (38) 3678-9090 ·
+
+EQUIPAMENTOS PARA SECRETARIA EXECUTIVA
+
+FUNCIONAAL ELEMENTO FONTE I VALOR I 02.12.01.04.122.0003 4.4.90.52.00 1.00.00 I 1.000,00 I
+
+SECRETARIA MUNICIPAL DESENVOLVIMENTO ECONÔMICO
+
+DIREÇÃO SUPERIOR DA POLÍTICA DE DESENVOLVIMENTO ECONÔMICO
+
+02.13.01.04.122.0003 3.1.90.04.00 1.00.00 10,00 3.1.90.11.00 1.00.00 10,00 í <. 3.1.90.~ 3.00 1.00.00 ~\ IT ~("~IT u 10,00 ~-~-:I i \':::.-"~/ 3.1.90.16.00 1.00.00 ~ u '" I U ...., U 10,00 \ ; \ ,/ 3.3.90.14.00 1.00.00 I \I I 10,00 r=. ~ 3.3.90.30.00 1.00.00 I I \l : 10,00 j,!j fi ': I '1 3.3.90.36.00 1.00.00 I I
+
+1\ í 10,00 J
+
+li 'I. f ;' \ \, 3.3.90.39.00 1.00.00 : J 1\ ,I 10,00 I EQUIPAMENTOS P/DIREÇÃO SUPERIOR DES. I:CONÔMICO
+
+02.12.01.04.122.0003 4.4.90.52.00 1.00.00
+
+SETOR DESENVOLVIMENTO DO TURISMO " . ...... ~~.-~ l" CL/..!'U
+
+02.13.01.23.695.0023 3.1.90.04.00 1.00.00 10,00 3.1.90.11.00 1.00.00 10,00 3.1.90.13.00 1.00.00 10,00
+
+3.3.90.14.00 1.00.00 10,00 3.3.90.30.00 1.00.00 10,00 3.3.90.36.00 1.00.00 10,00
+
+EQUIPAMENTOS SETOR DESENVOLVIMENTO DO TURISMO
+
+I FUNCIONAAL ELEMENTO FONTE VALOR I 02.13.01.23.695.0023 4.4.90.52.0Q.... 1.00.00 10,00 ( II ) prefeitura@uruanademlnas,mg.gov,br r.> =--=:::--::--\_~\_\_ ~\_--=.:.www.uruanademinas.mg.9ov.br
+
+Uruana de Minas - MG - Fone: (38) 3678-9090 .
+
+SETOR DESENV. URBANO, TRABALHO E PROMOÇÃO RURAL
+
+02.13.01.04.122.0003 3.1.90.04.00 1.00.00 10,00 3.1.90.11.00 1.00.00 10,00 3.1.90.13.00 1.00.00 10,00
+
+3.3.90.14.00 1.00.00 10,00 3.3.90.30.00 1.00.00 10,00 3.3.90.36.00 1.00.00 10,00
+
+EQUIP. SETOR DESENV. URBANO, TRABALHO E PROMOÇÃO RURAL
+
+FUNCIONAAL ELEMENTO FONTE 02.13.01.04.122.0003 4.4.90.52.00 1.00.00
+
+SECRETARIA MUNICIPAL DE TRANSPORTE
+
+DIREÇÃO SUPERIOR DA POLíTICA DE TRANSPORTES J rt>. .FUNCIONAAL ELEMENTO I
+
+L-. FONTE /1 I I VALOR 02.14.01.04.122.0003 3.1.90.04.00 1.00.00 J LJ L, 5.000,00 , 3.1.90.11.00 3.1.90.13.00 3.1.90.16.00 1.00.00 1.00.00 1.00.00 ~TDj . ~ \
+
+- I")J 20.000,00 4.600,00 100,00 =1 Il/r 1-1/1 j, ....• 3.3.90.14.00 I 1.00.00 ,'(,' fi/. \_I 2.000,00 ~ '"'"" :J l1.AffY - t ;
+
+3.3.90.30.00 1.00.00 5.000,00 3.3.90.36.00 1.00.00 . 500,00 3.3.90.39.00 1.00.00 500,00
+
+EQUIPAMENTOS DIREÇÃO SUPERIOR POLíTICA TRANSPORTES
+
+02.14.01.04.122.0003 4.4.90.52.00 1.00.00 1.000,00
+
+DEPARTAMENTO DE TRANSPORTE
+
+02.14.01.04.122.0003 3.1.90.04.00 1.00.00 10,00 .' 3.1.90.11.00 1.00.00 10,00 3.1.90.13.00 1.00.00 10,00
+
+3.3.90.14.00 fkOO.OO 10,00 prefeitura@ uruanademinas.mg.gov.br r:> www.uruanademinas.m~.gov.br
+
+Uruana de Minas - MG - Fone: (38) 3678-9090
+
+'-i..a,,~URDANA • ~~
+
+~DE GOVERNO MUNICIPAL
+
+MINAS
+
+A FfYf.Ça '-
+
+do- PoVO' ~ ADMINISTRAÇÃO 2013·2016
+
+Açõo- URUANA DE MINAS 3.3.90.30.00 1.00.00 10,00 3.3.90.36.00 1.00.00 10,00
+
+EQUIPAMENTOS DEPARTAMENTO DE TRANSPORTE
+
+02.14.01.04.122.0003 4.4.90.52.00 1.00.00 10,00
+
+SETOR DE GARAGEM E OFICINA
+
+02.14.01.04.122.0003
+
+.~~, I '~ 3.1.90.04.00 3.1.90.11.00 3.1.90.13.00' , 1.00.00 1-1~OO.OO"'I f\ li' 1~1.00.00 - • 1! l nr, ~I \..... 12.000,00 15.000,00 4.000,00 \ / \ 3.1.90.16.00 I 1.00.00 I I Ir 2.000,00 )~ ~. 3.3.90.14.00 I 1.00.00 i I I \t 500,00 ,
+
+••1711 'I I 3.3.90.30.00 1.oá.00 I J 4.000,00 t...:,ltJ li'i r /\ "
+
+3.3.90.36.00.J ! 1.00.00 Jf i\ . 3.000,00 /1 r 1 I! 3.3.90.39.00 - 1.00.00 ../L .- ---.lI
+
+- 2.000,00 <J --I
+
+EQUIPAMENTOS SETOR DE GARAGEM E OFICINA
+
+FUNCIONAL ELEMENTO FONTE - 02.14.01.04.122.0003 4.4.90.52.00 1.00.00 4.4.90.52.00 1.16.00
+
+SETOR DE ESTRADAS
+
+ABERTURA ESTRADAS, CONSTo PONTES, BUEIROS, MATA-BURROS
+
+02.14.01.26.782.0025 4.4.90.51 1.00.00 100,00
+
+AMPLIAÇÃO E EQUIPAGEM TERMINAL RODOVIÁRIO .'
+
+02.14.01.26.782.0025 4.4.90.51.00 1.00.00 100,00 4.4.90.52.00 1.00.00 100,00
+
+MANUTENÇÃO FROTA DE VEICULOS, MÁQUINAS E EQUIPAMENTOS
+
+02.14.01.26.782.0025 3.3.90.14.00 j.OO.OO 300,00
+
+prefeitura@uruanademinas.mg.gov.br ~--~.-:::-- www.uruanademinas.m§.gov.br
+
+. Uruana de Minas - MG - Fone: (38) 3678-9090
+
+3.3.90.30.00 1.00.00 80.000,00 3.3.90.36.00 1.00.00 3.000,00 3.3.90.39.00 1.00.00 14.000,00
+
+SINALIZAÇÃO E CONS. ESTRADAS, PONTES, PONTILHÕES E BUEIROS
+
+02.14.01.26.782.0025 3.1.90.04.00 1.00.00 10.000,00 3.1.90.11.00 1.00.00 23.000,00 3.1.90.13.00 1.00.00 5.000,00 3.1.90.16.00 1.00.00 3.000,00 3.3.90.14.00 1.00.00 4.000,00 , 3.3.90.30.00 1.00.00 20.000,00 I. 3.3.30.30.00 \ -1.~6.00 I ~\/l ! I r " ..• 20.000,00 -:.. I \~ 3.3.90.36.00 1.00.00 \_.~ 3.000,00 "1
+
+\ ~\_.\_. 3.3.90.36.00 I 1.16.00 , I \ 10.000,00 / - I 3.3.90.39.00 i 1.00.00 I I \i 5.000,00 ~,íÚ' .\ MANUTENÇÃO TERMINAL RPDOVIÁRIO ~
+
+FUNCIONAAL ELEMENTO FONTE 'fi I VALOR '" 02.14.01.26.782.0025 3.1.90.04.00 - 1.00.00 /1 5.800,00 3.1.90.11.00 1.00.00 -~ --''- 10.000,00 3.1.90.13.00 1.00.00 ~IKj J 2(1 t'""'2AOO,CJO 3.1.90.16.00 1.00.00 300,00 / 3.3.90.14.00 j 1.00.00 100,00 Ik-l,j 11 (CFI/(V,I - 3.3.90.30.00 3.3.90.36.00 ! 1.00.00 1.00.00 ({)HLi~ -~ ~---. -'li '.' 1.000,00 6.100,00 3.3.90.39.00 1.00.00 5.000,00
+
+**Art. 2°** - Constitui fonte de recurso para abertura do referido crédito adicional especial recursos de anulações parciais/totais de dotações do orçamento vigente através de decreto.
+
+**Art. 3°** - Esta lei entra em vigor na data .de sua publicação.
+
+UEUR
+
+prefeitura@uruanademinas.mg.gov.br www.uruanademinas.m~.gov.br . -
+
+I . . Avenida Brasília, 450 - Bairro Cruzeiro - CEP:' 38630-000 ,n' '. -. '; ::. '''::';;~
+
+l • Uruana de Minas - MG - Fone:.(38)'3678-9090 .' ..'. • -e >',;~ '.. "'")~

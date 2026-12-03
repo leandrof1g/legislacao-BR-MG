@@ -1,0 +1,50 @@
+---
+titulo: "Lei Ordinária nº 441, de 09/11/1993"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "441"
+data: "1993-11-09"
+ementa: "\"Eleva o limite para abertura de crédito suplementar.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/1654"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/1993/1654/lei_441-1993.pdf"
+sha256_fonte: "b30ef2bfc061b7122d170a0ec3341394d2dec0a89ee58196e448fd92fe8245e0"
+baixado_em: "2026-12-03"
+---
+
+# Lei Ordinária nº 441, de 09/11/1993
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+Vol PREFEITURA MUNICIPAL DE NATÉRCIA
+
+ES S/, CEP 37.524-000 — ESTADO DE MINAS GERAIS CGC 17.935.412/0001-16
+
+Nº 441/93
+
+= = er rsnusmas
+
+H n H nm
+
+ELEVA O LIMITE PARA ABERTURA
+
+DE CRÉDITO SUPLEMENTAR,
+
+A CÂMARA MUNICIPAL DE NATÉRCIAs ESTADO DE MINAS GERAIS NO USO DE SUAS ATRIBUIÇÕES APROVA E O CHEFE DO EXECUTIVO SANCIO- nm NA E PROMULGA A SEGUINTE LEI, ART. |2 - Fica ELEVADO EM MAIS 70X (SETENTA POR CENTO) O LIMITE PARA ABERTURA DE CRÉDITO SUPLEMENTAR PELO CAPUT DO ARTI co 5º DA LEI MUNICIPAL DE Nº 397 DE 2] DE DEZEMBRO DE 1992, PARA
+
+O EXERCÍCIO DE 1993,
+
+ART. 2º - PARA ATENDIMENTO NO DISPOSTO DO ARTIGO ANTE- RIOR, SERÃO UTILIZADOS RECURSOS PROVENIENTE DO EXCESSO DE ARRECA DAÇÃO, DA ANULAÇÃO PARCIAL OU TOTAL DE DOTAÇÕES ORÇAMENTÁRIAS NA FORMA PREVISTA NO PARÁGRAFO PRIMEIRO DO ARTIGO 43 DA LEI FEDERAL
+
+Nº 4,320 DE 17 DE MARÇO DE 1964,
+
+ART. 30 — REVOGADAS AS DISPOSIÇÕES EM CONTRÁRIO, ENTRA e EM VIGOR NA DATA DE SUA PUBLICAÇÃO,
+
+NATÉRCIA, 09 DE NOVEMBRO DE 1993,
+
+É AIÉTON DOS REIS
+
+PREFEITO MUNICIPAL

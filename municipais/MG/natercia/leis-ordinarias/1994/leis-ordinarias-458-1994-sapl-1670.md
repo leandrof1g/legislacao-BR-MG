@@ -1,0 +1,42 @@
+---
+titulo: "Lei Ordinária nº 458, de 08/02/1994"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "458"
+data: "1994-02-08"
+ementa: "\"Autoriza a promoção das festividades de carnaval em Natércia e dá outras providências.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/1670"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/1994/1670/lei_458-1994.pdf"
+sha256_fonte: "e93dbe7999f58cf875e3ee645b0b61f661144e4d462f750c7f52e7425cebff49"
+baixado_em: "2026-12-03"
+---
+
+# Lei Ordinária nº 458, de 08/02/1994
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+PREFEITURA MUNICIPAL DE NATÉRCIA
+
+CEP 37524-000 — ESTADO DE MINAS GERAIS CGC 17 935 412/0001-16
+
+LE No 458/94,
+
+AUTORIZA A PROMOÇÃO DAS FESTIVIBADES DE CARNAVAL EM NATÉRCIA E DÁ OUTRAS PROVi= DÊNCIAS,
+
+À CÂMARA MUNICIPAL DE NATÉRCIAs ESTADO DE MINAS GE» RAISy APROVOU E EU, PREFEITO MUNICIPAL, EM SEU NOMES SANCIONO A SEGUINTE “em
+
+ARTIGO |9 = FiGA O PODER EXECUTIVO AUTORIZADO Aq JUN TAMENTE COM A COMISSÃO ORGANIZADORA, PROMOVER AS FESTIVIDADES DE CARNAVAL, EM NATÉRCIAS
+
+ARTIGO 29 = ÀS DESPESAS DECORRENTES DO ARTIGO ANTERI OR CORRERÃO POR CONTA DE DOTAÇÕES PRÓPRIAS DO ORÇAMENTO VIGENTE 4 PODENDO O PODER EXECUTIVO ANULAR PARCIAL OU TOTALMENTE OUTRAS DO= TAÇÕES OU MESMO ABRIR CRÉDITO ESPECIAL NO VALOR DE CR$1,000,000,00 (HUM MILHÃO DE CRUZEIROS REAIS)s |
+
+ARTIGO 3º — ESTA LEI ENTRA EM VIGOR NA DATA DE SUA ! PUBLICAÇÃO RETROAGINDO SEUS EFEITOS LEGAIS A |2 DE JANEIRO DE 1994,
+
+PREFEITURA MUNICIPAL DE NATÉRCIAS OB DE FEVEREIRO DE
+
+| 994,
+
+É AIRTON DOS REIS PREFEITO MUNICIPAL

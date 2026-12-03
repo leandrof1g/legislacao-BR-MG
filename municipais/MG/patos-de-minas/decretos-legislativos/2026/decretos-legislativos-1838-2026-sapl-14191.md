@@ -1,0 +1,44 @@
+---
+titulo: "Decreto Legislativo nº 1838, de 27/11/2026"
+tipo: "Decreto Legislativo"
+tipo_na_fonte: "Decreto Legislativo"
+numero: "1838"
+data: "2026-11-27"
+ementa: "CONCEDE A COMENDA DE MÉRITO JURÍDICO “DR. ANTÔNIO LIBÂNIO DA ROCHA” AO SENHOR RAFAEL RODRIGUES DOS REIS."
+municipio: "Patos de Minas"
+uf: "MG"
+codigo_ibge: "3148004"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.patosdeminas.mg.leg.br/norma/14191"
+fonte_texto: "https://sapl.patosdeminas.mg.leg.br/media/sapl/public/normajuridica/2026/14191/1838_comenda_merito_juridico__rafael_rodrigues_dos_reis.pdf"
+sha256_fonte: "1f2076e0b0bfce47c3d996fe75f43c2c173d786e085c528d8fae7aa117f86b59"
+baixado_em: "2026-12-03"
+---
+
+# Decreto Legislativo nº 1838, de 27/11/2026
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+a ?» CÂMARA MUNICIPAL DE PATOS DE MINAS
+
+DECRETO LEGISLATIVO Nº 1838, DE 27 DE NOVEMBRO DE 2026
+
+Concede a Comenda de Mérito Jurídico “Dr. Antônio Libânio da Rocha” ao senhor Rafael Rodrigues dos Reis.
+
+A Câmara Municipal de Patos de Minas decreta e eu, em seu nome, promulgo o seguinte decreto legislativo:
+
+**Art. 1º** Fica concedida ao senhor Rafael Rodrigues dos Reis a Comenda de Mérito Jurídico “Dr. Antônio Libânio da Rocha”.
+
+**Art. 2º** A entrega da respectiva medalha far-se-á em sessão especial, a ser determinada pela Mesa Diretora da Câmara Municipal, em data a ser acertada de comum acordo com o homenageado.
+
+**Art. 3º** Este decreto legislativo entra em vigor na data de sua publicação.
+
+Câmara Municipal de Patos de Minas, 27 de novembro de 2026.
+
+João sta us
+
+Presidente da Câmara Municipal Pd
+
+e PROJETO DE DECRETO LEGISLATIVO Nº 1843/2026, DE AUTORIA DO VEREADOR ISAÍAS MARTINS DE OLIVEIRA.
+
+Rua José de Santana, nº 470, Centro, Patos de Minas - MG, CEP: 38700-052 Tel.: (34)3821.8455 Site: www.camarapatos.mg.gov.br - E-mail: camarapatosOcamarapatos.mg.gov.br

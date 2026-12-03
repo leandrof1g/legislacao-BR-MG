@@ -1,0 +1,46 @@
+---
+titulo: "Lei Ordinária nº 463, de 01/03/1994"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "463"
+data: "1994-03-01"
+ementa: "\"Cria cargo de Inspetor de Alunos e dá outras providências.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/1675"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/1994/1675/lei_463-1994.pdf"
+sha256_fonte: "6c88aebccb5b44832149936bc5e5feaa8519cf9154990c4ec6bf17693056f0e7"
+baixado_em: "2026-12-03"
+---
+
+# Lei Ordinária nº 463, de 01/03/1994
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+A CEP 37524-000 — ESTADO DE MINAS GERAIS
+
+je) PREFEITURA MUNICIPAL DE NATÉRCIA CS? CGC 17 935 412/0001-16
+
+Ed Nº 463/94
+
+CRIA CARGO DE INSPETOR DE ALUNOS E DÁ OUTRAS PROVIDÊNCIAS.
+
+A CÂMARA MUNICIPAL DE NATÉRCIA-MG, APROVOU E EUsPRE FEITO MUNICIPAL EM SEU NOME, SANCIONO A SEGUINTE Let:
+
+ARTIGO |29 — FICA CRIADO NO QUADRO DE PESSOAL DESTA! PREFEITURA, O CARGO DE INSPETOR DE ALUNOS, PARA ATENDER AS NE CESSIDADES DO SETOR DE EDUCAÇÃO DO MUNICÍPIO,
+
+ARTIGO 2º - O CARGO CRIADO TERÁ DI(UMA) VAGA PARA ! NOMEAÇÃO s QUANDO DA REALIZAÇÃO DO CONCURSO OU DE LIVRE CONTRA TAÇÃOs ENQUANTO NÃO HOUVER CONCURSADO.«
+
+ARTIGO 39 — À REMUNERAÇÃO DO CARGO DE INSPETOR DE ! ALUNOS SERÁ ESTIPULADA DE ACORDO COM SEU DESEMPENHO CONDI SEN- TE COM SUA FUNÇÃO E DE COMUM ACORDO COM O PREFEITO MUNICIPAL. ARTIGO 42 — ESTA LEI ENTRARÁ EM VIGOR NA DATA DE SUA PUBLICA- ÇÃO, RETROAGINDO A |2 DE FEVEREIRO OS EFEITOS LEGAIS.
+
+PUBLIQUE-SE E REGISTRE-SE,
+
+CUMPRA-SE«
+
+NATÉRCIAs O] DE MARÇO DE | 994,
+
+. Ea ÁIRTO (1 E
+
+PREFEITO MUNICIPAL

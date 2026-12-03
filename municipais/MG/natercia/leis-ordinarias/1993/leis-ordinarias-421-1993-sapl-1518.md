@@ -1,0 +1,78 @@
+---
+titulo: "Lei Ordinária nº 421, de 04/05/1993"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "421"
+data: "1993-05-04"
+ementa: "\"Concede reajuste de vencimentos ao pessoal da Prefeitura Municipal.\""
+municipio: "Natércia"
+uf: "MG"
+codigo_ibge: "3144409"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.natercia.mg.leg.br/norma/1518"
+fonte_texto: "https://sapl.natercia.mg.leg.br/media/sapl/public/normajuridica/1993/1518/lei_421-1993.pdf"
+sha256_fonte: "3918436b354c3696e5424f22ab72dfe9612ccab378ea20f376004c42c7ac98c2"
+baixado_em: "2026-12-03"
+---
+
+# Lei Ordinária nº 421, de 04/05/1993
+
+PREFEITURA MUNICIPAL DE NAT±RCIA CEP 37524-000 - ESTADO DE MINAS GERAIS
+
+LEI ======# Ng 421/93
+
+CONCEDE REAJuSTE DE VENCIMENTOS AO
+
+PESSOAL DA PREFEITURA MUNICIPAL.
+
+A CfsMARA MljNICIPAL DE NATE'RCIA| ESTADO DE MINAS
+
+GERAls, APRovob I Eu, PREFEITO MUNlclpAL, EFed sEu NONE SAN-
+
+CIONO A SEGUINTE LEI:
+
+ART.19 -FICAM REAJUSTADOS NO MESMO l'NDICE DO
+
+SALA'RIO MfN"O! CONCE0lDO PELO GOVERNO FEDERAL, OS VENCIMEN .i TOS DO PESSOAL 0A PREFEITURA MUNICIPAL DE NATE'ftcIA| ESTADO
+
+DE MINAS GERAIS| A PARTIR C}E 19 DE MAIO DE 1993|COMPREENDEN \_:\_\_\_\_:\_
+
+DO OS ESTATUTA'RIOS| CELETISTAS! ATIVosi lNATIVOS I PENSIONIS :'\_ :\_
+
+TAS,
+
+ART\* 29 -OS REAJUSTES DE QUE .TRATA 0 ART. ANTE-
+
+RIOR INC!DIRfio SOBBE OS VENCIMENTOS PERCEBIDOS NO M£S DE A-
+
+BRIL DE 1993.
+
+ART. 39 -OS PAGAMENTOS DOS REAJUSTES PREVISTOS'
+
+'1 NESTA
+
+TO LEI
+
+VIGENTEi coftREftzo
+
+PODENDO POR
+
+C} CONTA DE
+
+EXECuTIVO, DOTA§OEs
+
+SE LI
+
+NECESSA+PIoi pR6pp.IAs DO c`BeAMEN
+
+ABRIR CRE'D!- i\_\_]=
+
+TOS SUPLEMENTARES ATE' a LIMITE| !NUTILIZANDO PARCIALMENTE Ou - TOTALMENTE OuTRAs DOTA§OEs DO MESMO oReAMENTO, Ou COM OuTROs
+
+RECuRSOS LEGAIS PP,EVISTOS EM LEI.
+
+ART. 49 -ESTA LEI ENTRA EM vleoR NA DATA DE SUA \*,\*, PuBLICA§AO, BEvOGANDCJ As Dlsposl€PEs Erif, cONTRA'RIO.
+
+PREFEITURA MUNICIPAL DE NATE'RCIA-MGi04 @E ItJIAIQ '
+
+DE 1993.

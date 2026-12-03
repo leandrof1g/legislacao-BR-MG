@@ -974,7 +974,7 @@
    "sapl_manual": false
   },
   "3145505": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Olímpio Noronha",
    "normas_na_fonte": 266,
    "pasta": "olimpio-noronha",
@@ -1262,7 +1262,7 @@
    "sapl_manual": false
   },
   "3158805": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Santana do Jacaré",
    "normas_na_fonte": 494,
    "pasta": "santana-do-jacare",
@@ -1397,7 +1397,7 @@
    "sapl_manual": false
   },
   "3165800": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Senador José Bento",
    "normas_na_fonte": 212,
    "pasta": "senador-jose-bento",
@@ -1541,7 +1541,7 @@
    "sapl_manual": false
   },
   "3170479": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Uruana de Minas",
    "normas_na_fonte": 949,
    "pasta": "uruana-de-minas",
