@@ -344,7 +344,7 @@
    "sapl_manual": false
   },
   "3116407": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Claraval",
    "normas_na_fonte": 1508,
    "pasta": "claraval",
@@ -947,7 +947,7 @@
    "sapl_manual": false
   },
   "3144409": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Natércia",
    "normas_na_fonte": 2061,
    "pasta": "natercia",
@@ -1001,7 +1001,7 @@
    "sapl_manual": false
   },
   "3146008": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "Ouro Fino",
    "normas_na_fonte": 4779,
    "pasta": "ouro-fino",
