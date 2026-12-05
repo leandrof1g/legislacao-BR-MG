@@ -1,0 +1,174 @@
+---
+titulo: "Lei Ordinária nº 242, de 26/12/2001"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "242"
+data: "2001-12-26"
+ementa: "AUTORIZA A ABERTURA DE CRÉDITOS SUPLEMENTARES AO ORÇAMENTO GERAL DO MUNICÍPIO, EM FAVOR DE DIVERSOS DEPARTAMENTOS,NO VALOR DE R$500.000,00."
+municipio: "Tocantins"
+uf: "MG"
+codigo_ibge: "3169000"
+versao_texto: "texto integral anexado no SAPL municipal"
+fonte: "https://sapl.tocantins.mg.leg.br/norma/347"
+fonte_texto: "https://sapl.tocantins.mg.leg.br/media/sapl/public/normajuridica/2001/347/lei_no242_de_2001.pdf"
+sha256_fonte: "0b49369545ef93248e83e474e56a02f12bdb45f78cb6c91cb34a7ff06a10eac7"
+baixado_em: "2026-12-05"
+---
+
+# Lei Ordinária nº 242, de 26/12/2001
+
+> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+
+PR pr PAM PREFEITURA MUNICIPAL DE TOCANTINS
+
+TOCANTINS ESTADO DE MINAS GERAIS
+
+LEI Nº 242/2001 De 26 de dezembro de 20041.
+
+AUTORIZA A ABERTURA DE CRÉDITOS SUPLEMENTARES AO ORÇAMENTO GERAL DO MUNICIPIO, EM FAVOR DE DIVERSOS DEPARTAMENTOS, NO VALOR DE R$ 500.000,00.
+
+Ã O Povo do Município de Tocantins, por seus representantes na
+
+tro Câmara Municipal, aprovou e eu, Prefeito Municipal, sanciono a seguinte Lei:
+
+**Art. 4º** - Fica o Executivo Municipal autorizado a abrir, mediante
+
+decreto, créditos suplementares no valor de R$ 500.000,00 (quinhentos mil reais), em favor de diversos Departamentos, para reforçar dotações do
+
+orçamento vigente, conforme Anexo |, parte integrante da presente Lei.
+
+**Art. 2º** - Para ocorrer o disposto no artigo anterior serão utilizados recursos provenientes de excesso de arrecadação, conforme disposto no inciso ido $ 1º do Art. 43 da Lei Federal nº 4320/64, no valor de R$ 500.000,00
+
+= (quinhentos mil reais).
+
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 15 de dezembro de 2001.
+
+Gabinete do Prefeito Municipal de Tocantins, 26 de dezembro de 2001
+
+“
+
+Pe Fábio de Paiva Gardoni
+
+Prefeito Municipal
+
+Av. Padre Macário, 129 - CEP 36512-000 pmtocquai.com.br PABX: (32) 3574-1319 - Tocantins - M
+
+PD pr APM PREFEITURA MUNICIPAL DE TOCANTINS
+
+TOCANTINS ESTADO DE MINAS GERAIS
+
+ANEXO I | | FICHA DOTAÇÃO ELEMENTO VALOR ESTIMADO ATÉ DEZEMBRO/2001 R$ 08 2.1.04.14.080.2 3.1.2.0 1.000,00 12 2.1.04.18.111.2 32:22 2.500,00 17 2.2.03.07.021.2 EN e 1.000,00 20 2.2.03.07.021.2 3.132 3.000,00 Fá 21 2.2.03.07.021.2.09 tão 2.000,00 22 2.2.03.07.021.2.10 3132 500,00 25 2.2.03.30.177.2 3.132 300,00 NEEi 2.3.03.08.024.2 ER po 1.500,00 UMEE 2.3.03.08.030.2 3.1.3.2 2.000,00 41 2.3.03.08.033.2 43.51 2.000,00 44 2.3.03.08.033.2 4.3.5.1 5.200,00 49 2.4.08.07.021.2 3.1.2.0 650,00 50 2.4.08.07.021.2 3.1.3.2 500,00 55 2.408.41.185.2 E VE 500,00 63 2.4.0842.1882 3.1.2.0 1.000,00 57/4 74 2.4.08.47.239.2 3.1.2.0 1.000,00 76 2.4.08.47.239.2 3.132 2.000,00 o 77 2.4.08.47.427.2 3.1.2.0 3.000,00 84 2.4.08.49.252.2 3.1.3.2 1.200,00 85 2.4.08.82.492.2 3113 5.000,00 86 2.4.08.82.492.2 3113 2.500,00 91 2.5.13.75.428.2 3.1.2.0 2.000,00 92 2.5.13.75.4282 3.1.3.2 2.090,00 96 2.5.13.75.4282 3.1.2.0 300,00 97 2.5.13.75.431.2 3.1.2.0 9.000,00 108 12.6.15.82492.2 3.1.1.3 10.000,00 109 12.615.824922 3.1.1.3 13.000,00 W1 2.6.15.82.492.2 - 3280 6.000,00 13 127.03.07.025.2 3.1.2.0 1.000,00 138 12:7.10.60.575.2 3.1.3.2 2.000,00 143 |2.7.13.764472 3.1.2.0 3.000,00
+
+Av. Padre Macário, 129 - CEP 36512-000 pmtocquai.com.br PABX: (32) 3574-1319 - Tocantins - MG
+
+PREFEITURA MUNICIPAL DE TOCANTINS
+
+144 2.7.13.76.447.2 3432 7.000,00
+
+147 2.7.13.76.449.2 31.20 2.500,00
+
+159 2.7.16.88.534.2 3.12.0 3.000,00
+
+81 2.4.08.48.247.2 SL,3.2 240,00
+
+82 2.4.08.82.247.2 BULZO 220,00
+
+83 2.4.08.48.247.2 13.2 2.600,00
+
+84 2.4.08.49.252.2 3.43.2 1.000,00
+
+87 2.4.08.82.249.2 352,3.9 160,00
+
+88 2.5.13.75.428.1 4.1.2.0 300,00
+
+90 2.5.13.75.428.2 3.1.1.1.01 48.000,00
+
+gil 93 2.5.13.75.428.2 SA 800,00 95 2.5.13.75.428.2 311,1.0] 24.000,00
+
+102 2.6.15.81.486.2 Sb2:0 2.000,00
+
+103 2.6.15.81.486.2 Mob do 600,00
+
+106 2.6.15.81.486.2 3.2.5.9 1.000,00
+
+Ho 2.6.15.82.492.2 258 220,00
+
+112 2.7.03.07.021.1 4.1.1.0 700,00
+
+115 2.7.08.41.185.1 4.1.1.0 1.900,00
+
+116 2.7.08.42.188.1 4.1.1.0 200,00
+
+119 2.7.10.57.316.2 54 2YU 100,00
+
+120 2/010.58 323.2 3.1.1.1.01 7.500,00
+
+121 2.7.10.60.269.1 4.1.1.0 1.000,00
+
+o EB 2.7.10.60.325.2 3.1.1.1.01 7.000,00 w EHEZS 2.7.10.60.325.2 5120 750,00 126 2.7.10.60.325.2 2,1.8.2 1.000,00
+
+128 2.7.10.60.326.2 3:1,4,101 4.000,00
+
+129 2.1.10.60.326.2 Dub A) 70,00
+
+130 2.7.10.60.326.2 BL 100,00
+
+IR Er 2.7.10.60.327.2 Ed Da 20,00 REDE 2.7.10.60.328.2 JL. 1.101 3.500,00 134 2.7.10.60.328.2 SO 200,00 136 2.1.10.60.575.2 3.1.1.1.01 10.000,00
+
+157 2.7.10.60.575.2 3.1.2.0 700,00
+
+138 2.7.10.60.575.2 1132 1.600,00
+
+139 2.7.13.75.4281 4.1.1.0 800,00
+
+140 2.7.13.76.447.1 4.1.2.0 400,00
+
+142 2.7.13.76.447,2 SALIM 6.600,00
+
+Av. Padre Macário, 129 - CEP 36512-000 pmiocQuai.com.br PABX: (32) 3574-1319 - Tocantins - MG
+
+PREFEITURA MUNICIPAL DE TOCANTINS
+
+145 12.713.76.449.1 4.1.1.0 100,00 146 12.713.76.449.2 3.1.1.1.01 3.400,00 155 12.7.16.88.5341 4.1.2.0 2.000,00 156 |2.7.16.88.534.1 4.1.1.0 1.000,00 157º |2.7.16.88.534.2 1.1.0] 18.000,00 159 |2.7.16.88.5342 3.1.2.0 1.000,00 01 2.1.03.07.021.2 4.1.2.0 1.200,00 02 2.1.03.07.020.1 4.1.2.0 1.000,00 03 2.1.03.07.020.2 3.1.1.1.01 25.000,00 04 2.1.03.07.020.2 3.1.2.0 1.800,00
+
+tó 05 2.1.03.07.020.2 3182 1.700,00 09 2.1.04.15.087.2 3.1.1.1.01 1.000,00 13 2.1.04.18.112.2 Yano! 2.500,00 14 2.1.04.18.112.2 3.1.2.0 700,00 15 2.1.04.18.112.2 3.1.3.2 1.000,00 i6 22.03.07.021.1 4.1.2.0 360,00 18 2.2.03.07.021.2 3.1.1.1.01 6.500,00 19 2.2.03.07.021.2 3.1.2.0 1.000,00 D1 2.2.03.07.021.2 3.1.3.2 1.000,00 167º 122.03.07.021.2 3255 1.000,00 22 2.2.03.07.217.2 3.1.3.2 150,00
+
+KAITDA 2.2.03.30.177.2 3.1.2.0 1.000,00 BS 2.2.03.30.177.2 3.1.3.2 180,00
+
+tú THE: 2.2.05.22.136.2 3.1.2.0 240,00
+
+28 2.2.05.22.136.2 3.1.3.2 250,00 Var 2.3.01.01.001.2 52.11 23.000,00 BE 2.3.03.08.024.2 3.1.3.2 900,00
+
+32 2.3.03.08.030.1 41.20 300,00
+
+33 2.3.03.08.030.2 BNSNLIO! 12.000,00
+
+35 2.3.03.08.030.2 3.1.2.0 900,00
+
+37 2.3.03.08.032.1 4.1.2.0 200,00
+
+38 2.3.03.08.032.2 3.1.1.1.01 4.700,00
+
+39 2.3.03.08.032.2 3.1.2.0 350,00
+
+40 2.3.03.08.032.2 3.1.3.2 1.200,00
+
+42 2.3.03.08.033.2 4.3.5.1.02 1.900,00
+
+43 2.3.03.08.033.2 43.5.1.03 4.500,00
+
+166 12.3.03.08.033.2 31192 3.000,00
+
+Av. Padre Macário, 129 - CEP 36512-000 pmtocQuai.com.br PABX: (32) 3574-1319 - Tocantins - MG
+
+BM ui MM PREFEITURA MUNICIPAL DE TOCANTINS
+
+TOCANTINS
+
+nº) > bo) > A
+
+46 2.3.03.30.177.2 EM Re 50,00 47 2.4.08.07.021.2 3.1.1.1.01 2.500,00 51 2.4.08.07.025.2 3.1.2.0 20,00 52 24.08.41.185.1 4.1.2.0 100,00 53 2408.41.185.2 BLIIUl 23.000,00 54 2.4.08.41.185.2 3.1.2.0 1.300,00 57 2.4.08.41.190.2 3.1.1.1.01 34.000,00 60 2.408.42.188.1 4.1.2.0 300,00 61 2.4.08.42.188.2 SEIO! 39.250,00 64 2.408.42.188.2 SHIçS. 1.100,00 65 24.08.42.188.2 3.2.2.4 42.000,00 n 2.4.08.46.224.2 S142.0 100,00 73 2.4.08.47.239.1 41.20 1.600,00 74 2.4.08.47.239.2 e 2.000,00 fê. 2.4.08.48.247.2 3.1.1.1.0] 1.000,00 80 2.4.08.48.247.2 31260 30,00
+
+A
+
+Av. Padre Macário, 129 - CEP 36512-000 pmiocquai.com.br PABX: (32) 3574-1319 - Tocantins - MG
