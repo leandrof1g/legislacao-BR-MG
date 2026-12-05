@@ -12,10 +12,10 @@ codigo_ibge: "3106200"
 id_norma: "2c907f7640ab205e0140e45ca09a00ee"
 versao_texto: "publicada pela CMBH"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15317/2013"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7640ab205e0140e463e98700f8"
-id_documento: "2c907f7640ab205e0140e463e98700f8"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a2130373d301db"
+id_documento: "2c907f76a1e3a31801a2130373d301db"
 sha256_fonte: "7bfeaa9f8b51ed79b91c592965b804b3f3676b8850971ab13444bc81fb0be082"
-baixado_em: "2026-10-23"
+baixado_em: "2026-12-05"
 ---
 
 # Decreto nº 15317/2013
