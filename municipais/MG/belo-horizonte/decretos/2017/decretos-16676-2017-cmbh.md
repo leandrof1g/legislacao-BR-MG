@@ -12,10 +12,10 @@ codigo_ibge: "3106200"
 id_norma: "2c907f765e2e80f6015e573f3f2c007d"
 versao_texto: "atualizada (CMBH)"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16676/2017"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1a615d9420308"
-id_documento: "2c907f76a10b73fb01a1a615d9420308"
-sha256_fonte: "88e7424e2cb6bf7eb369e1471eb92851b76222c615d3a941b8d388db3f159173"
-baixado_em: "2026-11-10"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a23b88c179026b"
+id_documento: "2c907f76a1e3a31801a23b88c179026b"
+sha256_fonte: "54affae440c2cd94448b09fc9207a2bff7db167d975af4372c8db3ccc88a39c2"
+baixado_em: "2026-12-13"
 ---
 
 # Decreto nº 16676/2017
@@ -23,6 +23,8 @@ baixado_em: "2026-11-10"
 DECRETO Nº 16.676, DE 31 DE AGOSTO DE 2017
 
 Republicado em 04/10/2017
+
+REVOGADO PELO DECRETO Nº 19.856, DE 2/12/2026 (ART. 18)
 
 Dispõe sobre a codificação e a forma de recrutamento dos cargos de provimento em comissão de que trata a Lei nº 11.065, de 1º de agosto de 2017, e dá outras providências.
 
@@ -270,7 +272,7 @@ Prefeito de Belo Horizonte
 
 ## Anexos e outros documentos
 
-- [dec16676-anexos-atual.doc](https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a1aba983e60315)
+- [dec16676-anexos-atual.doc](https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a227fdbfdb0215)
 
 ## Observações da CMBH
 
