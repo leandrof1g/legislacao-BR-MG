@@ -9,11 +9,11 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Contagem | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3681 | completa |
 | Juiz de Fora | 540.756 | **sem fonte automática** | 0 | — |
 | Montes Claros | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 27 | completa |
-| Betim | 411.846 | **sem fonte automática** | 677 | — |
+| Betim | 411.846 | **sem fonte automática** | 703 | — |
 | Uberaba | 337.836 | **sem fonte automática** | 0 | — |
 | Ribeirão das Neves | 329.794 | **sem fonte automática** | 2 | — |
 | Governador Valadares | 257.171 | **sem fonte automática** | 0 | — |
-| Divinópolis | 231.091 | SAPL ([sapl.divinopolis.mg.leg.br](https://sapl.divinopolis.mg.leg.br)) | 20840 | completa |
+| Divinópolis | 231.091 | SAPL ([sapl.divinopolis.mg.leg.br](https://sapl.divinopolis.mg.leg.br)) | 20843 | completa |
 | Ipatinga | 227.731 | **sem fonte automática** | 0 | — |
 | Sete Lagoas | 227.397 | SAPL ([sapl.setelagoas.mg.leg.br](https://sapl.setelagoas.mg.leg.br)) | 11013 | completa |
 | Santa Luzia | 219.132 | **sem fonte automática** | 0 | — |
@@ -29,24 +29,24 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Barbacena | 125.317 | **sem fonte automática** | 0 | — |
 | Araguari | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 145 | completa |
 | Itabira | 113.343 | **sem fonte automática** | 0 | — |
-| Passos | 111.939 | **sem fonte automática** | 23743 | — |
+| Passos | 111.939 | **sem fonte automática** | 25011 | — |
 | Nova Lima | 111.697 | SAPL ([sapl.novalima.mg.leg.br](https://sapl.novalima.mg.leg.br)) | 26 | completa |
-| Araxá | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9589 | completa |
+| Araxá | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9591 | completa |
 | Nova Serrana | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | completa |
-| Lavras | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8953 | completa |
+| Lavras | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8954 | completa |
 | Coronel Fabriciano | 104.736 | SAPL ([sapl.coronelfabriciano.mg.leg.br](https://sapl.coronelfabriciano.mg.leg.br)) | 4057 | completa |
 | Muriaé | 104.108 | SAPL ([sapl.muriae.mg.leg.br](https://sapl.muriae.mg.leg.br)) | 8700 | completa |
 | Ubá | 103.365 | SAPL ([sapl.uba.mg.leg.br](https://sapl.uba.mg.leg.br)) | 5745 | completa |
 | Ituiutaba | 102.217 | **sem fonte automática** | 0 | — |
 | Itaúna | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7151 | completa |
 | Pará de Minas | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | completa |
-| Paracatu | 94.023 | **sem fonte automática** | 1833 | — |
+| Paracatu | 94.023 | **sem fonte automática** | 1916 | — |
 | Itajubá | 93.073 | **sem fonte automática** | 0 | — |
 | Manhuaçu | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 6067 | em andamento |
 | São João del Rei | 90.225 | **sem fonte automática** | 0 | — |
 | Patrocínio | 89.826 | SAPL ([sapl.patrocinio.mg.leg.br](https://sapl.patrocinio.mg.leg.br)) | 3069 | completa |
 | Caratinga | 87.360 | **sem fonte automática** | 0 | — |
-| Unaí | 86.619 | SAPL ([sapl.unai.mg.leg.br](https://sapl.unai.mg.leg.br)) | 11449 | completa |
+| Unaí | 86.619 | SAPL ([sapl.unai.mg.leg.br](https://sapl.unai.mg.leg.br)) | 11450 | completa |
 | Esmeraldas | 85.598 | SAPL ([sapl.esmeraldas.mg.leg.br](https://sapl.esmeraldas.mg.leg.br)) | 0 | completa |
 | Timóteo | 81.579 | SAPL ([sapl.timoteo.mg.leg.br](https://sapl.timoteo.mg.leg.br)) | 8262 | completa |
 | Curvelo | 80.665 | **sem fonte automática** | 0 | — |
@@ -73,7 +73,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | São Francisco | 52.762 | SAPL ([sapl.saofrancisco.mg.leg.br](https://sapl.saofrancisco.mg.leg.br)) | 2999 | completa |
 | Campo Belo | 52.277 | SAPL ([sapl.campobelo.mg.leg.br](https://sapl.campobelo.mg.leg.br)) | 0 | completa |
 | Bom Despacho | 51.737 | SAPL ([sapl.bomdespacho.mg.leg.br](https://sapl.bomdespacho.mg.leg.br)) | 2433 | completa |
-| Lagoa da Prata | 51.412 | SAPL ([sapl.lagoadaprata.mg.leg.br](https://sapl.lagoadaprata.mg.leg.br)) | 5604 | completa |
+| Lagoa da Prata | 51.412 | SAPL ([sapl.lagoadaprata.mg.leg.br](https://sapl.lagoadaprata.mg.leg.br)) | 5605 | completa |
 | Leopoldina | 51.145 | **sem fonte automática** | 0 | — |
 | Guaxupé | 50.911 | **sem fonte automática** | 0 | — |
 | Bocaiúva | 48.032 | SAPL ([sapl.bocaiuva.mg.leg.br](https://sapl.bocaiuva.mg.leg.br)) | 78 | completa |
@@ -85,11 +85,11 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | São Lourenço | 44.798 | **sem fonte automática** | 1 | — |
 | Santos Dumont | 42.406 | **sem fonte automática** | 0 | — |
 | Arcos | 41.416 | SAPL ([sapl.arcos.mg.leg.br](https://sapl.arcos.mg.leg.br)) | 4688 | completa |
-| São Gotardo | 40.910 | SAPL ([sapl.saogotardo.mg.leg.br](https://sapl.saogotardo.mg.leg.br)) | 1985 | completa |
+| São Gotardo | 40.910 | SAPL ([sapl.saogotardo.mg.leg.br](https://sapl.saogotardo.mg.leg.br)) | 1987 | completa |
 | Santa Rita do Sapucaí | 40.635 | **sem fonte automática** | 0 | — |
 | Andradas | 40.553 | SAPL ([sapl.andradas.mg.leg.br](https://sapl.andradas.mg.leg.br)) | 977 | completa |
 | Almenara | 40.364 | **sem fonte automática** | 0 | — |
-| Salinas | 40.178 | **sem fonte automática** | 3351 | — |
+| Salinas | 40.178 | **sem fonte automática** | 3366 | — |
 | Boa Esperança | 39.848 | **sem fonte automática** | 0 | — |
 | Capelinha | 39.626 | **sem fonte automática** | 0 | — |
 | Oliveira | 39.262 | **sem fonte automática** | 0 | — |
@@ -103,7 +103,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Jaíba | 37.660 | **sem fonte automática** | 0 | — |
 | Matozinhos | 37.618 | SAPL ([sapl.matozinhos.mg.leg.br](https://sapl.matozinhos.mg.leg.br)) | 4 | completa |
 | Porteirinha | 37.438 | **sem fonte automática** | 0 | — |
-| Sarzedo | 36.844 | SAPL ([sapl.sarzedo.mg.leg.br](https://sapl.sarzedo.mg.leg.br)) | 1640 | completa |
+| Sarzedo | 36.844 | SAPL ([sapl.sarzedo.mg.leg.br](https://sapl.sarzedo.mg.leg.br)) | 1643 | completa |
 | Piumhi | 36.062 | SAPL ([sapl.piumhi.mg.leg.br](https://sapl.piumhi.mg.leg.br)) | 4738 | completa |
 | Nanuque | 35.038 | **sem fonte automática** | 0 | — |
 | São Joaquim de Bicas | 34.348 | **sem fonte automática** | 0 | — |
@@ -112,7 +112,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Taiobeiras | 33.050 | **sem fonte automática** | 0 | — |
 | Itamarandiba | 32.948 | SAPL ([sapl.itamarandiba.mg.leg.br](https://sapl.itamarandiba.mg.leg.br)) | 11 | completa |
 | Guanhães | 32.244 | **sem fonte automática** | 0 | — |
-| Ouro Fino | 32.094 | SAPL ([sapl.ourofino.mg.leg.br](https://sapl.ourofino.mg.leg.br)) | 4683 | completa |
+| Ouro Fino | 32.094 | SAPL ([sapl.ourofino.mg.leg.br](https://sapl.ourofino.mg.leg.br)) | 4685 | completa |
 | Brasília de Minas | 32.025 | **sem fonte automática** | 0 | — |
 | Carangola | 31.240 | SAPL ([sapl.carangola.mg.leg.br](https://sapl.carangola.mg.leg.br)) | 1 | completa |
 | Pompéu | 31.047 | SAPL ([sapl.pompeu.mg.leg.br](https://sapl.pompeu.mg.leg.br)) | 0 | completa |
@@ -132,7 +132,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Monte Santo de Minas | 20.890 | SAPL ([sapl.montesantodeminas.mg.leg.br](https://sapl.montesantodeminas.mg.leg.br)) | 2930 | completa |
 | Conselheiro Pena | 20.824 | **sem fonte automática** | 0 | — |
 | Campestre | 20.696 | SAPL ([sapl.campestre.mg.leg.br](https://sapl.campestre.mg.leg.br)) | 1742 | completa |
-| Manhumirim | 20.613 | SAPL ([sapl.manhumirim.mg.leg.br](https://sapl.manhumirim.mg.leg.br)) | 3656 | completa |
+| Manhumirim | 20.613 | SAPL ([sapl.manhumirim.mg.leg.br](https://sapl.manhumirim.mg.leg.br)) | 3660 | completa |
 | Paraisópolis | 20.445 | **sem fonte automática** | 1 | — |
 | Vazante | 19.975 | **sem fonte automática** | 0 | — |
 | Ipanema | 19.522 | SAPL ([sapl.ipanema.mg.leg.br](https://sapl.ipanema.mg.leg.br)) | 0 | completa |
@@ -150,7 +150,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Astolfo Dutra | 14.138 | **sem fonte automática** | 0 | — |
 | Campos Altos | 12.979 | SAPL ([sapl.camposaltos.mg.leg.br](https://sapl.camposaltos.mg.leg.br)) | 3215 | completa |
 | Itatiaiuçu | 12.966 | SAPL ([sapl.itatiaiucu.mg.leg.br](https://sapl.itatiaiucu.mg.leg.br)) | 2399 | completa |
-| Itapeva | 12.692 | SAPL ([sapl.itapeva.mg.leg.br](https://sapl.itapeva.mg.leg.br)) | 1323 | completa |
+| Itapeva | 12.692 | SAPL ([sapl.itapeva.mg.leg.br](https://sapl.itapeva.mg.leg.br)) | 1325 | completa |
 | Dores do Indaiá | 12.630 | SAPL ([sapl.doresdoindaia.mg.leg.br](https://sapl.doresdoindaia.mg.leg.br)) | 2816 | completa |
 | Cambuquira | 12.313 | SAPL ([sapl.cambuquira.mg.leg.br](https://sapl.cambuquira.mg.leg.br)) | 139 | completa |
 | Mato Verde | 12.038 | **sem fonte automática** | 0 | — |
@@ -166,7 +166,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Durandé | 7.817 | SAPL ([sapl.durande.mg.leg.br](https://sapl.durande.mg.leg.br)) | 133 | completa |
 | Jacuí | 7.495 | SAPL ([sapl.jacui.mg.leg.br](https://sapl.jacui.mg.leg.br)) | 528 | completa |
 | Cabeceira Grande | 6.627 | SAPL ([sapl.cabeceiragrande.mg.leg.br](https://sapl.cabeceiragrande.mg.leg.br)) | 1496 | completa |
-| São Sebastião da Bela Vista | 6.387 | SAPL ([sapl.saosebastiaodabelavista.mg.leg.br](https://sapl.saosebastiaodabelavista.mg.leg.br)) | 1750 | completa |
+| São Sebastião da Bela Vista | 6.387 | SAPL ([sapl.saosebastiaodabelavista.mg.leg.br](https://sapl.saosebastiaodabelavista.mg.leg.br)) | 1758 | completa |
 | Heliodora | 6.134 | SAPL ([sapl.heliodora.mg.leg.br](https://sapl.heliodora.mg.leg.br)) | 2817 | completa |
 | Nova União | 5.909 | **sem fonte automática** | 0 | — |
 | Bonfinópolis de Minas | 5.528 | SAPL ([sapl.bonfinopolisdeminas.mg.leg.br](https://sapl.bonfinopolisdeminas.mg.leg.br)) | 1 | em andamento |

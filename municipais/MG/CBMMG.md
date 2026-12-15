@@ -11,11 +11,11 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Contagem | 2º BBM (1º COB) | Batalhão BM | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3681 | sim |
 | Juiz de Fora | 4º BBM (3º COB) | Batalhão BM / PEMAD | 540.756 | não encontrado — sem coletor | 0 | não |
 | Montes Claros | 7º BBM (4º COB / CEOA) | Batalhão BM / 3ª CEOA / PEMAD / PBRESC | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 27 | sim |
-| Betim | 2º BBM (1º COB) | Posto Avançado BM | 411.846 | Instar da prefeitura | 677 | sim |
+| Betim | 2º BBM (1º COB) | Posto Avançado BM | 411.846 | Instar da prefeitura | 703 | sim |
 | Uberaba | 8º BBM (2º COB / CEB) | Batalhão BM / 4ª CEOA / PEMAD / PBRESC | 337.836 | Leis Municipais — sem coletor | 0 | não |
 | Ribeirão das Neves | 2º BBM (1º COB) | Pelotão BM | 329.794 | Leis Municipais — sem coletor | 2 | não |
 | Governador Valadares | 6º BBM (5º COB) | Batalhão BM | 257.171 | site próprio — sem coletor | 0 | não |
-| Divinópolis | 10º BBM (1º COB) | Batalhão BM | 231.091 | SAPL ([sapl.divinopolis.mg.leg.br](https://sapl.divinopolis.mg.leg.br)) | 20840 | sim |
+| Divinópolis | 10º BBM (1º COB) | Batalhão BM | 231.091 | SAPL ([sapl.divinopolis.mg.leg.br](https://sapl.divinopolis.mg.leg.br)) | 20843 | sim |
 | Ipatinga | 11º BBM (5º COB) | Batalhão BM | 227.731 | Leis Municipais — sem coletor | 0 | não |
 | Sete Lagoas | 5ª Cia Ind (1º COB) | Companhia Ind. BM | 227.397 | SAPL ([sapl.setelagoas.mg.leg.br](https://sapl.setelagoas.mg.leg.br)) | 11013 | sim |
 | Santa Luzia | 3º BBM (1º COB) | Pelotão BM | 219.132 | site próprio — sem coletor | 0 | não |
@@ -30,23 +30,23 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Barbacena | 2ª Cia Ind (3º COB) | Companhia Ind. BM | 125.317 | Leis Municipais — sem coletor | 0 | não |
 | Araguari | 5º BBM (2º COB) | Companhia BM | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 145 | sim |
 | Itabira | 11º BBM (5º COB) | Pelotão BM | 113.343 | site próprio — sem coletor | 0 | não |
-| Passos | 1ª Cia Ind (6º COB) | Companhia BM | 111.939 | Instar da prefeitura | 23743 | sim |
-| Araxá | 8º BBM (2º COB) | Companhia BM | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9589 | sim |
+| Passos | 1ª Cia Ind (6º COB) | Companhia BM | 111.939 | Instar da prefeitura | 25011 | sim |
+| Araxá | 8º BBM (2º COB) | Companhia BM | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9591 | sim |
 | Nova Serrana | 10º BBM (1º COB) | Companhia BM | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | sim |
-| Lavras | 9º BBM (6º COB) | Companhia BM | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8953 | sim |
+| Lavras | 9º BBM (6º COB) | Companhia BM | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8954 | sim |
 | Coronel Fabriciano | 11º BBM (5º COB) | Pelotão BM | 104.736 | SAPL ([sapl.coronelfabriciano.mg.leg.br](https://sapl.coronelfabriciano.mg.leg.br)) | 4057 | sim |
 | Muriaé | 4º BBM (3º COB) | Pelotão BM | 104.108 | SAPL ([sapl.muriae.mg.leg.br](https://sapl.muriae.mg.leg.br)) | 8700 | sim |
 | Ubá | 4º BBM (3º COB) | Companhia BM | 103.365 | SAPL ([sapl.uba.mg.leg.br](https://sapl.uba.mg.leg.br)) | 5745 | sim |
 | Ituiutaba | 5º BBM (2º COB) | Pelotão BM | 102.217 | site próprio — sem coletor | 0 | não |
 | Itaúna | 10º BBM (1º COB) | Pelotão BM | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7151 | sim |
 | Pará de Minas | 10º BBM (1º COB) | Companhia BM | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | sim |
-| Paracatu | 12º BBM (2º COB) | Pelotão BM | 94.023 | Instar da prefeitura | 1833 | sim |
+| Paracatu | 12º BBM (2º COB) | Pelotão BM | 94.023 | Instar da prefeitura | 1916 | sim |
 | Itajubá | 7ª Cia Ind (6º COB) | Pelotão BM | 93.073 | site próprio — sem coletor | 0 | não |
 | Manhuaçu | 11º BBM (5º COB) | Companhia BM | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 6067 | sim |
 | São João del Rei | 2ª Cia Ind (3º COB) | Pelotão BM | 90.225 | não encontrado — sem coletor | 0 | não |
 | Patrocínio | 12º BBM (2º COB) | Companhia BM | 89.826 | SAPL ([sapl.patrocinio.mg.leg.br](https://sapl.patrocinio.mg.leg.br)) | 3069 | sim |
 | Caratinga | 11º BBM (5º COB) | Pelotão BM | 87.360 | site próprio — sem coletor | 0 | não |
-| Unaí | 12º BBM (2º COB) | Companhia BM | 86.619 | SAPL ([sapl.unai.mg.leg.br](https://sapl.unai.mg.leg.br)) | 11449 | sim |
+| Unaí | 12º BBM (2º COB) | Companhia BM | 86.619 | SAPL ([sapl.unai.mg.leg.br](https://sapl.unai.mg.leg.br)) | 11450 | sim |
 | Timóteo | 11º BBM (5º COB) | Pelotão BM | 81.579 | SAPL ([sapl.timoteo.mg.leg.br](https://sapl.timoteo.mg.leg.br)) | 8262 | sim |
 | Curvelo | 5ª Cia Ind (1º COB) | Pelotão BM | 80.665 | Leis Municipais — sem coletor | 0 | não |
 | João Monlevade | 11º BBM (5º COB) | Posto Avançado BM | 80.187 | SAPL ([sapl.joaomonlevade.mg.leg.br](https://sapl.joaomonlevade.mg.leg.br)) | 6 | sim |
@@ -78,7 +78,7 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Arcos | 10º BBM (1º COB) | Posto Avançado BM | 41.416 | SAPL ([sapl.arcos.mg.leg.br](https://sapl.arcos.mg.leg.br)) | 4688 | sim |
 | Andradas | 1ª Cia Ind (6º COB) | Posto Avançado BM | 40.553 | SAPL ([sapl.andradas.mg.leg.br](https://sapl.andradas.mg.leg.br)) | 977 | sim |
 | Almenara | 6º BBM (5º COB) | Pelotão BM | 40.364 | site próprio — sem coletor | 0 | não |
-| Salinas | 7º BBM (4º COB) | Pelotão BM | 40.178 | Instar da prefeitura e da câmara | 3351 | sim |
+| Salinas | 7º BBM (4º COB) | Pelotão BM | 40.178 | Instar da prefeitura e da câmara | 3366 | sim |
 | Boa Esperança | 9º BBM (6º COB) | Posto Avançado BM | 39.848 | não encontrado — sem coletor | 0 | não |
 | Capelinha | 6ª Cia Ind (4º COB) | Pelotão BM | 39.626 | site próprio — sem coletor | 0 | não |
 | Oliveira | 10º BBM (1º COB) | Pelotão BM | 39.262 | site próprio — sem coletor | 0 | não |
