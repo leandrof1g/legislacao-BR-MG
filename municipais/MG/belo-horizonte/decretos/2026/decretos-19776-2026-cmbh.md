@@ -10,12 +10,12 @@ municipio: "Belo Horizonte"
 uf: "MG"
 codigo_ibge: "3106200"
 id_norma: "2c907f76a0ee650c01a0fc82342501b0"
-versao_texto: "publicada pela CMBH"
+versao_texto: "atualizada (CMBH)"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19776/2026"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0ee650c01a0fc8298f401b5"
-id_documento: "2c907f76a0ee650c01a0fc8298f401b5"
-sha256_fonte: "d969d5114227a6178e13bd1198814e6d81d93bfeb6ad43ca6a7082cf5ff3b4bf"
-baixado_em: "2026-10-23"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a21cce669e01f8"
+id_documento: "2c907f76a1e3a31801a21cce669e01f8"
+sha256_fonte: "48e83bed4dd76dbc14f7d7ed7278c8157cc8ebad81bf08a1464c12bba0db7a43"
+baixado_em: "2026-12-19"
 ---
 
 # Decreto nº 19776/2026
@@ -219,8 +219,8 @@ IV.26 – Secretaria Municipal de Mobilidade Urbana – SMMUR:
 |  | AMPLO | 2 | SMMU.DAM7.A.001 a SMMU.DAM7.A.002 |
 | DAM-8 | LIMITADO | 0 | - |
 |  | AMPLO | 1 | SMMU.DAM8.A.001 |
-| DAM-9 | LIMITADO | 3 | SMMU.DAM9.A.001 a SMMU.DAM9.A.003 |
-|  | AMPLO | 0 | - |
+| DAM-9 | LIMITADO | 0 |  |
+|  | AMPLO | 3 | SMMU.DAM9.A.001 a SMMU.DAM9.A.003 |
 | FCA-1 | LIMITADO | 0 | - |
 | FCA-2 | LIMITADO | 0 | - |
 | FCA-3 | LIMITADO | 0 | - |
@@ -229,4 +229,10 @@ IV.26 – Secretaria Municipal de Mobilidade Urbana – SMMUR:
 | FCA-6 | LIMITADO | 0 | - |
 | TOTAL DE CARGOS | 20 |  |  |
 
+Item IV.26 retificado em 27/11/2026
+
 ”
+
+## Observações da CMBH
+
+Retificado em 27/11/2026.
