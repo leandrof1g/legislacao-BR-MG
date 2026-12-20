@@ -11,7 +11,7 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Contagem | 2º BBM (1º COB) | Batalhão BM | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3699 | sim |
 | Juiz de Fora | 4º BBM (3º COB) | Batalhão BM / PEMAD | 540.756 | não encontrado — sem coletor | 0 | não |
 | Montes Claros | 7º BBM (4º COB / CEOA) | Batalhão BM / 3ª CEOA / PEMAD / PBRESC | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 27 | sim |
-| Betim | 2º BBM (1º COB) | Posto Avançado BM | 411.846 | Instar da prefeitura | 860 | sim |
+| Betim | 2º BBM (1º COB) | Posto Avançado BM | 411.846 | Instar da prefeitura | 889 | sim |
 | Uberaba | 8º BBM (2º COB / CEB) | Batalhão BM / 4ª CEOA / PEMAD / PBRESC | 337.836 | Leis Municipais — sem coletor | 0 | não |
 | Ribeirão das Neves | 2º BBM (1º COB) | Pelotão BM | 329.794 | Leis Municipais — sem coletor | 2 | não |
 | Governador Valadares | 6º BBM (5º COB) | Batalhão BM | 257.171 | site próprio — sem coletor | 0 | não |
@@ -30,7 +30,7 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Barbacena | 2ª Cia Ind (3º COB) | Companhia Ind. BM | 125.317 | Leis Municipais — sem coletor | 0 | não |
 | Araguari | 5º BBM (2º COB) | Companhia BM | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 145 | sim |
 | Itabira | 11º BBM (5º COB) | Pelotão BM | 113.343 | site próprio — sem coletor | 0 | não |
-| Passos | 1ª Cia Ind (6º COB) | Companhia BM | 111.939 | Instar da prefeitura | 32268 | sim |
+| Passos | 1ª Cia Ind (6º COB) | Companhia BM | 111.939 | Instar da prefeitura | 33694 | sim |
 | Araxá | 8º BBM (2º COB) | Companhia BM | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9591 | sim |
 | Nova Serrana | 10º BBM (1º COB) | Companhia BM | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | sim |
 | Lavras | 9º BBM (6º COB) | Companhia BM | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8955 | sim |
@@ -40,7 +40,7 @@ Municípios onde o Corpo de Bombeiros Militar de Minas Gerais tem unidade instal
 | Ituiutaba | 5º BBM (2º COB) | Pelotão BM | 102.217 | site próprio — sem coletor | 0 | não |
 | Itaúna | 10º BBM (1º COB) | Pelotão BM | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7151 | sim |
 | Pará de Minas | 10º BBM (1º COB) | Companhia BM | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | sim |
-| Paracatu | 12º BBM (2º COB) | Pelotão BM | 94.023 | Instar da prefeitura | 2334 | sim |
+| Paracatu | 12º BBM (2º COB) | Pelotão BM | 94.023 | Instar da prefeitura | 2422 | sim |
 | Itajubá | 7ª Cia Ind (6º COB) | Pelotão BM | 93.073 | site próprio — sem coletor | 0 | não |
 | Manhuaçu | 11º BBM (5º COB) | Companhia BM | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 6076 | sim |
 | São João del Rei | 2ª Cia Ind (3º COB) | Pelotão BM | 90.225 | não encontrado — sem coletor | 0 | não |
