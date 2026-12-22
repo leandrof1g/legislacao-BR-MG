@@ -12,10 +12,10 @@ codigo_ibge: "3106200"
 id_norma: "2c907f766bb7ff3b016be093b4760053"
 versao_texto: "atualizada (CMBH)"
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/17134/2019"
-fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7675b75b4c0175dafd69c90040"
-id_documento: "2c907f7675b75b4c0175dafd69c90040"
-sha256_fonte: "7cb857f10a21e202c06e1edea313d3cd41717797c27c3dfccb174c87278be9c2"
-baixado_em: "2026-10-23"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a1e3a31801a279b3a15c038b"
+id_documento: "2c907f76a1e3a31801a279b3a15c038b"
+sha256_fonte: "6d57ec2c7732845b250bcf66d1f4b989a9435fa53daa9782a04bbbf80d3355f8"
+baixado_em: "2026-12-22"
 ---
 
 # Decreto nº 17134/2019
@@ -50,9 +50,21 @@ a) centros de saúde do Município;
 
 b) centrais de esterilização;
 
+b) Central Única de Material e Esterilização;
+
+Alínea “b” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
+
 c) farmácias distritais e de manipulação;
 
+c) Farmácias Regionais;
+
+Alínea “c” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
+
 d) laboratórios distritais;
+
+d) Postos de Coleta Especializados;
+
+Alínea “d” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
 
 e) Laboratório de Bromatologia;
 
@@ -60,15 +72,31 @@ f) Laboratório de Zoonoses;
 
 g) equipes volantes das gerências regionais de controle de zoonoses;
 
+g) equipes volantes das Gerências de Zoonoses;
+
+Alínea “g” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
+
 h) Laboratório Municipal de Referência de Análises Clínicas e Citopatologia;
+
+h) Centro Municipal de Diagnóstico Laboratorial;
+
+Alínea “h” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
 
 i) Centro de Referência de Imunobiológicos Especiais;
 
 j) Centro de Controle de Zoonoses;
 
+j) Unidade de Vigilância de Zoonoses;
+
+Alínea “j” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
+
 k) Centro de Treinamento e Referência em Doenças Infecciosas e Parasitárias Orestes Diniz;
 
 l) centros de esterilização de cães e gatos.
+
+l) Centros de Manejo Integrado de Zoonoses.
+
+Alínea “l” com redação dada pelo Decreto nº 19.868, de 14/12/2026 (Art. 1º)
 
 **§ 2º** – Os locais previstos nas alíneas do inciso IV do § 1º estão vinculados ao Programa BH Vida.
 
