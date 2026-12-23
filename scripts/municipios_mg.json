@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-23",
+ "atualizado_em": "2026-12-23",
  "municipios": {
   "3100906": {
    "carga_completa": true,
@@ -22,7 +22,7 @@
   "3101607": {
    "carga_completa": true,
    "nome": "Alfenas",
-   "normas_na_fonte": 580,
+   "normas_na_fonte": 600,
    "pasta": "alfenas",
    "populacao": 78970,
    "sapl": "sapl.alfenas.mg.leg.br",
@@ -49,7 +49,7 @@
   "3102605": {
    "carga_completa": true,
    "nome": "Andradas",
-   "normas_na_fonte": 1014,
+   "normas_na_fonte": 1045,
    "pasta": "andradas",
    "populacao": 40553,
    "sapl": "sapl.andradas.mg.leg.br",
@@ -67,7 +67,7 @@
   "3103504": {
    "carga_completa": true,
    "nome": "Araguari",
-   "normas_na_fonte": 108,
+   "normas_na_fonte": 150,
    "pasta": "araguari",
    "populacao": 117808,
    "sapl": "sapl.araguari.mg.leg.br",
@@ -76,7 +76,7 @@
   "3104007": {
    "carga_completa": true,
    "nome": "Araxá",
-   "normas_na_fonte": 9623,
+   "normas_na_fonte": 9632,
    "pasta": "araxa",
    "populacao": 111691,
    "sapl": "sapl.araxa.mg.leg.br",
@@ -85,7 +85,7 @@
   "3104205": {
    "carga_completa": true,
    "nome": "Arcos",
-   "normas_na_fonte": 4857,
+   "normas_na_fonte": 4869,
    "pasta": "arcos",
    "populacao": 41416,
    "sapl": "sapl.arcos.mg.leg.br",
@@ -94,7 +94,7 @@
   "3104502": {
    "carga_completa": true,
    "nome": "Arinos",
-   "normas_na_fonte": 5341,
+   "normas_na_fonte": 5369,
    "pasta": "arinos",
    "populacao": 17272,
    "sapl": "sapl.arinos.mg.leg.br",
@@ -157,7 +157,7 @@
   "3107307": {
    "carga_completa": true,
    "nome": "Bocaiúva",
-   "normas_na_fonte": 89,
+   "normas_na_fonte": 120,
    "pasta": "bocaiuva",
    "populacao": 48032,
    "sapl": "sapl.bocaiuva.mg.leg.br",
@@ -166,7 +166,7 @@
   "3107406": {
    "carga_completa": true,
    "nome": "Bom Despacho",
-   "normas_na_fonte": 2958,
+   "normas_na_fonte": 2964,
    "pasta": "bom-despacho",
    "populacao": 51737,
    "sapl": "sapl.bomdespacho.mg.leg.br",
@@ -202,7 +202,7 @@
   "3109451": {
    "carga_completa": true,
    "nome": "Cabeceira Grande",
-   "normas_na_fonte": 1548,
+   "normas_na_fonte": 1563,
    "pasta": "cabeceira-grande",
    "populacao": 6627,
    "sapl": "sapl.cabeceiragrande.mg.leg.br",
@@ -220,7 +220,7 @@
   "3110707": {
    "carga_completa": true,
    "nome": "Cambuquira",
-   "normas_na_fonte": 153,
+   "normas_na_fonte": 154,
    "pasta": "cambuquira",
    "populacao": 12313,
    "sapl": "sapl.cambuquira.mg.leg.br",
@@ -229,7 +229,7 @@
   "3111002": {
    "carga_completa": true,
    "nome": "Campestre",
-   "normas_na_fonte": 1790,
+   "normas_na_fonte": 1807,
    "pasta": "campestre",
    "populacao": 20696,
    "sapl": "sapl.campestre.mg.leg.br",
@@ -265,7 +265,7 @@
   "3111804": {
    "carga_completa": true,
    "nome": "Canápolis",
-   "normas_na_fonte": 2984,
+   "normas_na_fonte": 2990,
    "pasta": "canapolis",
    "populacao": 10608,
    "sapl": "sapl.canapolis.mg.leg.br",
@@ -274,7 +274,7 @@
   "3111903": {
    "carga_completa": true,
    "nome": "Cana Verde",
-   "normas_na_fonte": 708,
+   "normas_na_fonte": 709,
    "pasta": "cana-verde",
    "populacao": 5272,
    "sapl": "sapl.canaverde.mg.leg.br",
@@ -328,7 +328,7 @@
   "3114550": {
    "carga_completa": true,
    "nome": "Carneirinho",
-   "normas_na_fonte": 9250,
+   "normas_na_fonte": 9381,
    "pasta": "carneirinho",
    "populacao": 9422,
    "sapl": "sapl.carneirinho.mg.leg.br",
@@ -337,7 +337,7 @@
   "3115300": {
    "carga_completa": true,
    "nome": "Cataguases",
-   "normas_na_fonte": 320,
+   "normas_na_fonte": 334,
    "pasta": "cataguases",
    "populacao": 66261,
    "sapl": "sapl.cataguases.mg.leg.br",
@@ -346,7 +346,7 @@
   "3116407": {
    "carga_completa": true,
    "nome": "Claraval",
-   "normas_na_fonte": 1508,
+   "normas_na_fonte": 1511,
    "pasta": "claraval",
    "populacao": 4658,
    "sapl": "sapl.claraval.mg.leg.br",
@@ -364,7 +364,7 @@
   "3118007": {
    "carga_completa": true,
    "nome": "Congonhas",
-   "normas_na_fonte": 9381,
+   "normas_na_fonte": 9425,
    "pasta": "congonhas",
    "populacao": 52890,
    "sapl": "sapl.congonhas.mg.leg.br",
@@ -373,7 +373,7 @@
   "3118304": {
    "carga_completa": true,
    "nome": "Conselheiro Lafaiete",
-   "normas_na_fonte": 8474,
+   "normas_na_fonte": 8486,
    "pasta": "conselheiro-lafaiete",
    "populacao": 131621,
    "sapl": "sapl.conselheirolafaiete.mg.leg.br",
@@ -391,7 +391,7 @@
   "3118601": {
    "carga_completa": true,
    "nome": "Contagem",
-   "normas_na_fonte": 3948,
+   "normas_na_fonte": 3972,
    "pasta": "contagem",
    "populacao": 621863,
    "sapl": "sapl.contagem.mg.leg.br",
@@ -400,7 +400,7 @@
   "3119401": {
    "carga_completa": true,
    "nome": "Coronel Fabriciano",
-   "normas_na_fonte": 4515,
+   "normas_na_fonte": 4528,
    "pasta": "coronel-fabriciano",
    "populacao": 104736,
    "sapl": "sapl.coronelfabriciano.mg.leg.br",
@@ -418,7 +418,7 @@
   "3121100": {
    "carga_completa": true,
    "nome": "Delfim Moreira",
-   "normas_na_fonte": 2127,
+   "normas_na_fonte": 2143,
    "pasta": "delfim-moreira",
    "populacao": 7952,
    "sapl": "sapl.delfimmoreira.mg.leg.br",
@@ -436,7 +436,7 @@
   "3122306": {
    "carga_completa": true,
    "nome": "Divinópolis",
-   "normas_na_fonte": 20880,
+   "normas_na_fonte": 20978,
    "pasta": "divinopolis",
    "populacao": 231091,
    "sapl": "sapl.divinopolis.mg.leg.br",
@@ -454,7 +454,7 @@
   "3123205": {
    "carga_completa": true,
    "nome": "Dores do Indaiá",
-   "normas_na_fonte": 2849,
+   "normas_na_fonte": 2865,
    "pasta": "dores-do-indaia",
    "populacao": 12630,
    "sapl": "sapl.doresdoindaia.mg.leg.br",
@@ -481,7 +481,7 @@
   "3124203": {
    "carga_completa": true,
    "nome": "Espera Feliz",
-   "normas_na_fonte": 2994,
+   "normas_na_fonte": 2999,
    "pasta": "espera-feliz",
    "populacao": 24102,
    "sapl": "sapl.esperafeliz.mg.leg.br",
@@ -571,7 +571,7 @@
   "3129202": {
    "carga_completa": true,
    "nome": "Heliodora",
-   "normas_na_fonte": 2940,
+   "normas_na_fonte": 2950,
    "pasta": "heliodora",
    "populacao": 6134,
    "sapl": "sapl.heliodora.mg.leg.br",
@@ -625,7 +625,7 @@
   "3131901": {
    "carga_completa": true,
    "nome": "Itabirito",
-   "normas_na_fonte": 5277,
+   "normas_na_fonte": 5240,
    "pasta": "itabirito",
    "populacao": 53365,
    "sapl": "sapl.itabirito.mg.leg.br",
@@ -661,7 +661,7 @@
   "3133600": {
    "carga_completa": true,
    "nome": "Itapeva",
-   "normas_na_fonte": 1418,
+   "normas_na_fonte": 1421,
    "pasta": "itapeva",
    "populacao": 12692,
    "sapl": "sapl.itapeva.mg.leg.br",
@@ -670,7 +670,7 @@
   "3133709": {
    "carga_completa": true,
    "nome": "Itatiaiuçu",
-   "normas_na_fonte": 2525,
+   "normas_na_fonte": 2529,
    "pasta": "itatiaiucu",
    "populacao": 12966,
    "sapl": "sapl.itatiaiucu.mg.leg.br",
@@ -679,7 +679,7 @@
   "3133808": {
    "carga_completa": true,
    "nome": "Itaúna",
-   "normas_na_fonte": 7245,
+   "normas_na_fonte": 7250,
    "pasta": "itauna",
    "populacao": 97669,
    "sapl": "sapl.itauna.mg.leg.br",
@@ -697,7 +697,7 @@
   "3134400": {
    "carga_completa": true,
    "nome": "Iturama",
-   "normas_na_fonte": 9503,
+   "normas_na_fonte": 9601,
    "pasta": "iturama",
    "populacao": 38295,
    "sapl": "sapl.iturama.mg.leg.br",
@@ -706,7 +706,7 @@
   "3134806": {
    "carga_completa": true,
    "nome": "Jacuí",
-   "normas_na_fonte": 527,
+   "normas_na_fonte": 531,
    "pasta": "jacui",
    "populacao": 7495,
    "sapl": "sapl.jacui.mg.leg.br",
@@ -733,7 +733,7 @@
   "3135209": {
    "carga_completa": true,
    "nome": "Januária",
-   "normas_na_fonte": 3696,
+   "normas_na_fonte": 3705,
    "pasta": "januaria",
    "populacao": 65150,
    "sapl": "sapl.januaria.mg.leg.br",
@@ -751,7 +751,7 @@
   "3136306": {
    "carga_completa": true,
    "nome": "João Pinheiro",
-   "normas_na_fonte": 3784,
+   "normas_na_fonte": 3835,
    "pasta": "joao-pinheiro",
    "populacao": 46801,
    "sapl": "sapl.joaopinheiro.mg.leg.br",
@@ -787,7 +787,7 @@
   "3137205": {
    "carga_completa": true,
    "nome": "Lagoa da Prata",
-   "normas_na_fonte": 6544,
+   "normas_na_fonte": 6556,
    "pasta": "lagoa-da-prata",
    "populacao": 51412,
    "sapl": "sapl.lagoadaprata.mg.leg.br",
@@ -805,7 +805,7 @@
   "3138203": {
    "carga_completa": true,
    "nome": "Lavras",
-   "normas_na_fonte": 9376,
+   "normas_na_fonte": 9396,
    "pasta": "lavras",
    "populacao": 104761,
    "sapl": "sapl.lavras.mg.leg.br",
@@ -823,7 +823,7 @@
   "3138625": {
    "carga_completa": true,
    "nome": "Limeira do Oeste",
-   "normas_na_fonte": 2869,
+   "normas_na_fonte": 2846,
    "pasta": "limeira-do-oeste",
    "populacao": 8687,
    "sapl": "sapl.limeiradooeste.mg.leg.br",
@@ -832,7 +832,7 @@
   "3138807": {
    "carga_completa": true,
    "nome": "Luz",
-   "normas_na_fonte": 676,
+   "normas_na_fonte": 680,
    "pasta": "luz",
    "populacao": 17875,
    "sapl": "sapl.luz.mg.leg.br",
@@ -850,7 +850,7 @@
   "3139409": {
    "carga_completa": false,
    "nome": "Manhuaçu",
-   "normas_na_fonte": 7242,
+   "normas_na_fonte": 7270,
    "pasta": "manhuacu",
    "populacao": 91886,
    "sapl": "sapl.manhuacu.mg.leg.br",
@@ -859,7 +859,7 @@
   "3139508": {
    "carga_completa": true,
    "nome": "Manhumirim",
-   "normas_na_fonte": 3721,
+   "normas_na_fonte": 3732,
    "pasta": "manhumirim",
    "populacao": 20613,
    "sapl": "sapl.manhumirim.mg.leg.br",
@@ -913,7 +913,7 @@
   "3143203": {
    "carga_completa": true,
    "nome": "Monte Santo de Minas",
-   "normas_na_fonte": 2991,
+   "normas_na_fonte": 3003,
    "pasta": "monte-santo-de-minas",
    "populacao": 20890,
    "sapl": "sapl.montesantodeminas.mg.leg.br",
@@ -931,7 +931,7 @@
   "3143906": {
    "carga_completa": true,
    "nome": "Muriaé",
-   "normas_na_fonte": 8711,
+   "normas_na_fonte": 8737,
    "pasta": "muriae",
    "populacao": 104108,
    "sapl": "sapl.muriae.mg.leg.br",
@@ -1003,7 +1003,7 @@
   "3146008": {
    "carga_completa": true,
    "nome": "Ouro Fino",
-   "normas_na_fonte": 4779,
+   "normas_na_fonte": 4820,
    "pasta": "ouro-fino",
    "populacao": 32094,
    "sapl": "sapl.ourofino.mg.leg.br",
@@ -1057,7 +1057,7 @@
   "3148004": {
    "carga_completa": true,
    "nome": "Patos de Minas",
-   "normas_na_fonte": 13834,
+   "normas_na_fonte": 13923,
    "pasta": "patos-de-minas",
    "populacao": 159235,
    "sapl": "sapl.patosdeminas.mg.leg.br",
@@ -1075,7 +1075,7 @@
   "3149101": {
    "carga_completa": true,
    "nome": "Pedralva",
-   "normas_na_fonte": 1585,
+   "normas_na_fonte": 1591,
    "pasta": "pedralva",
    "populacao": 10760,
    "sapl": "sapl.pedralva.mg.leg.br",
@@ -1093,7 +1093,7 @@
   "3149309": {
    "carga_completa": true,
    "nome": "Pedro Leopoldo",
-   "normas_na_fonte": 6580,
+   "normas_na_fonte": 6585,
    "pasta": "pedro-leopoldo",
    "populacao": 62580,
    "sapl": "sapl.pedroleopoldo.mg.leg.br",
@@ -1102,7 +1102,7 @@
   "3149507": {
    "carga_completa": true,
    "nome": "Pequeri",
-   "normas_na_fonte": 262,
+   "normas_na_fonte": 276,
    "pasta": "pequeri",
    "populacao": 3351,
    "sapl": "sapl.pequeri.mg.leg.br",
@@ -1129,7 +1129,7 @@
   "3151503": {
    "carga_completa": true,
    "nome": "Piumhi",
-   "normas_na_fonte": 4741,
+   "normas_na_fonte": 4756,
    "pasta": "piumhi",
    "populacao": 36062,
    "sapl": "sapl.piumhi.mg.leg.br",
@@ -1156,7 +1156,7 @@
   "3152105": {
    "carga_completa": true,
    "nome": "Ponte Nova",
-   "normas_na_fonte": 9149,
+   "normas_na_fonte": 9203,
    "pasta": "ponte-nova",
    "populacao": 57776,
    "sapl": "sapl.pontenova.mg.leg.br",
@@ -1210,7 +1210,7 @@
   "3155801": {
    "carga_completa": true,
    "nome": "Rio Pomba",
-   "normas_na_fonte": 2186,
+   "normas_na_fonte": 2211,
    "pasta": "rio-pomba",
    "populacao": 17443,
    "sapl": "sapl.riopomba.mg.leg.br",
@@ -1264,7 +1264,7 @@
   "3158805": {
    "carga_completa": true,
    "nome": "Santana do Jacaré",
-   "normas_na_fonte": 494,
+   "normas_na_fonte": 497,
    "pasta": "santana-do-jacare",
    "populacao": 4214,
    "sapl": "sapl.santanadojacare.mg.leg.br",
@@ -1273,7 +1273,7 @@
   "3158953": {
    "carga_completa": true,
    "nome": "Santana do Paraíso",
-   "normas_na_fonte": 1882,
+   "normas_na_fonte": 1889,
    "pasta": "santana-do-paraiso",
    "populacao": 44800,
    "sapl": "sapl.santanadoparaiso.mg.leg.br",
@@ -1300,7 +1300,7 @@
   "3161106": {
    "carga_completa": true,
    "nome": "São Francisco",
-   "normas_na_fonte": 3162,
+   "normas_na_fonte": 3163,
    "pasta": "sao-francisco",
    "populacao": 52762,
    "sapl": "sapl.saofrancisco.mg.leg.br",
@@ -1318,7 +1318,7 @@
   "3162104": {
    "carga_completa": true,
    "nome": "São Gotardo",
-   "normas_na_fonte": 2107,
+   "normas_na_fonte": 2124,
    "pasta": "sao-gotardo",
    "populacao": 40910,
    "sapl": "sapl.saogotardo.mg.leg.br",
@@ -1343,12 +1343,12 @@
    "sapl_manual": false
   },
   "3162922": {
-   "carga_completa": false,
+   "carga_completa": true,
    "nome": "São Joaquim de Bicas",
-   "normas_na_fonte": null,
+   "normas_na_fonte": 0,
    "pasta": "sao-joaquim-de-bicas",
    "populacao": 34348,
-   "sapl": null,
+   "sapl": "sapl.saojoaquimdebicas.mg.leg.br",
    "sapl_manual": false
   },
   "3163706": {
@@ -1363,7 +1363,7 @@
   "3164407": {
    "carga_completa": true,
    "nome": "São Sebastião da Bela Vista",
-   "normas_na_fonte": 1901,
+   "normas_na_fonte": 1918,
    "pasta": "sao-sebastiao-da-bela-vista",
    "populacao": 6387,
    "sapl": "sapl.saosebastiaodabelavista.mg.leg.br",
@@ -1381,7 +1381,7 @@
   "3165537": {
    "carga_completa": true,
    "nome": "Sarzedo",
-   "normas_na_fonte": 1749,
+   "normas_na_fonte": 1761,
    "pasta": "sarzedo",
    "populacao": 36844,
    "sapl": "sapl.sarzedo.mg.leg.br",
@@ -1390,7 +1390,7 @@
   "3165560": {
    "carga_completa": true,
    "nome": "Sem-Peixe",
-   "normas_na_fonte": 113,
+   "normas_na_fonte": 115,
    "pasta": "sem-peixe",
    "populacao": 2433,
    "sapl": "sapl.sempeixe.mg.leg.br",
@@ -1426,7 +1426,7 @@
   "3168101": {
    "carga_completa": true,
    "nome": "Tapira",
-   "normas_na_fonte": 178,
+   "normas_na_fonte": 180,
    "pasta": "tapira",
    "populacao": 4118,
    "sapl": "sapl.tapira.mg.leg.br",
@@ -1435,7 +1435,7 @@
   "3168606": {
    "carga_completa": true,
    "nome": "Teófilo Otoni",
-   "normas_na_fonte": 9578,
+   "normas_na_fonte": 9592,
    "pasta": "teofilo-otoni",
    "populacao": 137418,
    "sapl": "sapl.teofilootoni.mg.leg.br",
@@ -1444,7 +1444,7 @@
   "3168705": {
    "carga_completa": true,
    "nome": "Timóteo",
-   "normas_na_fonte": 8602,
+   "normas_na_fonte": 8669,
    "pasta": "timoteo",
    "populacao": 81579,
    "sapl": "sapl.timoteo.mg.leg.br",
@@ -1507,7 +1507,7 @@
   "3169901": {
    "carga_completa": true,
    "nome": "Ubá",
-   "normas_na_fonte": 5847,
+   "normas_na_fonte": 5867,
    "pasta": "uba",
    "populacao": 103365,
    "sapl": "sapl.uba.mg.leg.br",
@@ -1534,7 +1534,7 @@
   "3170404": {
    "carga_completa": true,
    "nome": "Unaí",
-   "normas_na_fonte": 11408,
+   "normas_na_fonte": 11505,
    "pasta": "unai",
    "populacao": 86619,
    "sapl": "sapl.unai.mg.leg.br",
@@ -1543,7 +1543,7 @@
   "3170479": {
    "carga_completa": true,
    "nome": "Uruana de Minas",
-   "normas_na_fonte": 949,
+   "normas_na_fonte": 950,
    "pasta": "uruana-de-minas",
    "populacao": 3282,
    "sapl": "sapl.uruanademinas.mg.leg.br",
@@ -1552,7 +1552,7 @@
   "3170701": {
    "carga_completa": true,
    "nome": "Varginha",
-   "normas_na_fonte": 6803,
+   "normas_na_fonte": 6816,
    "pasta": "varginha",
    "populacao": 136467,
    "sapl": "sapl.varginha.mg.leg.br",
@@ -1597,7 +1597,7 @@
   "3172004": {
    "carga_completa": true,
    "nome": "Visconde do Rio Branco",
-   "normas_na_fonte": 1511,
+   "normas_na_fonte": 1519,
    "pasta": "visconde-do-rio-branco",
    "populacao": 39160,
    "sapl": "sapl.viscondedoriobranco.mg.leg.br",
