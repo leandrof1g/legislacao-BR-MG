@@ -9,7 +9,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Contagem | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3700 | completa |
 | Juiz de Fora | 540.756 | **sem fonte automática** | 0 | — |
 | Montes Claros | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 27 | completa |
-| Betim | 411.846 | **sem fonte automática** | 1038 | — |
+| Betim | 411.846 | **sem fonte automática** | 1066 | — |
 | Uberaba | 337.836 | **sem fonte automática** | 0 | — |
 | Ribeirão das Neves | 329.794 | **sem fonte automática** | 2 | — |
 | Governador Valadares | 257.171 | **sem fonte automática** | 0 | — |
@@ -29,7 +29,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Barbacena | 125.317 | **sem fonte automática** | 0 | — |
 | Araguari | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 145 | completa |
 | Itabira | 113.343 | **sem fonte automática** | 0 | — |
-| Passos | 111.939 | **sem fonte automática** | 41829 | — |
+| Passos | 111.939 | **sem fonte automática** | 43231 | — |
 | Nova Lima | 111.697 | SAPL ([sapl.novalima.mg.leg.br](https://sapl.novalima.mg.leg.br)) | 26 | completa |
 | Araxá | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9591 | completa |
 | Nova Serrana | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | completa |
@@ -40,7 +40,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Ituiutaba | 102.217 | **sem fonte automática** | 0 | — |
 | Itaúna | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7151 | completa |
 | Pará de Minas | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | completa |
-| Paracatu | 94.023 | **sem fonte automática** | 2811 | — |
+| Paracatu | 94.023 | **sem fonte automática** | 2884 | — |
 | Itajubá | 93.073 | **sem fonte automática** | 0 | — |
 | Manhuaçu | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 6081 | em andamento |
 | São João del Rei | 90.225 | **sem fonte automática** | 0 | — |
@@ -152,7 +152,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Itatiaiuçu | 12.966 | SAPL ([sapl.itatiaiucu.mg.leg.br](https://sapl.itatiaiucu.mg.leg.br)) | 2399 | completa |
 | Itapeva | 12.692 | SAPL ([sapl.itapeva.mg.leg.br](https://sapl.itapeva.mg.leg.br)) | 1325 | completa |
 | Dores do Indaiá | 12.630 | SAPL ([sapl.doresdoindaia.mg.leg.br](https://sapl.doresdoindaia.mg.leg.br)) | 2825 | completa |
-| Cambuquira | 12.313 | SAPL ([sapl.cambuquira.mg.leg.br](https://sapl.cambuquira.mg.leg.br)) | 139 | completa |
+| Cambuquira | 12.313 | SAPL ([sapl.cambuquira.mg.leg.br](https://sapl.cambuquira.mg.leg.br)) | 263 | completa |
 | Mato Verde | 12.038 | **sem fonte automática** | 0 | — |
 | São Gonçalo do Rio Abaixo | 11.850 | **sem fonte automática** | 0 | — |
 | Carmo da Mata | 11.019 | SAPL ([sapl.carmodamata.mg.leg.br](https://sapl.carmodamata.mg.leg.br)) | 30 | completa |
@@ -177,7 +177,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Tapira | 4.118 | SAPL ([sapl.tapira.mg.leg.br](https://sapl.tapira.mg.leg.br)) | 180 | completa |
 | Tocos do Moji | 3.826 | SAPL ([sapl.tocosdomoji.mg.leg.br](https://sapl.tocosdomoji.mg.leg.br)) | 1515 | completa |
 | Dom Bosco | 3.697 | SAPL ([sapl.dombosco.mg.leg.br](https://sapl.dombosco.mg.leg.br)) | 570 | completa |
-| Pequeri | 3.351 | SAPL ([sapl.pequeri.mg.leg.br](https://sapl.pequeri.mg.leg.br)) | 277 | completa |
+| Pequeri | 3.351 | SAPL ([sapl.pequeri.mg.leg.br](https://sapl.pequeri.mg.leg.br)) | 281 | completa |
 | Uruana de Minas | 3.282 | SAPL ([sapl.uruanademinas.mg.leg.br](https://sapl.uruanademinas.mg.leg.br)) | 935 | completa |
 | Olímpio Noronha | 2.555 | SAPL ([sapl.olimpionoronha.mg.leg.br](https://sapl.olimpionoronha.mg.leg.br)) | 244 | completa |
 | Sem-Peixe | 2.433 | SAPL ([sapl.sempeixe.mg.leg.br](https://sapl.sempeixe.mg.leg.br)) | 116 | completa |
