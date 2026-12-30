@@ -9,7 +9,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Contagem | 621.863 | SAPL ([sapl.contagem.mg.leg.br](https://sapl.contagem.mg.leg.br)) | 3700 | completa |
 | Juiz de Fora | 540.756 | **sem fonte automática** | 0 | — |
 | Montes Claros | 414.240 | SAPL ([sapl.montesclaros.mg.leg.br](https://sapl.montesclaros.mg.leg.br)) | 27 | completa |
-| Betim | 411.846 | **sem fonte automática** | 1150 | — |
+| Betim | 411.846 | **sem fonte automática** | 1174 | — |
 | Uberaba | 337.836 | **sem fonte automática** | 0 | — |
 | Ribeirão das Neves | 329.794 | **sem fonte automática** | 2 | — |
 | Governador Valadares | 257.171 | **sem fonte automática** | 0 | — |
@@ -19,7 +19,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Santa Luzia | 219.132 | **sem fonte automática** | 0 | — |
 | Ibirité | 170.537 | **sem fonte automática** | 0 | — |
 | Poços de Caldas | 163.742 | **sem fonte automática** | 0 | — |
-| Patos de Minas | 159.235 | SAPL ([sapl.patosdeminas.mg.leg.br](https://sapl.patosdeminas.mg.leg.br)) | 13735 | completa |
+| Patos de Minas | 159.235 | SAPL ([sapl.patosdeminas.mg.leg.br](https://sapl.patosdeminas.mg.leg.br)) | 13737 | completa |
 | Pouso Alegre | 152.217 | **sem fonte automática** | 0 | — |
 | Teófilo Otoni | 137.418 | SAPL ([sapl.teofilootoni.mg.leg.br](https://sapl.teofilootoni.mg.leg.br)) | 9455 | completa |
 | Varginha | 136.467 | SAPL ([sapl.varginha.mg.leg.br](https://sapl.varginha.mg.leg.br)) | 6781 | completa |
@@ -29,18 +29,18 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Barbacena | 125.317 | **sem fonte automática** | 0 | — |
 | Araguari | 117.808 | SAPL ([sapl.araguari.mg.leg.br](https://sapl.araguari.mg.leg.br)) | 145 | completa |
 | Itabira | 113.343 | **sem fonte automática** | 0 | — |
-| Passos | 111.939 | **sem fonte automática** | 48835 | — |
+| Passos | 111.939 | **sem fonte automática** | 50441 | — |
 | Nova Lima | 111.697 | SAPL ([sapl.novalima.mg.leg.br](https://sapl.novalima.mg.leg.br)) | 26 | completa |
 | Araxá | 111.691 | SAPL ([sapl.araxa.mg.leg.br](https://sapl.araxa.mg.leg.br)) | 9591 | completa |
 | Nova Serrana | 105.552 | SAPL ([sapl.novaserrana.mg.leg.br](https://sapl.novaserrana.mg.leg.br)) | 0 | completa |
 | Lavras | 104.761 | SAPL ([sapl.lavras.mg.leg.br](https://sapl.lavras.mg.leg.br)) | 8957 | completa |
 | Coronel Fabriciano | 104.736 | SAPL ([sapl.coronelfabriciano.mg.leg.br](https://sapl.coronelfabriciano.mg.leg.br)) | 4057 | completa |
 | Muriaé | 104.108 | SAPL ([sapl.muriae.mg.leg.br](https://sapl.muriae.mg.leg.br)) | 8709 | completa |
-| Ubá | 103.365 | SAPL ([sapl.uba.mg.leg.br](https://sapl.uba.mg.leg.br)) | 5750 | completa |
+| Ubá | 103.365 | SAPL ([sapl.uba.mg.leg.br](https://sapl.uba.mg.leg.br)) | 5758 | completa |
 | Ituiutaba | 102.217 | **sem fonte automática** | 0 | — |
 | Itaúna | 97.669 | SAPL ([sapl.itauna.mg.leg.br](https://sapl.itauna.mg.leg.br)) | 7151 | completa |
 | Pará de Minas | 97.139 | SAPL ([sapl.parademinas.mg.leg.br](https://sapl.parademinas.mg.leg.br)) | 3603 | completa |
-| Paracatu | 94.023 | **sem fonte automática** | 3102 | — |
+| Paracatu | 94.023 | **sem fonte automática** | 3176 | — |
 | Itajubá | 93.073 | **sem fonte automática** | 0 | — |
 | Manhuaçu | 91.886 | SAPL ([sapl.manhuacu.mg.leg.br](https://sapl.manhuacu.mg.leg.br)) | 6092 | em andamento |
 | São João del Rei | 90.225 | **sem fonte automática** | 0 | — |
@@ -61,10 +61,10 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Formiga | 68.248 | SAPL ([sapl.formiga.mg.leg.br](https://sapl.formiga.mg.leg.br)) | 6325 | completa |
 | Cataguases | 66.261 | SAPL ([sapl.cataguases.mg.leg.br](https://sapl.cataguases.mg.leg.br)) | 329 | completa |
 | Januária | 65.150 | SAPL ([sapl.januaria.mg.leg.br](https://sapl.januaria.mg.leg.br)) | 3659 | completa |
-| Pedro Leopoldo | 62.580 | SAPL ([sapl.pedroleopoldo.mg.leg.br](https://sapl.pedroleopoldo.mg.leg.br)) | 6353 | completa |
+| Pedro Leopoldo | 62.580 | SAPL ([sapl.pedroleopoldo.mg.leg.br](https://sapl.pedroleopoldo.mg.leg.br)) | 6371 | completa |
 | Mariana | 61.387 | **sem fonte automática** | 0 | — |
 | Frutal | 58.588 | SAPL ([sapl.frutal.mg.leg.br](https://sapl.frutal.mg.leg.br)) | 5721 | completa |
-| Ponte Nova | 57.776 | SAPL ([sapl.pontenova.mg.leg.br](https://sapl.pontenova.mg.leg.br)) | 9153 | completa |
+| Ponte Nova | 57.776 | SAPL ([sapl.pontenova.mg.leg.br](https://sapl.pontenova.mg.leg.br)) | 9167 | completa |
 | Pirapora | 55.606 | SAPL ([sapl.pirapora.mg.leg.br](https://sapl.pirapora.mg.leg.br)) | 0 | completa |
 | Três Pontas | 55.255 | **sem fonte automática** | 0 | — |
 | Extrema | 53.482 | **sem fonte automática** | 0 | — |
@@ -152,7 +152,7 @@ Municípios com mais de 30.000 habitantes (IBGE) e os que já estavam no acervo.
 | Itatiaiuçu | 12.966 | SAPL ([sapl.itatiaiucu.mg.leg.br](https://sapl.itatiaiucu.mg.leg.br)) | 2399 | completa |
 | Itapeva | 12.692 | SAPL ([sapl.itapeva.mg.leg.br](https://sapl.itapeva.mg.leg.br)) | 1325 | completa |
 | Dores do Indaiá | 12.630 | SAPL ([sapl.doresdoindaia.mg.leg.br](https://sapl.doresdoindaia.mg.leg.br)) | 2825 | completa |
-| Cambuquira | 12.313 | SAPL ([sapl.cambuquira.mg.leg.br](https://sapl.cambuquira.mg.leg.br)) | 338 | completa |
+| Cambuquira | 12.313 | SAPL ([sapl.cambuquira.mg.leg.br](https://sapl.cambuquira.mg.leg.br)) | 345 | completa |
 | Mato Verde | 12.038 | **sem fonte automática** | 0 | — |
 | São Gonçalo do Rio Abaixo | 11.850 | **sem fonte automática** | 0 | — |
 | Carmo da Mata | 11.019 | SAPL ([sapl.carmodamata.mg.leg.br](https://sapl.carmodamata.mg.leg.br)) | 30 | completa |
