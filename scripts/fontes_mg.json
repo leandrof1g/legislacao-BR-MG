@@ -53,13 +53,13 @@
     "origem": "camara"
    },
    {
-    "texto": "24/11/2026  Curso de Primeiros Socorros   A Escola do Legislativo e o 5º Batalhã",
-    "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/2026/curso-de-primeiros-socorros",
+    "texto": "11/12/2026  Nona reunião plenária ordinária de dezembro  Projeto de lei que auto",
+    "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/nona-reuniao-plenaria-ordinaria-de-dezembro",
     "origem": "camara"
    },
    {
-    "texto": "16/11/2026  Décima reunião plenária ordinária de novembro  Veto total é mantido ",
-    "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/decima-reuniao-plenaria-ordinaria-de-novembro",
+    "texto": "10/12/2026  Mesa Diretora da Câmara Municipal para o biênio 2027/2028 será empos",
+    "url": "https://www.camarauberlandia.mg.gov.br/imprensa/noticias/mesa-diretora-da-camara-municipal-para-o-bienio-2027-2028-sera-empossada-nesta-segunda-feira-14-1",
     "origem": "camara"
    },
    {
@@ -107,10 +107,16 @@
   "populacao": 621863,
   "sapl": "sapl.contagem.mg.leg.br",
   "camara": null,
-  "prefeitura": null,
+  "prefeitura": "https://www.contagem.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [],
-  "links": [],
+  "links": [
+   {
+    "texto": "Legislação",
+    "url": "https://www.contagem.mg.gov.br/legislacao",
+    "origem": "prefeitura"
+   }
+  ],
   "tentativas": {
    "https://sapl.contagem.mg.leg.br": 200,
    "https://www.contagem.mg.leg.br": "erro: URLError",
@@ -120,14 +126,10 @@
    "https://cmcontagem.mg.gov.br": "erro: URLError",
    "https://camaracontagem.mg.gov.br": "erro: URLError",
    "https://www.camaradecontagem.mg.gov.br": "erro: URLError",
-   "https://www.contagem.mg.gov.br": "erro: URLError",
-   "https://contagem.mg.gov.br": "erro: URLError",
-   "https://www.pmcontagem.mg.gov.br": "erro: URLError",
-   "https://www.prefeituracontagem.mg.gov.br": "erro: URLError",
-   "https://prefeituracontagem.mg.gov.br": "erro: URLError",
+   "https://www.contagem.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/contagem": 403
   },
-  "sapl_normas": 3957,
+  "sapl_normas": 3972,
   "classificacao": "SAPL"
  },
  {
@@ -175,6 +177,11 @@
     "texto": "Legisla&ccedil;&atilde;o",
     "url": "https://portal.montesclaros.mg.gov.br/legislacao",
     "origem": "prefeitura"
+   },
+   {
+    "texto": "",
+    "url": "https://portal.montesclaros.mg.gov.br/noticia/ambiente-bem-estar-animal-e-sustentabilidade/prefeitura-revitaliza-lagoa-do-interlagos-para-o-reveillon-espelho-dagua-esta-praticamente-limpo-apos-trabalho-que-respeitou-a-legislacao-ambient",
+    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -199,8 +206,13 @@
   ],
   "links": [
    {
-    "texto": "Espetáculo “Orfeu - O Último Romântico” leva releitura do mito grego ao Espaço C",
-    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15850/espetaculo-orfeu---o-ultimo-romantico-leva-releitura-do-mito-grego-ao-espaco-cpc-frei-chico-em-dezembro",
+    "texto": "Funarbe destaca representatividade para a cultura de Betim         Quinta-feira ",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15969/funarbe-destaca-representatividade-para-a-cultura-de-betim",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "Prefeitura de Betim divulga calendário oficial de feriados e pontos facultativos",
+    "url": "https://www.betim.mg.gov.br/portal/noticias/0/3/15966/prefeitura-de-betim-divulga-calendario-oficial-de-feriados-e-pontos-facultativos-para-2027",
     "origem": "prefeitura"
    },
    {
@@ -232,40 +244,9 @@
   "prefeitura": "https://www.uberaba.mg.gov.br/portal/principal",
   "leismunicipais": null,
   "plataformas": [
-   "camara:plone/interlegis",
    "prefeitura:leismunicipais"
   ],
   "links": [
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.uberaba.mg.leg.br/processo-legislativo/parlamentares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.uberaba.mg.leg.br/processo-legislativo/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.uberaba.mg.leg.br/processo-legislativo/@@mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.uberaba.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgância Municipal",
-    "url": "https://www.uberaba.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.uberaba.mg.leg.br/leis/legislacao-municipal",
-    "origem": "camara"
-   },
    {
     "texto": "",
     "url": "http://www.leismunicipais.com.br/prefeitura/mg/uberaba",
@@ -296,11 +277,6 @@
    "prefeitura:leismunicipais"
   ],
   "links": [
-   {
-    "texto": "Tarifa Zero · Eleições 2026     Transporte público municipal será gratuito neste",
-    "url": "https://www.ribeiraodasneves.mg.gov.br/src/pages/noticias/transporte-publico-gratuito-eleicoes-2026.html",
-    "origem": "prefeitura"
-   },
    {
     "texto": "Legislação Municipal",
     "url": "https://leismunicipais.com.br/prefeitura/mg/ribeirao-das-neves",
@@ -365,13 +341,8 @@
     "origem": "camara"
    },
    {
-    "texto": "30   NOV/26             Galeria de Presidentes da Câmara Municipal    Um registr",
-    "url": "https://www.governadorvaladares.mg.leg.br/noticia/galeria-de-presidentes-da-camara-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "30   NOV/26             Câmara entrega Ordem Municipal do Brasão a Diêgo Oliveir",
-    "url": "https://www.governadorvaladares.mg.leg.br/noticia/camara-entrega-ordem-municipal-do-brasao-a-diego-oliveira-dutra",
+    "texto": "23   DEZ/26             Escola do Legislativo encerra 2026 com balanço das ativi",
+    "url": "https://www.governadorvaladares.mg.leg.br/noticia/escola-do-legislativo-encerra-2026-com-balanco-das-atividades-do-parlamento-jovem-de-minas",
     "origem": "camara"
    },
    {
@@ -404,7 +375,7 @@
   "codigo_ibge": "3122306",
   "nome": "Divinópolis",
   "populacao": 231091,
-  "sapl": "sapl.divinopolis.mg.leg.br",
+  "sapl": null,
   "camara": "https://www.divinopolis.mg.leg.br",
   "prefeitura": "https://www.divinopolis.mg.gov.br",
   "leismunicipais": null,
@@ -530,18 +501,18 @@
     "origem": "camara"
    },
    {
-    "texto": "",
-    "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/escola-do-legislativo-suspende-atividades-nas-escolas-diante-de-aumento-de-casos-de-doencas-em-divinopolis",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://www.divinopolis.mg.leg.br/institucional/noticias/escola-do-legislativo-realiza-curso-pratico-de-oratoria-e-reune-participantes-de-divinopolis-e-regiao",
-    "origem": "camara"
-   },
-   {
     "texto": "Você consegue encontrar facilmente, no site da Câmara Municipal, informações sob",
     "url": "https://www.divinopolis.mg.leg.br/enquetes/voce-consegue-encontrar-facilmente-no-site-da-camara-municipal-informacoes-sobre-os-projetos-de-lei-e-outras-atividades-legislativas",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "http://escoladolegislativodivi.blogspot.com.br",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.divinopolis.mg.leg.br/",
     "origem": "camara"
    },
    {
@@ -583,16 +554,23 @@
     "texto": "01 de Abril de 2026      Conheça os gestores da Administração Municipal 2026/202",
     "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/27586/conheca-os-gestores-da-administracao-municipal-20262028",
     "origem": "prefeitura"
+   },
+   {
+    "texto": "PREFEITURA DE DIVINÓPOLIS DIVULGA CALENDÁRIO DE FERIADOS E PONTOS FACULTATIVOS P",
+    "url": "https://www.divinopolis.mg.gov.br/portal/noticias/0/3/29718/prefeitura-de-divinopolis-divulga-calendario-de-feriados-e-pontos-facultativos-para-2027",
+    "origem": "prefeitura"
    }
   ],
   "tentativas": {
-   "https://sapl.divinopolis.mg.leg.br": 200,
+   "https://sapl.divinopolis.mg.leg.br": 429,
+   "https://sapl.cmdivinopolis.mg.gov.br": "erro: URLError",
+   "https://sapl.camaradivinopolis.mg.gov.br": "erro: URLError",
+   "https://sapl.divinopolis.mg.gov.br": "erro: URLError",
    "https://www.divinopolis.mg.leg.br": 200,
    "https://www.divinopolis.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/divinopolis": 403
   },
-  "sapl_normas": 20898,
-  "classificacao": "SAPL"
+  "classificacao": "Instar"
  },
  {
   "codigo_ibge": "3131307",
@@ -603,39 +581,12 @@
   "prefeitura": "https://www.ipatinga.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
-   "prefeitura:govbr/smarapd",
-   "prefeitura:leismunicipais",
-   "prefeitura:portalfacil"
+   "prefeitura:govbr/smarapd"
   ],
   "links": [
    {
-    "texto": "Legislação",
-    "url": "https://www.ipatinga.mg.gov.br/legislacao",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Leis Consolidadas",
-    "url": "https://leismunicipais.com.br/prefeitura/mg/ipatinga",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "LEGISLAÇÕES",
-    "url": "https://www.ipatinga.mg.gov.br/leg_lis.aspx?cd2=10",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "TRANSPARÊNCIA - DESPESAS LEI 13979",
-    "url": "https://www.ipatinga.mg.gov.br/despesas-por-fornecedores?legal=1",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Cultura: Lei 14.017/2020",
-    "url": "https://www.ipatinga.mg.gov.br/detalhe-da-materia/info/portal-da-transparencia---lei-federal-14017-2020---lei-aldir-blanc/96836",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Prestação de contas - Lei Aldir Blanc",
-    "url": "https://www.ipatinga.mg.gov.br/downloads/categoria/lei-federal-14017-2020---lei-aldir-blanc---prestacao-de-contas/202",
+    "texto": "Legislação e normas  (site externo)",
+    "url": "https://leis.org/prefeitura/mg/ipatinga",
     "origem": "prefeitura"
    }
   ],
@@ -654,7 +605,7 @@
    "https://www.ipatinga.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/ipatinga": 403
   },
-  "classificacao": "Leis Municipais"
+  "classificacao": "site próprio"
  },
  {
   "codigo_ibge": "3167202",
@@ -796,11 +747,6 @@
     "texto": "Legislação Municipal",
     "url": "http://leis.pocosdecaldas.mg.gov.br/leis/",
     "origem": "prefeitura"
-   },
-   {
-    "texto": "",
-    "url": "https://pocosdecaldas.mg.gov.br/noticias/decreto-autoriza-medidas-emergenciais-para-recuperacao-das-areas-atingidas-pelas-chuvas-em-pocos-de-caldas/",
-    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -896,7 +842,7 @@
    "https://www.patosdeminas.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/patos-de-minas": 403
   },
-  "sapl_normas": 13884,
+  "sapl_normas": 13940,
   "classificacao": "SAPL"
  },
  {
@@ -1157,8 +1103,13 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "25   Nov                                                   PROJETO BIKE SEGURA P",
-    "url": "https://www.teofilootoni.mg.gov.br/noticias/projeto-bike-segura-promove-conscientizacao-sobre-seguranca-no-transito-no-caps-ad-iii",
+    "texto": "23   Dec                           PREFEITURA INFORMA SOBRE O FUNCIONAMENTO DAS ",
+    "url": "https://www.teofilootoni.mg.gov.br/noticias/prefeitura-informa-sobre-o-funcionamento-das-reparticoes-publicas-municipais-neste-fim-de-ano",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "23   Dec                                 TEÓFILO OTONI DECRETA LUTO OFICIAL DE T",
+    "url": "https://www.teofilootoni.mg.gov.br/noticias/teofilo-otoni-decreta-luto-oficial-de-tres-dias-pelo-falecimento-de-joao-viana-souza-pai-do-vice-prefeito-vanilson-souza",
     "origem": "prefeitura"
    }
   ],
@@ -1168,7 +1119,7 @@
    "https://www.teofilootoni.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/teofilo-otoni": 403
   },
-  "sapl_normas": 9578,
+  "sapl_normas": 9592,
   "classificacao": "SAPL"
  },
  {
@@ -1181,7 +1132,6 @@
   "leismunicipais": null,
   "plataformas": [
    "camara:betha",
-   "camara:plone/interlegis",
    "camara:sapl",
    "prefeitura:betha",
    "prefeitura:instar"
@@ -1319,7 +1269,7 @@
    },
    {
     "texto": "Decreto_12493     PDF   165,71 KB            Baixar",
-    "url": "https://www.varginha.mg.gov.br/portal/download/arquivos/dCTx-/",
+    "url": "https://www.varginha.mg.gov.br/portal/download/arquivos/qdTx-/",
     "origem": "prefeitura"
    }
   ],
@@ -1329,7 +1279,7 @@
    "https://www.varginha.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/varginha": 403
   },
-  "sapl_normas": 6810,
+  "sapl_normas": 6816,
   "classificacao": "SAPL"
  },
  {
@@ -1352,7 +1302,7 @@
    "https://prefeituraconselheirolafaiete.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/conselheiro-lafaiete": 403
   },
-  "sapl_normas": 8475,
+  "sapl_normas": 8486,
   "classificacao": "SAPL"
  },
  {
@@ -1371,13 +1321,18 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "EDITAL DE LICITA&#199;&#195;O N&#186; 037/2026 – PREG&#195;O ELETR&#212;NICO   P",
-    "url": "https://www.sabara.mg.gov.br/licitacoes/edital-de-licitacao-n-0372026-pregao-eletronico",
+    "texto": "EDITAL DE NOTIFICA&#199;&#195;O – REGULARIZA&#199;&#195;O FUNDI&#193;RIA URBANA ",
+    "url": "https://www.sabara.mg.gov.br/licitacoes/edital-de-notificacao-regularizacao-fundiaria-urbana-de-interesse-social-reurb-s-nucleo-urbano-informal-santana",
     "origem": "prefeitura"
    },
    {
-    "texto": "Inexigibilidade de Licita&#231;&#227;o n&#186; 142/2026   Contrata&#231;&#227;o ",
-    "url": "https://www.sabara.mg.gov.br/licitacoes/inexigibilidade-de-licitacao-n-1422026",
+    "texto": "Inexigibilidade de Licita&#231;&#227;o n&#186; 146/2026   Implanta&#231;&#227;o,",
+    "url": "https://www.sabara.mg.gov.br/licitacoes/inexigibilidade-de-licitacao-n-1462026",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "28/12/2026     Edital de Processo Seletivo Simplificado ADMINISTRA&#199;&#195;O ",
+    "url": "https://www.sabara.mg.gov.br/noticias/gerencia-de-recursos-humanos/edital-de-processo-seletivo-simplificado-administracao-n-0012026",
     "origem": "prefeitura"
    }
   ],
@@ -1396,7 +1351,7 @@
   "populacao": 129246,
   "sapl": null,
   "camara": "https://www.camaravespasiano.mg.gov.br/",
-  "prefeitura": "https://vespasiano.mg.gov.br/",
+  "prefeitura": null,
   "leismunicipais": null,
   "plataformas": [
    "camara:portalfacil"
@@ -1476,16 +1431,6 @@
     "texto": "mesa diretora",
     "url": "https://www.camaravespasiano.mg.gov.br/parlamentares/legislatura/4/12-legislatura-2025---2028/aba/mesa-diretora/m",
     "origem": "camara"
-   },
-   {
-    "texto": "Leis municipais",
-    "url": "http://esic.vespasiano.mg.gov.br/Home/Documento",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Plano Diretor",
-    "url": "https://vespasiano.mg.gov.br/projeto-de-lei-complementar-do-plano-diretor/",
-    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -1494,7 +1439,11 @@
    "https://sapl.camaravespasiano.mg.gov.br": "erro: URLError",
    "https://sapl.vespasiano.mg.gov.br": "erro: URLError",
    "https://www.vespasiano.mg.leg.br": 200,
-   "https://www.vespasiano.mg.gov.br": 200,
+   "https://www.vespasiano.mg.gov.br": 503,
+   "https://vespasiano.mg.gov.br": 503,
+   "https://www.pmvespasiano.mg.gov.br": "erro: URLError",
+   "https://www.prefeituravespasiano.mg.gov.br": "erro: URLError",
+   "https://prefeituravespasiano.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/vespasiano": 403
   },
   "classificacao": "Portal Fácil"
@@ -1541,6 +1490,11 @@
    {
     "texto": "Legislação",
     "url": "https://www1.barbacena.mg.gov.br/portal/leis_decretos/",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "Prefeitura de Barbacena decreta ponto facultativo no fim de ano; veja como...   ",
+    "url": "https://www1.barbacena.mg.gov.br/portal/noticias/0/3/3789/prefeitura-de-barbacena-decreta-ponto-facultativo-no-fim-de-ano-veja-como-ficam-os-servicos",
     "origem": "prefeitura"
    },
    {
@@ -1760,23 +1714,13 @@
   ],
   "links": [
    {
-    "texto": "Câmara aprova projeto que permite concessão de terrenos públicos a entidades    ",
-    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2125/camara-aprova-projeto-que-permite-concessao-de-terrenos-publicos-a-entidades",
+    "texto": "Câmara de Passos alerta para proibição de fogos com estampido na virada do ano  ",
+    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2150/camara-de-passos-alerta-para-proibicao-de-fogos-com-estampido-na-virada-do-ano",
     "origem": "camara"
    },
    {
-    "texto": "Câmara de Passos inaugura primeiro presépio natalino e ilumina árvores no entorn",
-    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2124/camara-de-passos-inaugura-primeiro-presepio-natalino-e-ilumina-arvores-no-entorno-do-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Câmara de Passos homenageia 13 personalidades em solenidade marcada pela presenç",
-    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2123/camara-de-passos-homenageia-13-personalidades-em-solenidade-marcada-pela-presenca-de-familiares-e-amigos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Câmara de Passos homenageia 13 personalidades com títulos de Cidadania Passense ",
-    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2122/camara-de-passos-homenageia-13-personalidades-com-titulos-de-cidadania-passense-e-medalhas-do-merito-legislativo",
+    "texto": "Câmara de Passos devolve mais de R$ 8 milhões à Prefeitura       Agenda...      ",
+    "url": "https://www.camarapassos.mg.gov.br/portal/noticias/0/3/2149/camara-de-passos-devolve-mais-de-r-8-milhoes-a-prefeitura",
     "origem": "camara"
    },
    {
@@ -1845,7 +1789,7 @@
    "https://www.araxa.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/araxa": 403
   },
-  "sapl_normas": 9623,
+  "sapl_normas": 9632,
   "classificacao": "SAPL"
  },
  {
@@ -1860,7 +1804,13 @@
    "prefeitura:instar",
    "prefeitura:leismunicipais"
   ],
-  "links": [],
+  "links": [
+   {
+    "texto": "Chamamento Público     AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DIRETAMENTE DA AGRICULT",
+    "url": "https://www.novaserrana.mg.gov.br/portal/editais/0/1/5664",
+    "origem": "prefeitura"
+   }
+  ],
   "tentativas": {
    "https://sapl.novaserrana.mg.leg.br": 200,
    "https://www.novaserrana.mg.leg.br": "erro: URLError",
@@ -1892,7 +1842,7 @@
    "https://www.lavras.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/lavras": 403
   },
-  "sapl_normas": 9387,
+  "sapl_normas": 9396,
   "classificacao": "SAPL"
  },
  {
@@ -1915,7 +1865,7 @@
    "https://prefeituracoronelfabriciano.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/coronel-fabriciano": 403
   },
-  "sapl_normas": 4518,
+  "sapl_normas": 4529,
   "classificacao": "SAPL"
  },
  {
@@ -1943,7 +1893,7 @@
    "https://muriae.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/muriae": 403
   },
-  "sapl_normas": 8726,
+  "sapl_normas": 8739,
   "classificacao": "SAPL"
  },
  {
@@ -1962,7 +1912,7 @@
    "https://www.uba.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/uba": 403
   },
-  "sapl_normas": 5850,
+  "sapl_normas": 5876,
   "classificacao": "SAPL"
  },
  {
@@ -1994,7 +1944,7 @@
    },
    {
     "texto": "Legisla&ccedil;&otilde;es Municipais",
-    "url": "http://ituiutaba.mg.gov.br/?pag=Tm1RPU9HTT1PVFk9T1RrPU9EWT1PVGs9TmprPU9UZz1PV1E9T1dFPU9UQT1ZVEE9T0RRPU9UUT1PVEU9&amp;id_cat_btn_web=2",
+    "url": "http://ituiutaba.mg.gov.br/?pag=Tm1RPU9HTT1PVFk9T1RrPU9EWT1PVGs9TmprPU9UZz1PV1E9T1dFPU9UQT1ZVEE9T0RRPU9UUT1PVEU9&id_cat_btn_web=2",
     "origem": "prefeitura"
    },
    {
@@ -2004,7 +1954,7 @@
    },
    {
     "texto": "Constitui&ccedil;&atilde;o Estadual",
-    "url": "https://www.almg.gov.br/consulte/legislacao/completa/completa-nova-min.html?tipo=Con&amp;num=1989&amp;ano=1989",
+    "url": "https://www.almg.gov.br/consulte/legislacao/completa/completa-nova-min.html?tipo=Con&num=1989&ano=1989",
     "origem": "prefeitura"
    },
    {
@@ -2076,7 +2026,7 @@
    },
    {
     "texto": "Lei Orgânica Municipal     PDF   1,73 MB",
-    "url": "https://www.cmitauna.mg.gov.br/portal/download/arquivos/RqLx/",
+    "url": "https://www.cmitauna.mg.gov.br/portal/download/arquivos/GqLx/",
     "origem": "camara"
    },
    {
@@ -2098,6 +2048,11 @@
     "texto": "Legislação",
     "url": "https://www.itauna.mg.gov.br/portal/leis_decretos",
     "origem": "prefeitura"
+   },
+   {
+    "texto": "31 DEZ 2026   Serviço de coleta no Córrego do Soldado é imediatamente normalizad",
+    "url": "https://www.itauna.mg.gov.br/portal/noticias/0/3/5855/Serviço-de-coleta-no-Córrego-do-Soldado-é-imediatamente-normalizado-com-novos-contêineres-metálicos",
+    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -2108,7 +2063,7 @@
    "https://www.itauna.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/itauna": 403
   },
-  "sapl_normas": 7245,
+  "sapl_normas": 7250,
   "classificacao": "SAPL"
  },
  {
@@ -2235,86 +2190,26 @@
   "nome": "Paracatu",
   "populacao": 94023,
   "sapl": null,
-  "camara": "https://www.paracatu.mg.leg.br",
+  "camara": null,
   "prefeitura": "https://www.paracatu.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
    "prefeitura:diario-amm",
    "prefeitura:instar"
   ],
-  "links": [
-   {
-    "texto": "LEGISLAÇÕES",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "LEI ORGÂNICA",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?remissao=1",
-    "origem": "camara"
-   },
-   {
-    "texto": "LEIS MUNICIPAIS",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?q=&amp;numero=&amp;ano=&amp;id_tipo=67&amp;remissao=&amp;id_status_norma=&amp;situacao_norma=&amp;legislatura=&amp;mes=&amp;periodo_inicial=&amp;periodo_final=&amp;autoria_vereador=&amp;autoria_prefeito=&amp;autoria_comissao=&amp;autoria=",
-    "origem": "camara"
-   },
-   {
-    "texto": "RESOLUÇÕES",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?q=&amp;numero=&amp;ano=&amp;id_tipo=63&amp;remissao=&amp;id_status_norma=&amp;situacao_norma=&amp;legislatura=&amp;mes=&amp;periodo_inicial=&amp;periodo_final=&amp;autoria_vereador=&amp;autoria_prefeito=&amp;autoria_comissao=&amp;autoria=",
-    "origem": "camara"
-   },
-   {
-    "texto": "REGIMENTO INTERNO",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?remissao=2",
-    "origem": "camara"
-   },
-   {
-    "texto": "PLANO DIRETOR",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?remissao=3",
-    "origem": "camara"
-   },
-   {
-    "texto": "CÓDIGO DE OBRAS",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?remissao=4",
-    "origem": "camara"
-   },
-   {
-    "texto": "CÓDIGO TRIBUTÁRIO",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?remissao=5",
-    "origem": "camara"
-   },
-   {
-    "texto": "FERIADOS MUNICIPAIS",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?q=&amp;assunto%5B%5D=18",
-    "origem": "camara"
-   },
-   {
-    "texto": "PORTARIAS LEGISLATIVAS",
-    "url": "https://www.paracatu.mg.leg.br/legislacoes?q=&amp;numero=&amp;ano=&amp;id_tipo=62&amp;remissao=&amp;id_status_norma=&amp;situacao_norma=&amp;legislatura=&amp;mes=&amp;periodo_inicial=&amp;periodo_final=&amp;autoria_vereador=&amp;autoria_prefeito=&amp;autoria_comissao=&amp;autoria=",
-    "origem": "camara"
-   },
-   {
-    "texto": "Processos Administrativos",
-    "url": "https://www.paracatu.mg.leg.br/atos-administrativos?palavra_chave=&amp;id_tipo=74&amp;tipo_vinculado=&amp;id_assunto=&amp;autoria=&amp;id_partido=&amp;bancada_especifica=&amp;id_setor=&amp;id_situacao_doc=&amp;id_fase=&amp;numero=&amp;num_protocolo=&amp;num_processo=&amp;ordenar=ultimos&amp;mes=&amp;ano=&amp;periodo_inicial=&amp;periodo_final=&amp;legislatura=",
-    "origem": "camara"
-   },
-   {
-    "texto": "Portal Leis Muncipais",
-    "url": "https://leis.org/municipais/mg/paracatu",
-    "origem": "camara"
-   },
-   {
-    "texto": "Ver todos",
-    "url": "https://www.paracatu.mg.leg.br/gps-legislativo",
-    "origem": "camara"
-   }
-  ],
+  "links": [],
   "tentativas": {
    "https://sapl.paracatu.mg.leg.br": "erro: URLError",
    "https://sapl.cmparacatu.mg.gov.br": "erro: URLError",
    "https://sapl.camaraparacatu.mg.gov.br": "erro: URLError",
    "https://sapl.paracatu.mg.gov.br": "erro: URLError",
-   "https://www.paracatu.mg.leg.br": 200,
+   "https://www.paracatu.mg.leg.br": 403,
+   "https://paracatu.mg.leg.br": 403,
+   "https://www.cmparacatu.mg.gov.br": "erro: URLError",
+   "https://www.camaraparacatu.mg.gov.br": "erro: URLError",
+   "https://cmparacatu.mg.gov.br": "erro: URLError",
+   "https://camaraparacatu.mg.gov.br": "erro: URLError",
+   "https://www.camaradeparacatu.mg.gov.br": "erro: URLError",
    "https://www.paracatu.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/paracatu": 403
   },
@@ -2465,6 +2360,11 @@
     "origem": "camara"
    },
    {
+    "texto": "Câmara de Manhuaçu recebe minuta de proposta de lei do Crea-MG",
+    "url": "https://www.manhuacu.mg.leg.br/institucional/noticias/camara-de-manhuacu-recebe-minuta-de-proposta-de-lei-do-crea-mg",
+    "origem": "camara"
+   },
+   {
     "texto": "Escola do Legislativo",
     "url": "https://www.manhuacu.mg.leg.br/escola-do-legislativo/escola-do-legislativo",
     "origem": "camara"
@@ -2501,7 +2401,7 @@
    "https://www.manhuacu.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/manhuacu": 403
   },
-  "sapl_normas": 7257,
+  "sapl_normas": 7274,
   "classificacao": "SAPL"
  },
  {
@@ -2540,7 +2440,7 @@
   "nome": "Patrocínio",
   "populacao": 89826,
   "sapl": null,
-  "camara": "https://www.patrocinio.mg.leg.br/captcha",
+  "camara": "https://www.patrocinio.mg.leg.br",
   "prefeitura": "https://pmp.patrocinio.mg.gov.br/portal/",
   "leismunicipais": null,
   "plataformas": [
@@ -2594,7 +2494,7 @@
   "nome": "Caratinga",
   "populacao": 87360,
   "sapl": null,
-  "camara": null,
+  "camara": "https://www.google.com/",
   "prefeitura": "https://caratinga.mg.gov.br/",
   "leismunicipais": null,
   "plataformas": [],
@@ -2632,16 +2532,6 @@
    {
     "texto": "Legislação",
     "url": "https://www.cmcaratinga.mg.gov.br/",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Prefeitura de Caratinga publica resultado final dos editais da Lei Aldir Blanc 2",
-    "url": "https://caratinga.mg.gov.br/noticias/prefeitura-de-caratinga-publica-resultado-final-dos-editais-da-lei-aldir-blanc-2026/",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Prefeitura de Caratinga atualiza cronograma dos editais da Lei Aldir Blanc 2026 ",
-    "url": "https://caratinga.mg.gov.br/noticias/prefeitura-de-caratinga-atualiza-cronograma-dos-editais-da-lei-aldir-blanc-2026/",
     "origem": "prefeitura"
    },
    {
@@ -2692,11 +2582,7 @@
    "https://sapl.caratinga.mg.gov.br": "erro: URLError",
    "https://www.caratinga.mg.leg.br": "erro: URLError",
    "https://caratinga.mg.leg.br": "erro: URLError",
-   "https://www.cmcaratinga.mg.gov.br": "erro: URLError",
-   "https://www.camaracaratinga.mg.gov.br": "erro: URLError",
-   "https://cmcaratinga.mg.gov.br": "erro: URLError",
-   "https://camaracaratinga.mg.gov.br": "erro: URLError",
-   "https://www.camaradecaratinga.mg.gov.br": "erro: URLError",
+   "https://www.cmcaratinga.mg.gov.br": 200,
    "https://www.caratinga.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/caratinga": 403
   },
@@ -2708,149 +2594,21 @@
   "populacao": 86619,
   "sapl": "sapl.unai.mg.leg.br",
   "camara": "https://www.unai.mg.leg.br",
-  "prefeitura": "https://www.prefeituraunai.mg.gov.br",
+  "prefeitura": "https://prefeituraunai.mg.gov.br",
   "leismunicipais": null,
-  "plataformas": [
-   "camara:plone/interlegis",
-   "camara:sapl"
-  ],
-  "links": [
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.unai.mg.leg.br/institucional/historia/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Escola do Legislativo",
-    "url": "https://www.unai.mg.leg.br/institucional/escola-do-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamento Jovem Minas 2025 - Unaí",
-    "url": "https://www.unai.mg.leg.br/institucional/escola-do-legislativo/parlamento-jovem-minas-2018-unai",
-    "origem": "camara"
-   },
-   {
-    "texto": "Cursos",
-    "url": "https://www.unai.mg.leg.br/institucional/escola-do-legislativo/cursos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Vereadores",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/vereadores",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/legislaturas-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Pauta das Sessões",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/pauta-das-sessoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/sessoes-plenarias",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias legislativas",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Normas Jurídicas",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/normas-juridicas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/legislacao-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis",
-    "url": "https://www.unai.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Estatuto Servidores Públicos",
-    "url": "https://www.unai.mg.leg.br/leis/estatuto-servidores-publicos-municipio-unai",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://www.unai.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Código de Posturas",
-    "url": "https://www.unai.mg.leg.br/leis/codigo_de_posturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.unai.mg.leg.br/leis/legislacao-municipal-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Estadual",
-    "url": "http://www.almg.gov.br/consulte/legislacao/index.html?subaba=js_tabLegislacaoMineiraTemas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Federal",
-    "url": "http://www.planalto.gov.br/legislacao",
-    "origem": "camara"
-   },
-   {
-    "texto": "Diário Oficial do Estado",
-    "url": "https://www.almg.gov.br/transparencia/diario-do-legislativo/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Assembleia Legislativa",
-    "url": "http://www.almg.gov.br/home/index.html",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/parlamentares-1/carlinhos_demostenes",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://www.unai.mg.leg.br/processo-legislativo/parlamentares-1/felipe_ta_na_hora",
-    "origem": "camara"
-   }
-  ],
+  "plataformas": [],
+  "links": [],
   "tentativas": {
    "https://sapl.unai.mg.leg.br": 200,
    "https://www.unai.mg.leg.br": 200,
    "https://www.unai.mg.gov.br": "erro: URLError",
    "https://unai.mg.gov.br": "erro: URLError",
    "https://www.pmunai.mg.gov.br": "erro: URLError",
-   "https://www.prefeituraunai.mg.gov.br": 200,
+   "https://www.prefeituraunai.mg.gov.br": "erro: URLError",
+   "https://prefeituraunai.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/unai": 403
   },
-  "sapl_normas": 11446,
+  "sapl_normas": 11514,
   "classificacao": "SAPL"
  },
  {
@@ -2862,95 +2620,9 @@
   "prefeitura": "https://www.esmeraldas.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
-   "camara:plone/interlegis",
    "prefeitura:instar"
   ],
   "links": [
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/sessoes-plenarias",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/parlamentares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/@@mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.esmeraldas.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis",
-    "url": "https://www.esmeraldas.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://www.esmeraldas.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.esmeraldas.mg.leg.br/leis/legislacao-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Estadual",
-    "url": "http://leis.al.uf.leg.br",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Federal",
-    "url": "http://www.planalto.gov.br/legislacao",
-    "origem": "camara"
-   },
-   {
-    "texto": "Assembleia Legislativa",
-    "url": "http://www.al.uf.leg.br",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei de Acesso à Informação",
-    "url": "http://www.acessoainformacao.gov.br/assuntos/conheca-seu-direito/a-lei-de-acesso-a-informacao",
-    "origem": "camara"
-   },
-   {
-    "texto": "TV Legislativa",
-    "url": "https://www.esmeraldas.mg.leg.br/institucional/videos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Rádio Legislativa",
-    "url": "https://www.esmeraldas.mg.leg.br/institucional/audios/view",
-    "origem": "camara"
-   },
-   {
-    "texto": "Setor de Tributação terá horário especial de atendimento nesta quarta-feira, 2 d",
-    "url": "https://www.esmeraldas.mg.gov.br/portal/noticias/0/3/7959/setor-de-tributacao-tera-horario-especial-de-atendimento-nesta-quarta-feira-2-de-dezembro",
-    "origem": "prefeitura"
-   },
    {
     "texto": "Legislação     Clique para acessar",
     "url": "https://www.esmeraldas.mg.gov.br/portal/leis_decretos",
@@ -2958,7 +2630,7 @@
    },
    {
     "texto": "Formulário para recebimento de benefício Lei         08 de Abr de 2026       DOC",
-    "url": "https://www.esmeraldas.mg.gov.br/portal/download/arquivos/qRT-wL/",
+    "url": "https://www.esmeraldas.mg.gov.br/portal/download/arquivos/KGT-wL/",
     "origem": "prefeitura"
    }
   ],
@@ -2979,9 +2651,7 @@
   "camara": "https://www.timoteo.mg.leg.br",
   "prefeitura": "https://www.timoteo.mg.gov.br",
   "leismunicipais": null,
-  "plataformas": [
-   "prefeitura:betha"
-  ],
+  "plataformas": [],
   "links": [
    {
     "texto": "",
@@ -3000,7 +2670,7 @@
    "https://www.timoteo.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/timoteo": 403
   },
-  "sapl_normas": 8602,
+  "sapl_normas": 8673,
   "classificacao": "SAPL"
  },
  {
@@ -3008,7 +2678,7 @@
   "nome": "Curvelo",
   "populacao": 80665,
   "sapl": null,
-  "camara": "https://cmcurvelo.mg.gov.br/",
+  "camara": null,
   "prefeitura": "https://curvelo.mg.gov.br/",
   "leismunicipais": null,
   "plataformas": [
@@ -3033,7 +2703,11 @@
    "https://sapl.curvelo.mg.gov.br": "erro: URLError",
    "https://www.curvelo.mg.leg.br": "erro: URLError",
    "https://curvelo.mg.leg.br": "erro: URLError",
-   "https://www.cmcurvelo.mg.gov.br": 200,
+   "https://www.cmcurvelo.mg.gov.br": 403,
+   "https://www.camaracurvelo.mg.gov.br": "erro: URLError",
+   "https://cmcurvelo.mg.gov.br": 403,
+   "https://camaracurvelo.mg.gov.br": "erro: URLError",
+   "https://www.camaradecurvelo.mg.gov.br": "erro: URLError",
    "https://www.curvelo.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/curvelo": 403
   },
@@ -3174,7 +2848,7 @@
    "https://www.alfenas.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/alfenas": 403
   },
-  "sapl_normas": 582,
+  "sapl_normas": 600,
   "classificacao": "SAPL"
  },
  {
@@ -3182,73 +2856,23 @@
   "nome": "Viçosa",
   "populacao": 76430,
   "sapl": null,
-  "camara": "https://www.vicosa.mg.leg.br",
+  "camara": null,
   "prefeitura": "https://www.google.com/",
   "leismunicipais": null,
   "plataformas": [],
-  "links": [
-   {
-    "texto": "Escola do Legislativo",
-    "url": "https://www.vicosa.mg.leg.br/escola",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Municipais",
-    "url": "https://leis.org/camara/mg/vicosa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Últimas Sancionadas",
-    "url": "https://www.vicosa.mg.leg.br/legislacoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno",
-    "url": "https://leis.org/camara/mg/vicosa/lei/resolucao/2016/7/resolucao-n-7-2016-dispoe-sobre-o-regimento-interno-da-camara-municipal-de",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica",
-    "url": "https://leis.org/municipais/mg/vicosa/lei/lei-organica/1990/1/lei-organica-n-1-1990-lei-orgnica-do-municipio-de-vicosa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Plano Diretor",
-    "url": "https://leis.org/camara/mg/vicosa/lei/lei-ordinaria/2023/3018/lei-ordinaria-n-3018-2023-dispoe-sobre-a-revisao-do-plano-diretor-do-municipio-de",
-    "origem": "camara"
-   },
-   {
-    "texto": "Entenda | Lei Orçamentária Anual - LOA",
-    "url": "https://www.vicosa.mg.leg.br/entenda-lei-orcamentaria-anual-loa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Vereadores   Acompanhe a produção legislativa",
-    "url": "https://www.vicosa.mg.leg.br/vereadores",
-    "origem": "camara"
-   },
-   {
-    "texto": "01   DEZ/26             Câmara aprova reconhecimento do desfile da Assembleia de",
-    "url": "https://www.vicosa.mg.leg.br/noticia/camara-aprova-reconhecimento-do-desfile-da-assembleia-de-deus-como-patrimonio-cultural-imaterial-de-vicosa",
-    "origem": "camara"
-   },
-   {
-    "texto": "25   NOV/26             Agendada a audiência pública que vai debater propostas d",
-    "url": "https://www.vicosa.mg.leg.br/noticia/agendada-a-audiencia-publica-que-vai-debater-propostas-de-revisao-da-lei-organica-e-do-regimento-interno",
-    "origem": "camara"
-   },
-   {
-    "texto": "Ver todos",
-    "url": "https://www.vicosa.mg.leg.br/gps-legislativo",
-    "origem": "camara"
-   }
-  ],
+  "links": [],
   "tentativas": {
    "https://sapl.vicosa.mg.leg.br": "erro: URLError",
    "https://sapl.cmvicosa.mg.gov.br": "erro: URLError",
    "https://sapl.camaravicosa.mg.gov.br": "erro: URLError",
    "https://sapl.vicosa.mg.gov.br": "erro: URLError",
-   "https://www.vicosa.mg.leg.br": 200,
+   "https://www.vicosa.mg.leg.br": "erro: URLError",
+   "https://vicosa.mg.leg.br": "erro: URLError",
+   "https://www.cmvicosa.mg.gov.br": "erro: URLError",
+   "https://www.camaravicosa.mg.gov.br": "erro: URLError",
+   "https://cmvicosa.mg.gov.br": "erro: URLError",
+   "https://camaravicosa.mg.gov.br": "erro: URLError",
+   "https://www.camaradevicosa.mg.gov.br": "erro: URLError",
    "https://www.vicosa.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/vicosa": 403
   },
@@ -3493,8 +3117,13 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "Ouro Preto cumpre as cinco condicionalidades do VAAR e conquista, pela primeira ",
-    "url": "https://www.ouropreto.mg.gov.br/noticia/5944",
+    "texto": "Prefeitura de Ouro Preto fecha 2026 com avanço em obras de infraestrutura públic",
+    "url": "https://www.ouropreto.mg.gov.br/noticia/6013",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "Projeto de vôlei da Prefeitura de Ouro Preto atrai 160 alunos   29/12/2026",
+    "url": "https://www.ouropreto.mg.gov.br/noticia/6017",
     "origem": "prefeitura"
    }
   ],
@@ -3580,32 +3209,32 @@
    },
    {
     "texto": "PDF",
-    "url": "https://janauba.mg.gov.br/public/storage/legislacao/decretos/2026-102.pdf",
+    "url": "https://janauba.mg.gov.br/public/storage/legislacao/leis/2026-3.030.2026.pdf",
     "origem": "prefeitura"
    },
    {
     "texto": "HTML",
-    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/decreto-102-2026",
+    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/lei-3-030-2026",
     "origem": "prefeitura"
    },
    {
     "texto": "PDF",
-    "url": "https://janauba.mg.gov.br/public/storage/legislacao/portarias/2026-179.pdf",
+    "url": "https://janauba.mg.gov.br/public/storage/legislacao/portarias/2026-192.pdf",
     "origem": "prefeitura"
    },
    {
     "texto": "HTML",
-    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/portaria-179-2026",
+    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/portaria-192-2026",
     "origem": "prefeitura"
    },
    {
     "texto": "PDF",
-    "url": "https://janauba.mg.gov.br/public/storage/legislacao/leis/2026-3.002.pdf",
+    "url": "https://janauba.mg.gov.br/public/storage/legislacao/decretos/2026-107.pdf",
     "origem": "prefeitura"
    },
    {
     "texto": "HTML",
-    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/lei-3-002-2026",
+    "url": "https://janauba.mg.gov.br/transparencia/legislacao/html/decreto-107-2026",
     "origem": "prefeitura"
    }
   ],
@@ -3699,7 +3328,7 @@
    "https://www.cataguases.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/cataguases": 403
   },
-  "sapl_normas": 333,
+  "sapl_normas": 334,
   "classificacao": "SAPL"
  },
  {
@@ -3711,144 +3340,12 @@
   "prefeitura": "https://www.januaria.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
-   "camara:plone/interlegis",
-   "camara:sapl",
    "prefeitura:instar"
   ],
   "links": [
    {
-    "texto": "Câmara Municipal de Januária   Casa Legislativa",
-    "url": "https://www.januaria.mg.leg.br",
-    "origem": "camara"
-   },
-   {
-    "texto": "Escola do Legislativo",
-    "url": "https://www.januaria.mg.leg.br/institucional/escola-do-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://sapl.januaria.mg.leg.br/materia/pesquisar-materia",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://sapl.januaria.mg.leg.br/sessao/pesquisar-sessao?data_inicio__year=2025",
-    "origem": "camara"
-   },
-   {
-    "texto": "Pauta das Sessões",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/pauta-das-sessoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/parlamentares-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/mesa-diretora-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislatura",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/legislatura",
-    "origem": "camara"
-   },
-   {
-    "texto": "Emendas Impositivas",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/emendas-impositivas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Prestação de Contas do Executivo",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/prestacao-de-contas-do-executivo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Calendário de Sessões Ordinárias 2026",
-    "url": "https://www.januaria.mg.leg.br/processo-legislativo/calendario-de-sessoes-ordinarias-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "Normas Jurídicas",
-    "url": "https://www.januaria.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://www.januaria.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Ordinárias",
-    "url": "https://www.januaria.mg.leg.br/leis/leis-ordinarias",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Complementares",
-    "url": "https://www.januaria.mg.leg.br/leis/legislacao-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Decretos Legislativo",
-    "url": "https://www.januaria.mg.leg.br/leis/decretos-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Resoluções",
-    "url": "https://www.januaria.mg.leg.br/leis/resolucoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Assembleia Legislativa",
-    "url": "https://www.almg.gov.br/home/index.html",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.januaria.mg.leg.br/parlamentar/2",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.januaria.mg.leg.br/parlamentar/31",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.januaria.mg.leg.br/parlamentar/3",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.januaria.mg.leg.br/parlamentar/4",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.januaria.mg.leg.br/parlamentar/30",
-    "origem": "camara"
-   },
-   {
     "texto": "Legislação",
     "url": "https://www.januaria.mg.gov.br/portal/leis_decretos/",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "09 de Setembro de 2026, Quarta às 18h     Esportes,Lazer e...     Campeonato Mun",
-    "url": "https://www.januaria.mg.gov.br/portal/noticias/0/3/2799/campeonato-municipal-de-volei-na-praia-de-minas",
     "origem": "prefeitura"
    },
    {
@@ -3863,7 +3360,7 @@
    "https://www.januaria.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/januaria": 403
   },
-  "sapl_normas": 3700,
+  "sapl_normas": 3705,
   "classificacao": "SAPL"
  },
  {
@@ -3908,7 +3405,7 @@
    "https://www.pedroleopoldo.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/pedro-leopoldo": 403
   },
-  "sapl_normas": 6581,
+  "sapl_normas": 6604,
   "classificacao": "SAPL"
  },
  {
@@ -3987,11 +3484,6 @@
     "origem": "camara"
    },
    {
-    "texto": "Pedidos de Providências",
-    "url": "https://www.camarademariana.mg.gov.br/legislacoes/proposicoes/tipo/pedidos-de-providencias/",
-    "origem": "camara"
-   },
-   {
     "texto": "Requerimentos",
     "url": "https://www.camarademariana.mg.gov.br/legislacoes/proposicoes/tipo/requerimentos/",
     "origem": "camara"
@@ -4049,6 +3541,11 @@
    {
     "texto": "Legislações em Destaques",
     "url": "https://www.camarademariana.mg.gov.br/legislacoes/destaques/",
+    "origem": "camara"
+   },
+   {
+    "texto": "Código Tributário",
+    "url": "https://www.camarademariana.mg.gov.br/legislacoes/destaques/codigo-tributario/",
     "origem": "camara"
    },
    {
@@ -4120,17 +3617,31 @@
   "populacao": 57776,
   "sapl": "sapl.pontenova.mg.leg.br",
   "camara": "https://www.pontenova.mg.leg.br",
-  "prefeitura": "https://www.google.com/",
+  "prefeitura": "https://www.pontenova.mg.gov.br",
   "leismunicipais": null,
-  "plataformas": [],
-  "links": [],
+  "plataformas": [
+   "prefeitura:portalfacil",
+   "prefeitura:sapl"
+  ],
+  "links": [
+   {
+    "texto": "Câmara",
+    "url": "https://sapl.pontenova.mg.leg.br/",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "Prefeitura",
+    "url": "https://www.pontenova.mg.gov.br/legislacao/",
+    "origem": "prefeitura"
+   }
+  ],
   "tentativas": {
    "https://sapl.pontenova.mg.leg.br": 200,
    "https://www.pontenova.mg.leg.br": 200,
    "https://www.pontenova.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/ponte-nova": 403
   },
-  "sapl_normas": 9161,
+  "sapl_normas": 9228,
   "classificacao": "SAPL"
  },
  {
@@ -4174,6 +3685,16 @@
    {
     "texto": "Lei Orgânica Municipal",
     "url": "https://pirapora.mg.leg.br/lei-organica-municipal.html",
+    "origem": "camara"
+   },
+   {
+    "texto": "Vereadores   Conheça os vereadores eleitos para a Legislatura 2025-2028 de nosso",
+    "url": "https://pirapora.mg.leg.br/vereadores.html",
+    "origem": "camara"
+   },
+   {
+    "texto": "Licitações e Contratos   Acompanhe os editais, dispensas e contratos da Câmara M",
+    "url": "https://pirapora.mg.leg.br/licitacoes.html",
     "origem": "camara"
    },
    {
@@ -4279,8 +3800,8 @@
     "origem": "camara"
    },
    {
-    "texto": "17  11       Legislativo aprova investimentos para a educação em tempo integral",
-    "url": "https://www.camaratrespontas.mg.gov.br/noticias/legislativo-aprova-investimentos-para-a-educacao-em-tempo-integral",
+    "texto": "Legislativo autoriza crédito de R$ 8 milhões para despesas com a folha de pagame",
+    "url": "https://www.camaratrespontas.mg.gov.br/noticias/legislativo-autoriza-credito-de-r-8-milhoes-para-despesas-com-a-folha-de-pagamento-da-prefeitura",
     "origem": "camara"
    },
    {
@@ -4366,6 +3887,11 @@
    {
     "texto": "Legislações",
     "url": "https://www.camaraextrema.mg.gov.br/legislacao/",
+    "origem": "camara"
+   },
+   {
+    "texto": "2 semanas atrás    ESCOLA DO LEGISLATIVO ENCERRA GINCANA DO SABER E PARLAMENTO J",
+    "url": "https://www.camaraextrema.mg.gov.br/noticias/escola-do-legislativo-encerra-gincana-do-saber-e-parlamento-jovem-com-viagem-ao-hopi-hari/",
     "origem": "camara"
    },
    {
@@ -4542,7 +4068,7 @@
    "https://prefeituraitabirito.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/itabirito": 403
   },
-  "sapl_normas": 5209,
+  "sapl_normas": 5240,
   "classificacao": "SAPL"
  },
  {
@@ -4638,13 +4164,23 @@
    },
    {
     "texto": "",
-    "url": "https://www.congonhas.mg.leg.br/processo-legislativo/cpis/cpis",
+    "url": "https://www.congonhas.mg.leg.br/institucional/noticias/projeto-de-lei-aprovado-preve-criacao-de-portal-para-divulgacao-de-vagas-nas-escolas-do-municipio",
     "origem": "camara"
    },
    {
     "texto": "",
-    "url": "https://www.congonhas.mg.gov.br/index.php/congonhas-vence-por-3-a-0-e-garante-vaga-na-semifinal-da-liga-mineira-de-volei-sub-19/",
-    "origem": "prefeitura"
+    "url": "https://www.congonhas.mg.leg.br/institucional/noticias/agora-e-lei-2013-copasa-e-cemig-deverao-oferecer-opcao-de-pagamento-por-cartao-antes-do-corte-de-agua-e-energia-dos-consumidores-em-congonhas",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://www.congonhas.mg.leg.br/institucional/noticias/promulgada-lei-que-preve-a-distribuicao-gratuita-de-monitores-de-glicose-em-congonhas-com-prioridade-para-pacientes-de-baixa-renda",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://www.congonhas.mg.leg.br/processo-legislativo/cpis/cpis",
+    "origem": "camara"
    },
    {
     "texto": "LEIS MUNICIPAIS",
@@ -4658,7 +4194,7 @@
    "https://www.congonhas.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/congonhas": 403
   },
-  "sapl_normas": 9391,
+  "sapl_normas": 9426,
   "classificacao": "SAPL"
  },
  {
@@ -4667,48 +4203,21 @@
   "populacao": 52762,
   "sapl": "sapl.saofrancisco.mg.leg.br",
   "camara": "https://www.saofrancisco.mg.leg.br",
-  "prefeitura": "https://www.saofrancisco.mg.gov.br",
+  "prefeitura": null,
   "leismunicipais": null,
   "plataformas": [],
-  "links": [
-   {
-    "texto": "Lei Aldir Blanc",
-    "url": "https://www.saofrancisco.mg.gov.br/prefeitura/lei-aldir-blanc",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Lei Paulo Gustavo",
-    "url": "https://www.saofrancisco.mg.gov.br/prefeitura/lei-paulo-gustavo",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Legislação",
-    "url": "https://www.saofrancisco.mg.gov.br/transparencia/legislacao?category[0]=2&amp;category_children=1",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "",
-    "url": "https://www.saofrancisco.mg.gov.br/legislacao-categorias/decretos",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Lei de Acesso à Informação",
-    "url": "http://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12527.htm",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Legislação Estadual nº 45.969/2012",
-    "url": "https://www.almg.gov.br/legislacao-mineira/texto/DEC/45969/2012/?cons=1",
-    "origem": "prefeitura"
-   }
-  ],
+  "links": [],
   "tentativas": {
    "https://sapl.saofrancisco.mg.leg.br": 200,
    "https://www.saofrancisco.mg.leg.br": 200,
    "https://www.saofrancisco.mg.gov.br": 200,
+   "https://saofrancisco.mg.gov.br": 200,
+   "https://www.pmsaofrancisco.mg.gov.br": "erro: URLError",
+   "https://www.prefeiturasaofrancisco.mg.gov.br": "erro: URLError",
+   "https://prefeiturasaofrancisco.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/sao-francisco": 403
   },
-  "sapl_normas": 3162,
+  "sapl_normas": 3163,
   "classificacao": "SAPL"
  },
  {
@@ -4794,7 +4303,7 @@
    "https://www.bomdespacho.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/bom-despacho": 403
   },
-  "sapl_normas": 2961,
+  "sapl_normas": 2967,
   "classificacao": "SAPL"
  },
  {
@@ -4863,7 +4372,7 @@
    "https://www.lagoadaprata.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/lagoa-da-prata": 403
   },
-  "sapl_normas": 6553,
+  "sapl_normas": 6566,
   "classificacao": "SAPL"
  },
  {
@@ -4926,6 +4435,11 @@
     "texto": "Lei Geral de Proteção de Dados - LGPD",
     "url": "https://www.guaxupe.mg.gov.br/lei-geral-de-protecao-de-dados",
     "origem": "prefeitura"
+   },
+   {
+    "texto": "Prefeitura de Guaxup&#xE9; envia projeto de lei &#xE0; C&#xE2;mara que amplia po",
+    "url": "https://www.guaxupe.mg.gov.br/noticia/geral/18-12-2026/17677/prefeitura-de-guaxupe-envia-projeto-de-lei-a-camara-que-amplia-possibilidades-de-negociacao-de-debitos-tributarios",
+    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -4951,139 +4465,10 @@
   "prefeitura": "https://www.bocaiuva.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
-   "camara:diario-amm",
-   "camara:leismunicipais",
-   "camara:plone/interlegis",
-   "camara:sapl",
    "prefeitura:diario-amm",
    "prefeitura:leismunicipais"
   ],
   "links": [
-   {
-    "texto": "Estrutura Administrativa Câmara Municipal de Bocaiuva",
-    "url": "https://sapl.bocaiuva.mg.leg.br/ta/14/text",
-    "origem": "camara"
-   },
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.bocaiuva.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://www.bocaiuva.mg.leg.br/processo-legislativo/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.bocaiuva.mg.leg.br/processo-legislativo/sessoes-plenarias",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.bocaiuva.mg.leg.br/processo-legislativo/parlamentares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://sapl.bocaiuva.mg.leg.br/mesa-diretora/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.bocaiuva.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis",
-    "url": "https://www.bocaiuva.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://leismunicipais.com.br/lei-organica-bocaiuva-mg",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://leismunicipais.com.br/legislacao-municipal/1518/leis-de-bocaiuva",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno",
-    "url": "https://www.bocaiuva.mg.leg.br/leis/regimento-interno",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno",
-    "url": "https://www.bocaiuva.mg.leg.br/leis/regimento-interno/regimento-interno-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Assembleia Legislativa",
-    "url": "http://www.al.uf.leg.br",
-    "origem": "camara"
-   },
-   {
-    "texto": "SAPL",
-    "url": "https://sapl.bocaiuva.mg.leg.br/",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/26",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/29",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/27",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/32",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/36",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/34",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/28",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/37",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/33",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/30",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.bocaiuva.mg.leg.br/parlamentar/38",
-    "origem": "camara"
-   },
    {
     "texto": "Legislação",
     "url": "https://leismunicipais.com.br/prefeitura/mg/bocaiuva",
@@ -5116,7 +4501,7 @@
    "https://www.bocaiuva.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/bocaiuva": 403
   },
-  "sapl_normas": 89,
+  "sapl_normas": 120,
   "classificacao": "SAPL"
  },
  {
@@ -5124,7 +4509,7 @@
   "nome": "Diamantina",
   "populacao": 47702,
   "sapl": null,
-  "camara": "https://cmdiamantina.mg.gov.br/",
+  "camara": null,
   "prefeitura": "https://www.diamantina.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
@@ -5146,7 +4531,11 @@
    "https://sapl.diamantina.mg.gov.br": "erro: URLError",
    "https://www.diamantina.mg.leg.br": "erro: URLError",
    "https://diamantina.mg.leg.br": "erro: URLError",
-   "https://www.cmdiamantina.mg.gov.br": 200,
+   "https://www.cmdiamantina.mg.gov.br": 403,
+   "https://www.camaradiamantina.mg.gov.br": "erro: URLError",
+   "https://cmdiamantina.mg.gov.br": 403,
+   "https://camaradiamantina.mg.gov.br": "erro: URLError",
+   "https://www.camaradediamantina.mg.gov.br": "erro: URLError",
    "https://www.diamantina.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/diamantina": 403
   },
@@ -5165,6 +4554,31 @@
   ],
   "links": [
    {
+    "texto": "4ª Reunião Extraordinária de 2026         16 de Dezembro de 2026         REUNIÕE",
+    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1937/4-reuniao-extraordinaria-de-2026",
+    "origem": "camara"
+   },
+   {
+    "texto": "40ª Reunião Ordinária de 2026         14 de Dezembro de 2026         REUNIÕES   ",
+    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1934/40-reuniao-ordinaria-de-2026",
+    "origem": "camara"
+   },
+   {
+    "texto": "39ª Reunião Ordinária de 2026         11 de Dezembro de 2026         REUNIÕES   ",
+    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1933/39-reuniao-ordinaria-de-2026",
+    "origem": "camara"
+   },
+   {
+    "texto": "38ª Reunião Ordinária de 2026         07 de Dezembro de 2026         REUNIÕES   ",
+    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1931/38-reuniao-ordinaria-de-2026",
+    "origem": "camara"
+   },
+   {
+    "texto": "37ª Reunião Ordinária de 2026         01 de Dezembro de 2026         REUNIÕES   ",
+    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1929/37-reuniao-ordinaria-de-2026",
+    "origem": "camara"
+   },
+   {
     "texto": "36ª Reunião Ordinária de 2026         23 de Novembro de 2026         REUNIÕES   ",
     "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1927/36-reuniao-ordinaria-de-2026",
     "origem": "camara"
@@ -5172,31 +4586,6 @@
    {
     "texto": "34ª Reunião Ordinária de 2026         09 de Novembro de 2026         REUNIÕES   ",
     "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1921/34-reuniao-ordinaria-de-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "33ª Reunião Ordinária de 2026         03 de Novembro de 2026         REUNIÕES   ",
-    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1919/33-reuniao-ordinaria-de-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "32ª Reunião Ordinária de 2026         26 de Outubro de 2026         REUNIÕES    ",
-    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1917/32-reuniao-ordinaria-de-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "31ª Reunião Ordinária de 2026         19 de Outubro de 2026         REUNIÕES    ",
-    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1915/31-reuniao-ordinaria-de-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "30ª Reunião Ordinária de 2026         13 de Outubro de 2026         REUNIÕES    ",
-    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1913/30-reuniao-ordinaria-de-2026",
-    "origem": "camara"
-   },
-   {
-    "texto": "29ª Reunião Ordinária de 2026         07 de Outubro de 2026         REUNIÕES    ",
-    "url": "https://www.camaramontecarmelo.mg.gov.br/portal/noticias/0/3/1912/29-reuniao-ordinaria-de-2026",
     "origem": "camara"
    },
    {
@@ -5263,8 +4652,8 @@
   ],
   "links": [
    {
-    "texto": "Divulgado o Resultado Final de Habilitação dos Editais da PNAB 2026 em João Pinh",
-    "url": "https://www.joaopinheiro.mg.gov.br/portal/noticias/0/3/944/divulgado-o-resultado-final-de-habilitacao-dos-editais-da-pnab-2026-em-joao-pinheiro",
+    "texto": "Conselho Municipal de Habitação aprova o 1º Plano Local de Habitação de Interess",
+    "url": "https://www.joaopinheiro.mg.gov.br/portal/noticias/0/3/952/conselho-municipal-de-habitacao-aprova-o-1-plano-local-de-habitacao-de-interesse-social-20262035",
     "origem": "prefeitura"
    },
    {
@@ -5299,7 +4688,7 @@
    "https://www.joaopinheiro.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/joao-pinheiro": 403
   },
-  "sapl_normas": 3834,
+  "sapl_normas": 3835,
   "classificacao": "SAPL"
  },
  {
@@ -5363,57 +4752,42 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "Critérios CEMEI  Regras de priorização para vagas em CEMEIs",
+    "texto": "Critérios CEMEI Regras de priorização para vagas em CEMEIs",
     "url": "https://www.santanadoparaiso.mg.gov.br/extra/abrir-arquivo/legislacao/%7BCDB50AB2-DBCC-EB1A-0DD5-AA507AEEADC6%7D/",
     "origem": "prefeitura"
    },
    {
-    "texto": "Decretos  Decretos publicados pela administração municipal",
-    "url": "https://www.santanadoparaiso.mg.gov.br/legislacao/tipo/9/decreto",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Portarias  Portarias e atos administrativos oficiais",
-    "url": "https://www.santanadoparaiso.mg.gov.br/legislacao/tipo/17/portaria",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Lei Paulo Gustavo  Projetos culturais financiados pela Lei Paulo Gustavo",
+    "texto": "Lei Paulo Gustavo Projetos culturais financiados pela Lei Paulo Gustavo",
     "url": "https://santanadoparaiso.mg.gov.br/downloads/categoria/43/lei-paulo-gustavo",
     "origem": "prefeitura"
    },
    {
-    "texto": "Lei Aldir Blanc  Projetos culturais financiados pela Lei Aldir Blanc",
+    "texto": "Lei Aldir Blanc Projetos culturais financiados pela Lei Aldir Blanc",
     "url": "https://santanadoparaiso.mg.gov.br/downloads/categoria/47/lei-aldir-blanc/",
     "origem": "prefeitura"
    },
    {
-    "texto": "Protocolo Legislativo    Central de Atendimento Legislativo",
+    "texto": "Protocolo Legislativo Central de Atendimento Legislativo",
     "url": "https://santanadoparaiso.1doc.com.br/b.php?s=santanadoparaiso&amp;pg=o/wp&amp;erro=t",
     "origem": "prefeitura"
    },
    {
-    "texto": "LGPD  Lei Geral de Proteção de Dados",
-    "url": "https://www.santanadoparaiso.mg.gov.br/detalhe-da-materia/info/148680/lgpd",
+    "texto": "LGPD Lei Geral de Proteção de Dados",
+    "url": "https://www.santanadoparaiso.mg.gov.br/detalhe-da-materia/info/148680/lgpd/",
     "origem": "prefeitura"
    },
    {
-    "texto": "Instruções Normativas  Normas e instruções da controladoria",
-    "url": "https://www.santanadoparaiso.mg.gov.br/legislacao/tipo/29/instrucao-normativa",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "LDO  Lei de Diretrizes Orçamentárias",
+    "texto": "LDO Lei de Diretrizes Orçamentárias",
     "url": "https://santanadoparaiso.mg.gov.br/legislacao/assunto/2/lei-de-diretrizes-orcamentarias--ldo",
     "origem": "prefeitura"
    },
    {
-    "texto": "PPA  Plano Plurianual da gestão municipal",
+    "texto": "PPA Plano Plurianual da gestão municipal",
     "url": "https://santanadoparaiso.mg.gov.br/legislacao/assunto/1/plano-plurianual--ppa",
     "origem": "prefeitura"
    },
    {
-    "texto": "LOA  Lei Orçamentária Anual do exercício",
+    "texto": "LOA Lei Orçamentária Anual do exercício",
     "url": "https://santanadoparaiso.mg.gov.br/legislacao/assunto/3/lei-orcamentaria-anual--loa",
     "origem": "prefeitura"
    },
@@ -5429,7 +4803,7 @@
    "https://www.santanadoparaiso.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/santana-do-paraiso": 403
   },
-  "sapl_normas": 1885,
+  "sapl_normas": 1889,
   "classificacao": "SAPL"
  },
  {
@@ -5557,137 +4931,9 @@
   "prefeitura": "https://arcos.mg.gov.br/",
   "leismunicipais": null,
   "plataformas": [
-   "camara:diario-amm",
-   "camara:plone/interlegis",
-   "camara:sapl",
    "prefeitura:leismunicipais"
   ],
   "links": [
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Vereadores e Legislaturas",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/lesgislaturas-da-camara-municipal-de-arcos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/mesa-diretora-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/comissoes-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessão Plenária",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/sessao-plenaria",
-    "origem": "camara"
-   },
-   {
-    "texto": "Proposições",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/materias-legislativas-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Atas",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/atas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Pautas",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/pautas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Audiências Públicas",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/audiencias-publicas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Ordem do dia",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/ordem-do-dia",
-    "origem": "camara"
-   },
-   {
-    "texto": "Projetos de Lei em Trâmite",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/projetos-de-lei-em-tramite",
-    "origem": "camara"
-   },
-   {
-    "texto": "Ofícios",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/oficios",
-    "origem": "camara"
-   },
-   {
-    "texto": "Requerimentos",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/requerimentos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Julgamento de Contas",
-    "url": "https://www.arcos.mg.leg.br/processo-legislativo/julgamento-de-contas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis",
-    "url": "https://www.arcos.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Projetos de Lei e Matérias Legislativas",
-    "url": "https://www.arcos.mg.leg.br/leis/materias-legislativa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis e Normas Jurídicas",
-    "url": "https://www.arcos.mg.leg.br/leis/normas-juridicas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Referência",
-    "url": "https://www.arcos.mg.leg.br/leis/referencia",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Ordinária",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-municipal/lei-ordinaria",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Complementar",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-municipal/lei-complementar",
-    "origem": "camara"
-   },
-   {
-    "texto": "Decretos Legislativos",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-municipal/decretos-legislativos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Resolução",
-    "url": "https://www.arcos.mg.leg.br/leis/lei-municipal/resolucao",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Federal",
-    "url": "https://www4.planalto.gov.br/legislacao",
-    "origem": "camara"
-   },
    {
     "texto": "Legislações",
     "url": "https://arcos.mg.gov.br/transparencia/legislacoes",
@@ -5715,7 +4961,7 @@
    "https://www.arcos.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/arcos": 403
   },
-  "sapl_normas": 4867,
+  "sapl_normas": 4869,
   "classificacao": "SAPL"
  },
  {
@@ -5738,7 +4984,7 @@
    "https://prefeiturasaogotardo.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/sao-gotardo": 403
   },
-  "sapl_normas": 2112,
+  "sapl_normas": 2133,
   "classificacao": "SAPL"
  },
  {
@@ -5785,11 +5031,6 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "Secretaria de Serviços Públicos e Transporte Interno          .     Vanderlei Si",
-    "url": "https://www.andradas.mg.gov.br/prefeitura/detalhe-departamento/7/servicos-publicos-e-transporte-interno-/",
-    "origem": "prefeitura"
-   },
-   {
     "texto": "Lei Geral de Proteção de Dados",
     "url": "https://www.andradas.mg.gov.br/lgpd/",
     "origem": "prefeitura"
@@ -5801,7 +5042,7 @@
    "https://www.andradas.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/andradas": 403
   },
-  "sapl_normas": 1030,
+  "sapl_normas": 1050,
   "classificacao": "SAPL"
  },
  {
@@ -5880,18 +5121,28 @@
     "origem": "camara"
    },
    {
-    "texto": "“RECONHECIMENTO E APLAUSOS À DRA. DANIELLE ARAÚJO DE SOUZA”.",
-    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/a4967187-064d-4ab4-b271-eefb339fd688",
+    "texto": "ESTIMA A RECEITA E FIXA A DESPESA DO MUNICÍPIO PARA O EXERCÍCIO FINANCEIRO DE 20",
+    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/0b84da95-7513-4f97-897f-76fcc2a6d0fa",
     "origem": "camara"
    },
    {
-    "texto": "INDICA AO PODER EXECUTIVO A ADOÇÃO DE PROVIDÊNCIAS PARA A REALIZAÇÃO DE SERVIÇOS",
-    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/d388a28d-8a8c-478d-a3d2-5e55a6877fb7",
+    "texto": "DISPÕE SOBRE ALTERAÇÃO DA LEI 1827 , DE 11 DE SETEMBRO DE 2026, LEI DE DIRETRIZE",
+    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/c2025a5c-c291-4999-9293-3c18c7018542",
     "origem": "camara"
    },
    {
-    "texto": "“IMPLANTAÇÃO DE SEMÁFORO E DE FAIXA DE PEDESTRE NO CRUZAMENTO DA AVENIDA CARLYLE",
-    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/f5fc2de0-ea09-40ee-93c0-8ef926cd7934",
+    "texto": "&#039;&#039;DISPÕE SOBRE ALTERAÇÃO, DA LEI N°1.802 DE 30 DE DEZEMBRO DE 2025-PLA",
+    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/5867eec5-5b22-492c-8e4b-2251acfa3f26",
+    "origem": "camara"
+   },
+   {
+    "texto": "“DISPÕE SOBRE ALTERAÇÃO DA LEI Nº 1.801 DE 30 DE DEZEMBRO DE 2025 – LEI ORÇAMENT",
+    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/21156727-c4d8-4c05-b81c-cb2d1fb92f69",
+    "origem": "camara"
+   },
+   {
+    "texto": "Acrescenta dotação orçamentária ao Projeto de Lei nº 044/2026, que estima a rece",
+    "url": "https://www.camaraalmenara.mg.gov.br/legislativo/proposicao/9afe0aae-442a-4dc6-8f6c-543ab83b0b61",
     "origem": "camara"
    },
    {
@@ -5957,6 +5208,11 @@
    {
     "texto": "Decreto Estadual 45969",
     "url": "https://www.almg.gov.br/legislacao-mineira/texto/DEC/45969/2012/",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "16/12/2026       A Igreja da Mãozinha agora é Patrimônio Histórico de Almenara  ",
+    "url": "https://www.almenara.mg.gov.br/noticia/detalhe/2403",
     "origem": "prefeitura"
    },
    {
@@ -6060,6 +5316,11 @@
     "texto": "LDO - Lei de Diretrizes Orçamentarias",
     "url": "https://www.salinas.mg.gov.br/portal/leis_decretos/1/0/0/0/71/0/0/0/0/0/0/0/0/0/0/0/0/0/A/data-decrescente-numero-decrescente/simples",
     "origem": "prefeitura"
+   },
+   {
+    "texto": "IFNMG     Descrição curta O Instituto Federal do Norte de Minas, oferece atualme",
+    "url": "https://www.salinas.mg.gov.br/portal/turismo/0/9/724/ifnmg",
+    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -6133,23 +5394,13 @@
     "origem": "prefeitura"
    },
    {
-    "texto": "LEI MUNICIPAL Nº 2.686 DE 30 DE NOVEMBRO DE 2026",
-    "url": "https://pmcapelinha.mg.gov.br/lei-municipal-no-2-686-de-30-de-novembro-de-2026/",
+    "texto": "DECRETO Nº 322 DE 23 DE DEZEMBRO DE 2026",
+    "url": "https://pmcapelinha.mg.gov.br/decreto-no-322-de-23-de-dezembro-de-2026/",
     "origem": "prefeitura"
    },
    {
-    "texto": "LEI MUNICIPAL Nº 2.687 DE 30 DE NOVEMBRO DE 2026",
-    "url": "https://pmcapelinha.mg.gov.br/lei-municipal-no-2-687-de-30-de-novembro-de-2026/",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "LEI MUNICIPAL Nº 2.688 DE 30 DE NOVEMBRO DE 2026",
-    "url": "https://pmcapelinha.mg.gov.br/lei-municipal-no-2-688-de-30-de-novembro-de-2026/",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "LEI MUNICIPAL Nº 2.689 DE 30 DE NOVEMBRO DE 2026",
-    "url": "https://pmcapelinha.mg.gov.br/lei-municipal-no-2-689-de-30-de-novembro-de-2026/",
+    "texto": "DECRETO Nº 321 DE 23 DE DEZEMBRO DE 2026",
+    "url": "https://pmcapelinha.mg.gov.br/decreto-no-321-de-23-de-dezembro-de-2026/",
     "origem": "prefeitura"
    }
   ],
@@ -6205,21 +5456,28 @@
   "populacao": 39160,
   "sapl": "sapl.viscondedoriobranco.mg.leg.br",
   "camara": "https://www.viscondedoriobranco.mg.leg.br",
-  "prefeitura": null,
+  "prefeitura": "https://www.viscondedoriobranco.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [],
-  "links": [],
+  "links": [
+   {
+    "texto": "Decretos",
+    "url": "https://www.viscondedoriobranco.mg.gov.br/decretos.php",
+    "origem": "prefeitura"
+   },
+   {
+    "texto": "Leis",
+    "url": "https://www.viscondedoriobranco.mg.gov.br/leis.php",
+    "origem": "prefeitura"
+   }
+  ],
   "tentativas": {
    "https://sapl.viscondedoriobranco.mg.leg.br": 200,
    "https://www.viscondedoriobranco.mg.leg.br": 200,
-   "https://www.viscondedoriobranco.mg.gov.br": 403,
-   "https://viscondedoriobranco.mg.gov.br": 403,
-   "https://www.pmviscondedoriobranco.mg.gov.br": "erro: URLError",
-   "https://www.prefeituraviscondedoriobranco.mg.gov.br": "erro: URLError",
-   "https://prefeituraviscondedoriobranco.mg.gov.br": "erro: URLError",
+   "https://www.viscondedoriobranco.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/visconde-do-rio-branco": 403
   },
-  "sapl_normas": 1515,
+  "sapl_normas": 1519,
   "classificacao": "SAPL"
  },
  {
@@ -6416,7 +5674,7 @@
    "https://prefeituraiturama.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/iturama": 403
   },
-  "sapl_normas": 9506,
+  "sapl_normas": 9601,
   "classificacao": "SAPL"
  },
  {
@@ -6480,7 +5738,7 @@
   "nome": "Jaíba",
   "populacao": 37660,
   "sapl": null,
-  "camara": "https://jaiba.mg.leg.br",
+  "camara": null,
   "prefeitura": null,
   "leismunicipais": null,
   "plataformas": [],
@@ -6491,7 +5749,12 @@
    "https://sapl.camarajaiba.mg.gov.br": "erro: URLError",
    "https://sapl.jaiba.mg.gov.br": "erro: URLError",
    "https://www.jaiba.mg.leg.br": 525,
-   "https://jaiba.mg.leg.br": 200,
+   "https://jaiba.mg.leg.br": 404,
+   "https://www.cmjaiba.mg.gov.br": "erro: URLError",
+   "https://www.camarajaiba.mg.gov.br": "erro: URLError",
+   "https://cmjaiba.mg.gov.br": "erro: URLError",
+   "https://camarajaiba.mg.gov.br": "erro: URLError",
+   "https://www.camaradejaiba.mg.gov.br": "erro: URLError",
    "https://www.jaiba.mg.gov.br": 403,
    "https://jaiba.mg.gov.br": 403,
    "https://www.pmjaiba.mg.gov.br": "erro: URLError",
@@ -6499,7 +5762,7 @@
    "https://prefeiturajaiba.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/jaiba": 403
   },
-  "classificacao": "site próprio"
+  "classificacao": "não encontrado"
  },
  {
   "codigo_ibge": "3141108",
@@ -6509,8 +5772,138 @@
   "camara": "https://www.matozinhos.mg.leg.br",
   "prefeitura": null,
   "leismunicipais": null,
-  "plataformas": [],
-  "links": [],
+  "plataformas": [
+   "camara:cespro/ipm",
+   "camara:plone/interlegis",
+   "camara:sapl"
+  ],
+  "links": [
+   {
+    "texto": "Câmara de Matozinhos   PODER LEGISLATIVO MUNICIPAL - MG",
+    "url": "https://www.matozinhos.mg.leg.br",
+    "origem": "camara"
+   },
+   {
+    "texto": "Vereadores da 19ª Legislatura - 2021 ~ 2024",
+    "url": "https://www.matozinhos.mg.leg.br/institucional/fotos/vereadores-da-19a-legislatura-2021-2024",
+    "origem": "camara"
+   },
+   {
+    "texto": "Processo Legislativo",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo",
+    "origem": "camara"
+   },
+   {
+    "texto": "Legislaturas",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/legislaturas-1",
+    "origem": "camara"
+   },
+   {
+    "texto": "Mesa Diretora",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/mesa-diretora-1",
+    "origem": "camara"
+   },
+   {
+    "texto": "Comissões",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/comissoes-1",
+    "origem": "camara"
+   },
+   {
+    "texto": "Matérias Legislativas",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/materias-legislativas-1",
+    "origem": "camara"
+   },
+   {
+    "texto": "Sessão Plenária e Ata de Sessão",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/sessao-plenaria-e-ata-de-sessao",
+    "origem": "camara"
+   },
+   {
+    "texto": "Relatório das Atividades Legislativas dos Parlamentares - 2025",
+    "url": "https://www.matozinhos.mg.leg.br/processo-legislativo/relatorio-das-atividades-legislativas-dos-parlamentares-2025",
+    "origem": "camara"
+   },
+   {
+    "texto": "Leis",
+    "url": "https://www.matozinhos.mg.leg.br/leis",
+    "origem": "camara"
+   },
+   {
+    "texto": "Lei Orgânica Municipal",
+    "url": "https://cespro.com.br/visualizarDiploma.php?cdMunicipio=3343&amp;cdDiploma=9999",
+    "origem": "camara"
+   },
+   {
+    "texto": "Consulta à legislação municipal",
+    "url": "https://matozinhos.cespro.com.br/",
+    "origem": "camara"
+   },
+   {
+    "texto": "Consulta à legislação estadual",
+    "url": "https://www.almg.gov.br/atividade-parlamentar/leis/legislacao-mineira",
+    "origem": "camara"
+   },
+   {
+    "texto": "Consulta à legislação federal",
+    "url": "http://www.planalto.gov.br/legislacao",
+    "origem": "camara"
+   },
+   {
+    "texto": "Assembleia Legislativa",
+    "url": "https://www.almg.gov.br/",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/16",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/2",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/3",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/1",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/21",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/15",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/17",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/19",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/20",
+    "origem": "camara"
+   },
+   {
+    "texto": "",
+    "url": "https://sapl.matozinhos.mg.leg.br/parlamentar/6",
+    "origem": "camara"
+   }
+  ],
   "tentativas": {
    "https://sapl.matozinhos.mg.leg.br": 200,
    "https://www.matozinhos.mg.leg.br": 200,
@@ -6567,97 +5960,97 @@
     "origem": "camara"
    },
    {
-    "texto": "IDEIAS LEGISLATIVAS",
+    "texto": "Ideias Legislativas",
     "url": "https://www.porteirinha.mg.leg.br/ideia-legislativa",
     "origem": "camara"
    },
    {
-    "texto": "19 NOV 2025     FORMULÁRIO DE ATUALIZAÇÃO DA LEI ORGÂNICA    FORMULÁRIO DE ATUAL",
+    "texto": "Sessões legislativas",
+    "url": "https://www.porteirinha.mg.leg.br/sessoes-plenarias",
+    "origem": "camara"
+   },
+   {
+    "texto": "19/11/2025  FORMULÁRIO DE ATUALIZAÇÃO DA LEI ORGÂNICA  Ler notícia",
     "url": "https://www.porteirinha.mg.leg.br/noticia/formulario-de-atualizacao-da-lei-organica",
     "origem": "camara"
    },
    {
-    "texto": "Ver todas as legislações",
+    "texto": "Apreciação de Contas do Legislativo - TCE MG  ›",
+    "url": "https://www.porteirinha.mg.leg.br/transparencia/apreciacao-contas-legislativo",
+    "origem": "camara"
+   },
+   {
+    "texto": "Consultar legislação  Ver todas   ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacoes?ver_todos=1",
     "origem": "camara"
    },
    {
-    "texto": "Resoluções   162 documentos",
-    "url": "https://www.porteirinha.mg.leg.br/legislacoes?q=&amp;id_tipo=2&amp;remissao=&amp;legislatura=&amp;numero=&amp;ano=&amp;mes=&amp;periodo_inicial=&amp;periodo_final=&amp;autoria_vereador=&amp;autoria_prefeito=&amp;autoria_comissao=&amp;autoria=",
+    "texto": "162  Resoluções",
+    "url": "https://www.porteirinha.mg.leg.br/legislacoes?q=resolu%C3%A7%C3%A3o",
     "origem": "camara"
    },
    {
-    "texto": "Decretos   0 documentos",
-    "url": "https://www.porteirinha.mg.leg.br/legislacoes?q=&amp;id_tipo=55&amp;remissao=&amp;legislatura=&amp;numero=&amp;ano=&amp;mes=&amp;periodo_inicial=&amp;periodo_final=&amp;autoria_vereador=&amp;autoria_prefeito=&amp;autoria_comissao=&amp;autoria=",
+    "texto": "0  Decretos",
+    "url": "https://www.porteirinha.mg.leg.br/legislacoes?q=decreto",
     "origem": "camara"
    },
    {
-    "texto": "Lei Ordinária Nº 1.887, de 25 de julho de 2017   25/07/2027 · Lei Ordinária     ",
+    "texto": "Lei Ordinária Nº 1.887, de 25 de julho de 2017  25/07/2027    ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/1033",
     "origem": "camara"
    },
    {
-    "texto": "Lei Ordinária Nº 1.271, de 3 de junho de 2026   03/06/2026 · Lei Ordinária     P",
+    "texto": "Lei Ordinária Nº 1.271, de 3 de junho de 2026  03/06/2026    ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/363",
     "origem": "camara"
    },
    {
-    "texto": "Resolução Nº 122, de 8 de maio de 2026   08/05/2026 · Resolução     Publicado",
+    "texto": "Resolução Nº 122, de 8 de maio de 2026  08/05/2026    ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/776",
     "origem": "camara"
    },
    {
-    "texto": "Lei Nº 2.386, de 30 de dezembro de 2025   30/12/2025 · Lei     Publicado",
+    "texto": "Lei Nº 2.386, de 30 de dezembro de 2025  30/12/2025    ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/231",
     "origem": "camara"
    },
    {
-    "texto": "Resolução Nº 295, de 24 de dezembro de 2025   24/12/2025 · Resolução     Publica",
+    "texto": "Resolução Nº 295, de 24 de dezembro de 2025  24/12/2025    ›",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/316",
     "origem": "camara"
    },
    {
-    "texto": "Lei Ordinária Nº 2.203, de 11 de abril de 2023   11/04/2023       Lei Ordinária ",
+    "texto": "Lei Ordinária Nº 2.203, de 11 de abril de 2023  11/04/2023 · 271 visualizações  ",
     "url": "https://www.porteirinha.mg.leg.br/legislacao/23",
     "origem": "camara"
    },
    {
-    "texto": "23   Produção Legislativa em 2026",
-    "url": "https://www.porteirinha.mg.leg.br/proposicoes?ano=2026",
+    "texto": "Projeto de Lei Legislativo Nº 45/2026  DENOMINA-SE &quot;JOAQUIM SOARES FILHO&qu",
+    "url": "https://www.porteirinha.mg.leg.br/proposicao/33",
     "origem": "camara"
    },
    {
-    "texto": "5   Comissões ativas",
-    "url": "https://www.porteirinha.mg.leg.br/comissoes?tipo=&amp;situacao=Ativa&amp;id_legislatura=&amp;periodo_inicial=&amp;periodo_final=&amp;palavra_chave=",
+    "texto": "Projeto de Lei Legislativo Nº 44/2026  DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO",
+    "url": "https://www.porteirinha.mg.leg.br/proposicao/32",
     "origem": "camara"
    },
    {
-    "texto": "Projeto de Lei Executivo Nº 30/2026   AUTORIZA O PODER EXECUTIVO A ABERTURA DE C",
-    "url": "https://www.porteirinha.mg.leg.br/proposicao/30",
+    "texto": "Projeto de Lei Legislativo Nº 43/2026  DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO",
+    "url": "https://www.porteirinha.mg.leg.br/proposicao/31",
     "origem": "camara"
    },
    {
-    "texto": "Projeto de Lei Executivo Nº 29/2026   ALTERA DISPOSITIVOS DA LEI ORDINÁRIA Nº 2.",
-    "url": "https://www.porteirinha.mg.leg.br/proposicao/29",
+    "texto": "Todos os vereadores  ›",
+    "url": "https://www.porteirinha.mg.leg.br/vereadores?legislatura=2",
     "origem": "camara"
    },
    {
-    "texto": "Projeto de Lei Executivo Nº 27/2026   AUTORIZA O PODER EXECUTIVO A ABERTURA DE C",
-    "url": "https://www.porteirinha.mg.leg.br/proposicao/28",
-    "origem": "camara"
-   },
-   {
-    "texto": "Ver todos",
+    "texto": "Consultar mapa completo  ›",
     "url": "https://www.porteirinha.mg.leg.br/gps-legislativo",
     "origem": "camara"
    },
    {
-    "texto": "Comissões   Comissões permanentes e temporárias do legislativo",
-    "url": "https://www.porteirinha.mg.leg.br/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas   Projetos de lei, indicações, requerimentos e moções",
+    "texto": "Matérias legislativas",
     "url": "https://www.porteirinha.mg.leg.br/proposicoes",
     "origem": "camara"
    },
@@ -6685,11 +6078,6 @@
     "texto": "Lei Paulo Gustavo",
     "url": "https://www.porteirinha.mg.gov.br/transparencia/lei-paulo-gustavo",
     "origem": "prefeitura"
-   },
-   {
-    "texto": "",
-    "url": "https://www.porteirinha.mg.gov.br/noticias/torneio-de-volei-2026-categoria-feminina-conhece-suas-campeas",
-    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -6711,137 +6099,8 @@
   "camara": "https://www.sarzedo.mg.leg.br",
   "prefeitura": null,
   "leismunicipais": null,
-  "plataformas": [
-   "camara:plone/interlegis",
-   "camara:sapl"
-  ],
-  "links": [
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/materias-legislativas/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/sessoes-plenarias",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Bigode do Riacho da Mata",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/bigode-do-riacho-da-mata",
-    "origem": "camara"
-   },
-   {
-    "texto": "Dani do Topa Tudo",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/dani-do-topa-tudo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Estevam do América",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/estevam-do-america",
-    "origem": "camara"
-   },
-   {
-    "texto": "Gaby Valeska",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/gaby-valeska",
-    "origem": "camara"
-   },
-   {
-    "texto": "Marquinho da Civil",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/marquinho-da-civil",
-    "origem": "camara"
-   },
-   {
-    "texto": "Pastor Edmilson",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/pastor-edmilson",
-    "origem": "camara"
-   },
-   {
-    "texto": "Rodrigo Antônio Ferretti ( Ferretti )",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/rodrigo-antonio-ferretti-ferretti",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sargento Gilberto",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/sargento-gilberto",
-    "origem": "camara"
-   },
-   {
-    "texto": "Zu",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/parlamentares/zu",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/sessoes-plenarias-1",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.sarzedo.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis",
-    "url": "https://www.sarzedo.mg.leg.br/leis",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Municipais",
-    "url": "https://www.sarzedo.mg.leg.br/leis/leis-municipais",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal",
-    "url": "https://www.sarzedo.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Complementares",
-    "url": "https://www.sarzedo.mg.leg.br/leis/leis-complementares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Decretos",
-    "url": "https://www.sarzedo.mg.leg.br/leis/decretos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Moções",
-    "url": "https://www.sarzedo.mg.leg.br/leis/mocoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Resoluções",
-    "url": "https://www.sarzedo.mg.leg.br/leis/resolucoes",
-    "origem": "camara"
-   }
-  ],
+  "plataformas": [],
+  "links": [],
   "tentativas": {
    "https://sapl.sarzedo.mg.leg.br": 200,
    "https://www.sarzedo.mg.leg.br": 200,
@@ -6852,7 +6111,7 @@
    "https://prefeiturasarzedo.mg.gov.br": "erro: URLError",
    "https://leismunicipais.com.br/prefeitura/mg/sarzedo": 403
   },
-  "sapl_normas": 1751,
+  "sapl_normas": 1761,
   "classificacao": "SAPL"
  },
  {
@@ -6863,136 +6122,8 @@
   "camara": "https://www.piumhi.mg.leg.br",
   "prefeitura": "https://prefeiturapiumhi.mg.gov.br/",
   "leismunicipais": null,
-  "plataformas": [
-   "camara:plone/interlegis",
-   "camara:sapl"
-  ],
+  "plataformas": [],
   "links": [
-   {
-    "texto": "Escola Legislativa",
-    "url": "https://www.piumhi.mg.leg.br/institucional/escola-legislativa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Galeria de Legislaturas",
-    "url": "http://legislaturas.camarapiumhi.mg.gov.br/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Processo Legislativo",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/parlamentar",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Sessões Plenárias",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/teste",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/legislacao-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei de Diretrizes Orçamentárias - LDO",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/lei-de-diretrizes-orcamentarias-ldo",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orçamentária Anual - LOA",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/lei-orcamentaria-anual-loa",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgânica Municipal - LOM",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/lei-organica",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno -RI",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/regimento-interno",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Estadual",
-    "url": "https://www.almg.gov.br/consulte/legislacao/index.html",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Federal",
-    "url": "http://www4.planalto.gov.br/legislacao/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Documentos Administrativos",
-    "url": "https://www.piumhi.mg.leg.br/processo-legislativo/copy_of_materias-legislativas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Constituiçao Federal de 1988",
-    "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988",
-    "origem": "camara"
-   },
-   {
-    "texto": "SAPL",
-    "url": "https://sapl.piumhi.mg.leg.br/",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://www.piumhi.mg.leg.br/institucional/noticias/camara-municipal-de-piumhi-divulga-balanco-das-atividades-legislativas-de-outubro",
-    "origem": "camara"
-   },
-   {
-    "texto": "",
-    "url": "https://sapl.piumhi.mg.leg.br/?iframe=0",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei 2103/2012",
-    "url": "https://sapl.piumhi.mg.leg.br/ta/772/text?print",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://piumhi.mg.leg.br/processo-legislativo/parlamentar",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://piumhi.mg.leg.br/processo-legislativo/mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://piumhi.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno (RI)",
-    "url": "https://sapl.piumhi.mg.leg.br/ta/612/text",
-    "origem": "camara"
-   },
    {
     "texto": "DECRETOS",
     "url": "https://transparencia.prefeiturapiumhi.mg.gov.br/decretos/",
@@ -7033,7 +6164,7 @@
    "https://www.prefeiturapiumhi.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/piumhi": 403
   },
-  "sapl_normas": 4743,
+  "sapl_normas": 4758,
   "classificacao": "SAPL"
  },
  {
@@ -7054,16 +6185,6 @@
     "origem": "camara"
    },
    {
-    "texto": "Lei Orgânica",
-    "url": "https://camarananuque.mg.gov.br/legislativo/lei-organica/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Regimento Interno",
-    "url": "https://camarananuque.mg.gov.br/legislativo/regimento-interno/",
-    "origem": "camara"
-   },
-   {
     "texto": "Ex-Presidentes da Câmara",
     "url": "https://camarananuque.mg.gov.br/legislativo/presidentes-da-camara/",
     "origem": "camara"
@@ -7074,28 +6195,18 @@
     "origem": "camara"
    },
    {
-    "texto": "Leis",
-    "url": "https://camarananuque.mg.gov.br/leis/",
+    "texto": "Legislação",
+    "url": "https://camarananuque.mg.gov.br/plenario/",
     "origem": "camara"
    },
    {
-    "texto": "Projeto de Lei",
-    "url": "https://camarananuque.mg.gov.br/plenario/projeto-de-lei/",
+    "texto": "Leis/Decretos",
+    "url": "https://cmnanuque-transparencia.gpecloud.com.br/legislacao/demais-leis",
     "origem": "camara"
    },
    {
-    "texto": "Projetos de Lei 2017",
-    "url": "https://camarananuque.mg.gov.br/plenario/projeto-de-lei/projeto-de-lei-2017/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Projetos de Leis 2018",
-    "url": "https://camarananuque.mg.gov.br/projetos-de-leis-2018/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Projetos de Leis 2019",
-    "url": "https://camarananuque.mg.gov.br/projetos-de-leis-2019/",
+    "texto": "Lei Orgânica",
+    "url": "https://camarananuque.mg.gov.br/legislativo/lei-organica/",
     "origem": "camara"
    },
    {
@@ -7104,23 +6215,18 @@
     "origem": "camara"
    },
    {
-    "texto": "Emendas à Projeto de Lei",
-    "url": "https://camarananuque.mg.gov.br/emendas-a-projeto-de-lei/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Orçamentárias",
-    "url": "https://camarananuque.mg.gov.br/leis-orcamentarias/",
-    "origem": "camara"
-   },
-   {
-    "texto": "2016",
-    "url": "https://camarananuque.mg.gov.br/dispoe-sobre-as-diretrizes-para-a-elaboracao-da-lei-orcamentaria-para-o-exercicio-financeiro-de-2016-e-da-outras-providencias/",
+    "texto": "Regimento Interno",
+    "url": "https://camarananuque.mg.gov.br/legislativo/regimento-interno/",
     "origem": "camara"
    },
    {
     "texto": "Redação, Justiça e Legislação",
     "url": "https://camarananuque.mg.gov.br/redacao-justica-e-legislacao/",
+    "origem": "camara"
+   },
+   {
+    "texto": "Câmara amplia serviços à população e inaugura novas instalações do CAC, Procurad",
+    "url": "https://camarananuque.mg.gov.br/camara-amplia-servicos-a-populacao-e-inaugura-novas-instalacoes-do-cac-procuradoria-da-mulher-e-ouvidoria-legislativa/",
     "origem": "camara"
    },
    {
@@ -7172,7 +6278,7 @@
   "nome": "Araçuaí",
   "populacao": 34297,
   "sapl": "sapl.aracuai.mg.leg.br",
-  "camara": "https://camaradearacuai.mg.gov.br/",
+  "camara": null,
   "prefeitura": "https://www.aracuai.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [],
@@ -7206,7 +6312,7 @@
    "https://www.camaraaracuai.mg.gov.br": "erro: URLError",
    "https://cmaracuai.mg.gov.br": "erro: URLError",
    "https://camaraaracuai.mg.gov.br": "erro: URLError",
-   "https://www.camaradearacuai.mg.gov.br": 200,
+   "https://www.camaradearacuai.mg.gov.br": 403,
    "https://www.aracuai.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/aracuai": 403
   },
@@ -7383,6 +6489,16 @@
     "origem": "camara"
    },
    {
+    "texto": "SESSÃO SOLENE - MEDALHA DO MÉRITO LEGISLATIVO JUIZ GERALDO RODRIGUES DE OLIVEIRA",
+    "url": "https://www.camarataiobeiras.mg.gov.br/index.php?option=com_content&amp;view=article&amp;id=1032:eventocamara-10&amp;catid=10&amp;Itemid=488",
+    "origem": "camara"
+   },
+   {
+    "texto": "SESSÃO SOLENE - MEDALHA LEGISLATIVA COMENDA VEREADOR MARTINHO RÊGO",
+    "url": "https://www.camarataiobeiras.mg.gov.br/index.php?option=com_content&amp;view=article&amp;id=1034:eventocamara-12&amp;catid=10&amp;Itemid=488",
+    "origem": "camara"
+   },
+   {
     "texto": "Ouvidoria do Legislativo",
     "url": "https://falabr.cgu.gov.br/v2/manifestacoes/registrar",
     "origem": "camara"
@@ -7476,6 +6592,11 @@
   ],
   "links": [
    {
+    "texto": "Prefeitura de Guanhães divulga calendário de feriados e pontos facultativos para",
+    "url": "https://www.guanhaes.mg.gov.br/portal/noticias/0/3/898/prefeitura-de-guanhaes-divulga-calendario-de-feriados-e-pontos-facultativos-para-2027",
+    "origem": "prefeitura"
+   },
+   {
     "texto": "Legislação     Clique para selecionar uma modalidade",
     "url": "https://www.guanhaes.mg.gov.br/portal/leis_decretos",
     "origem": "prefeitura"
@@ -7487,7 +6608,7 @@
    },
    {
     "texto": "Edital de Chamamento Público 04/26 - Lei Aldir Blanc     PDF   611,03 KB",
-    "url": "https://www.guanhaes.mg.gov.br/portal/download/arquivos/dsxPL/",
+    "url": "https://www.guanhaes.mg.gov.br/portal/download/arquivos/sKxPL/",
     "origem": "prefeitura"
    }
   ],
@@ -7543,28 +6664,28 @@
     "origem": "camara"
    },
    {
+    "texto": "Câmara aprova novo aporte de R$ 1,5 milhão para Santa Casa   A Casa Legislativa ",
+    "url": "https://www.camaraourofino.mg.gov.br/noticia/1277/camara-aprova-novo-aporte-de-r-15-milhao-para-santa-casa",
+    "origem": "camara"
+   },
+   {
+    "texto": "Aviso de intenção de Compra Direta Art. 75, II, §3º da Lei nº. 14.333/2021. PRC ",
+    "url": "https://www.camaraourofino.mg.gov.br/licitacao/310/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0642026-contratacao-de-empresa-especializada-para-a-elaboracao-de-projeto-de-engenharia-eou-arquitetura-referente-a-ampliacao-da-edificacao-existente-visando-a-construcao-de-predio-anexo-com-tres-pavimentos-com-area-total-estimada-de-800m²-propostas-ate-as-1230-horas-do-dia-23122026",
+    "origem": "camara"
+   },
+   {
     "texto": "Aviso de Dispensa de Licitação conforme Alínea a, Inc. IV do Art. 75 da Lei nº. ",
-    "url": "https://www.camaraourofino.mg.gov.br/licitacao/304/aviso-de-dispensa-de-licitacao-conforme-alinea-a-inc-iv-do-art-75-da-lei-no-143332021-prc-0562026-4a-quarta-revisao-veiculo-chevspin-18l-at-premier-2223-placa-run2j80-a-ser-feito-com-35527km-revisao-para-manter-a-garantia-do-veiculo-data-09112026",
+    "url": "https://www.camaraourofino.mg.gov.br/licitacao/309/aviso-de-dispensa-de-licitacao-conforme-alinea-a-inc-iv-do-art-75-da-lei-no-143332021-prc-0632026-2a-segunda-revisao-virtus-exclusive-14t-placa-uaa1c55-2626-a-ser-feito-com-10000-km-revisao-para-manter-a-garantia-do-veiculo-data-11122026",
     "origem": "camara"
    },
    {
     "texto": "Aviso de intenção de Compra Direta Art. 75, II, §3º da Lei nº. 14.333/2021. PRC ",
-    "url": "https://www.camaraourofino.mg.gov.br/licitacao/303/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0552026-botijao-de-gas-de-cozinha-glp-13-kg-propostas-ate-as-0700-horas-do-dia-11112026",
+    "url": "https://www.camaraourofino.mg.gov.br/licitacao/307/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0612026-contratacao-de-assinatura-de-plataforma-de-inteligencia-artificial-plano-profissional-propostas-ate-as-0700-horas-do-dia-14122026",
     "origem": "camara"
    },
    {
     "texto": "Aviso de intenção de Compra Direta Art. 75, II, §3º da Lei nº. 14.333/2021. PRC ",
-    "url": "https://www.camaraourofino.mg.gov.br/licitacao/302/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0542026-servicos-de-telefonia-movel-pessoal-propostas-ate-as-0700-horas-do-dia-03112026",
-    "origem": "camara"
-   },
-   {
-    "texto": "Aviso de intenção de Compra Direta Art. 75, II, §3º da Lei nº. 14.333/2021. PRC ",
-    "url": "https://www.camaraourofino.mg.gov.br/licitacao/301/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0532026-contratacao-de-sistemas-claude-code-e-capcut-propostas-ate-as-0700-horas-do-dia-28102026",
-    "origem": "camara"
-   },
-   {
-    "texto": "Aviso de intenção de Compra Direta Art. 75, II, §3º da Lei nº. 14.333/2021. PRC ",
-    "url": "https://www.camaraourofino.mg.gov.br/licitacao/299/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0522026-aquisicao-impressoras-multifuncional-propostas-ate-as-0700-horas-do-dia-27102026",
+    "url": "https://www.camaraourofino.mg.gov.br/licitacao/306/aviso-de-intencao-de-compra-direta-art-75-ii-3o-da-lei-no-143332021-prc-0592026-aquisicao-de-tanquinho-semiautomatico-com-capacidade-minima-de-20-kg-propostas-ate-as-0700-horas-do-dia-14122026",
     "origem": "camara"
    },
    {
@@ -7587,7 +6708,7 @@
    "https://www.ourofino.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/ouro-fino": 403
   },
-  "sapl_normas": 4790,
+  "sapl_normas": 4825,
   "classificacao": "SAPL"
  },
  {
@@ -7595,7 +6716,7 @@
   "nome": "Brasília de Minas",
   "populacao": 32025,
   "sapl": null,
-  "camara": "https://brasiliademinas.mg.leg.br/",
+  "camara": "https://brasiliademinas.mg.leg.br",
   "prefeitura": "https://www.brasiliademinas.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
@@ -7684,48 +6805,48 @@
     "origem": "camara"
    },
    {
-    "texto": "Matéria   24/11/2026     Concede o Título de Cidadão Honorário de Brasília de Mi",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=239",
+    "texto": "Emenda   22/12/2026     Emenda supressiva e modificativa ao Projeto de Lei para ",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=254",
     "origem": "camara"
    },
    {
-    "texto": "Matéria   24/11/2026     Concede o título de Cidadã Honorária de Brasília de Min",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=240",
+    "texto": "Projeto de Lei   21/12/2026     Dispõe sobre a abertura de Crédito Adicional Esp",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=253",
     "origem": "camara"
    },
    {
-    "texto": "Matéria   23/11/2026     Concede o Título de Cidadão Honorário de Brasília de Mi",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=235",
+    "texto": "Matéria   21/12/2026     Ata da 41ª Sessão Ordinária de 2026 da Câmara Municipal",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=252",
     "origem": "camara"
    },
    {
-    "texto": "Requerimento   23/11/2026     Solicita reunião com servidores da educação para p",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=233",
+    "texto": "Requerimento   18/12/2026     Requer informações sobre a retirada de servidora d",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=250",
     "origem": "camara"
    },
    {
-    "texto": "Projeto de Lei   23/11/2026     Altera a Lei nº 1.800, de 15 de outubro de 2009,",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=229",
+    "texto": "Emenda   18/12/2026     Emenda modificativa ao Projeto de Lei Complementar nº 72",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=251",
     "origem": "camara"
    },
    {
-    "texto": "Requerimento   23/11/2026     Requer a continuidade da manutenção das Ruas dos B",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=232",
+    "texto": "Requerimento   18/12/2026     Requer o encaminhamento da prestação de contas da ",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=249",
     "origem": "camara"
    },
    {
-    "texto": "Matéria   23/11/2026     Concede o Título de Cidadão Honorário de Brasília de Mi",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=236",
+    "texto": "Projeto de Lei   15/12/2026     Denomina a Rua 06, localizada no Bairro Nova Bra",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=246",
     "origem": "camara"
    },
    {
-    "texto": "Requerimento   23/11/2026     Solicita informações sobre a extensão e o custo pa",
-    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=238",
+    "texto": "Projeto de Lei   15/12/2026     Altera a Lei Municipal nº 2.348/2025, dispondo s",
+    "url": "https://brasiliademinas.mg.leg.br/materias/?sapl_id=247",
     "origem": "camara"
    },
    {
     "texto": "Ver Detalhes",
-    "url": "https://brasiliademinas.mg.leg.br/sessoes/?sapl_id=35",
+    "url": "https://brasiliademinas.mg.leg.br/sessoes/?sapl_id=43",
     "origem": "camara"
    },
    {
@@ -7749,7 +6870,8 @@
    "https://sapl.cmbrasiliademinas.mg.gov.br": "erro: URLError",
    "https://sapl.camarabrasiliademinas.mg.gov.br": "erro: URLError",
    "https://sapl.brasiliademinas.mg.gov.br": "erro: URLError",
-   "https://www.brasiliademinas.mg.leg.br": 200,
+   "https://www.brasiliademinas.mg.leg.br": "erro: URLError",
+   "https://brasiliademinas.mg.leg.br": 200,
    "https://www.brasiliademinas.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/brasilia-de-minas": 403
   },
@@ -7850,56 +6972,8 @@
   "camara": "https://www.pompeu.mg.leg.br",
   "prefeitura": null,
   "leismunicipais": null,
-  "plataformas": [
-   "camara:plone/interlegis"
-  ],
-  "links": [
-   {
-    "texto": "Carlos Drummond",
-    "url": "https://www.pompeu.mg.leg.br/processo-legislativo/parlamentares",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei de Acesso à Informação",
-    "url": "http://www.acessoainformacao.gov.br/assuntos/conheca-seu-direito/a-lei-de-acesso-a-informacao",
-    "origem": "camara"
-   },
-   {
-    "texto": "TV Legislativa",
-    "url": "https://www.pompeu.mg.leg.br/institucional/videos",
-    "origem": "camara"
-   },
-   {
-    "texto": "Rádio Legislativa",
-    "url": "https://www.pompeu.mg.leg.br/institucional/audios/view",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.pompeu.mg.leg.br/processo-legislativo/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://www.pompeu.mg.leg.br/processo-legislativo/@@mesa-diretora",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://www.pompeu.mg.leg.br/processo-legislativo/comissoes",
-    "origem": "camara"
-   },
-   {
-    "texto": "Lei Orgância Municipal",
-    "url": "https://www.pompeu.mg.leg.br/leis/lei-organica-municipal",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislação Municipal",
-    "url": "https://www.pompeu.mg.leg.br/leis/legislacao-municipal",
-    "origem": "camara"
-   }
-  ],
+  "plataformas": [],
+  "links": [],
   "tentativas": {
    "https://sapl.pompeu.mg.leg.br": 200,
    "https://www.pompeu.mg.leg.br": 200,
@@ -7979,12 +7053,12 @@
    },
    {
     "texto": "Leis Municipais",
-    "url": "https://leismunicipais.com.br/prefeitura/mg/alem-paraiba?o=&q=&types=28",
+    "url": "https://leismunicipais.com.br/prefeitura/mg/alem-paraiba?o=&amp;q=&amp;types=28",
     "origem": "prefeitura"
    },
    {
     "texto": "Decretos Municipais",
-    "url": "https://leismunicipais.com.br/prefeitura/mg/alem-paraiba?o=&q=&types=5",
+    "url": "https://leismunicipais.com.br/prefeitura/mg/alem-paraiba?o=&amp;q=&amp;types=5",
     "origem": "prefeitura"
    },
    {
@@ -8062,7 +7136,13 @@
    "prefeitura:instar",
    "prefeitura:leismunicipais"
   ],
-  "links": [],
+  "links": [
+   {
+    "texto": "Reforma Tributária: Prefeitura de Juatuba orienta contribuintes sobre novas regr",
+    "url": "https://www.juatuba.mg.gov.br/portal/noticias/0/3/809/reforma-tributaria-prefeitura-de-juatuba-orienta-contribuintes-sobre-novas-regras-a-partir-de-2027",
+    "origem": "prefeitura"
+   }
+  ],
   "tentativas": {
    "https://sapl.juatuba.mg.leg.br": "erro: URLError",
    "https://sapl.cmjuatuba.mg.gov.br": "erro: URLError",
@@ -8084,8 +7164,96 @@
   "camara": "https://www.santabarbara.mg.leg.br",
   "prefeitura": null,
   "leismunicipais": null,
-  "plataformas": [],
-  "links": [],
+  "plataformas": [
+   "camara:plone/interlegis"
+  ],
+  "links": [
+   {
+    "texto": "Portal Modelo   O Portal das Casas Legislativas",
+    "url": "https://www.santabarbara.mg.leg.br",
+    "origem": "camara"
+   },
+   {
+    "texto": "Processo Legislativo",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo",
+    "origem": "camara"
+   },
+   {
+    "texto": "Matérias Legislativas",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/materias-legislativas",
+    "origem": "camara"
+   },
+   {
+    "texto": "Sessões Plenárias",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/sessoes-plenarias",
+    "origem": "camara"
+   },
+   {
+    "texto": "Parlamentares",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/parlamentares",
+    "origem": "camara"
+   },
+   {
+    "texto": "Legislaturas",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/legislaturas",
+    "origem": "camara"
+   },
+   {
+    "texto": "Mesa Diretora",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/@@mesa-diretora",
+    "origem": "camara"
+   },
+   {
+    "texto": "Comissões",
+    "url": "https://www.santabarbara.mg.leg.br/processo-legislativo/comissoes",
+    "origem": "camara"
+   },
+   {
+    "texto": "Leis",
+    "url": "https://www.santabarbara.mg.leg.br/leis",
+    "origem": "camara"
+   },
+   {
+    "texto": "Lei Orgânica Municipal",
+    "url": "https://www.santabarbara.mg.leg.br/leis/lei-organica-municipal",
+    "origem": "camara"
+   },
+   {
+    "texto": "Legislação Municipal",
+    "url": "https://www.santabarbara.mg.leg.br/leis/legislacao-municipal",
+    "origem": "camara"
+   },
+   {
+    "texto": "Legislação Estadual",
+    "url": "http://leis.al.uf.leg.br",
+    "origem": "camara"
+   },
+   {
+    "texto": "Legislação Federal",
+    "url": "http://www.planalto.gov.br/legislacao",
+    "origem": "camara"
+   },
+   {
+    "texto": "Assembleia Legislativa",
+    "url": "http://www.al.uf.leg.br",
+    "origem": "camara"
+   },
+   {
+    "texto": "Lei de Acesso à Informação",
+    "url": "http://www.acessoainformacao.gov.br/assuntos/conheca-seu-direito/a-lei-de-acesso-a-informacao",
+    "origem": "camara"
+   },
+   {
+    "texto": "TV Legislativa",
+    "url": "https://www.santabarbara.mg.leg.br/institucional/videos",
+    "origem": "camara"
+   },
+   {
+    "texto": "Rádio Legislativa",
+    "url": "https://www.santabarbara.mg.leg.br/institucional/audios/view",
+    "origem": "camara"
+   }
+  ],
   "tentativas": {
    "https://sapl.santabarbara.mg.leg.br": 200,
    "https://www.santabarbara.mg.leg.br": 200,
@@ -8104,7 +7272,7 @@
   "nome": "Espinosa",
   "populacao": 30443,
   "sapl": null,
-  "camara": "https://camaraespinosa.mg.gov.br",
+  "camara": null,
   "prefeitura": "https://www.espinosa.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [],
@@ -8118,16 +7286,6 @@
     "texto": "Decretos",
     "url": "https://www.espinosa.mg.gov.br/publicacoes?tipo=1",
     "origem": "prefeitura"
-   },
-   {
-    "texto": "Lei nº 2.000/2026   26/11/2026     Sancionada lei que institui o Sistema Municip",
-    "url": "https://www.espinosa.mg.gov.br/publicacao/26-lei-2-000-2026",
-    "origem": "prefeitura"
-   },
-   {
-    "texto": "Lei nº 1.999/2026   11/11/2026     Sancionada lei que denomina trecho da Rua Dom",
-    "url": "https://www.espinosa.mg.gov.br/publicacao/24-lei-1-999-2026",
-    "origem": "prefeitura"
    }
   ],
   "tentativas": {
@@ -8140,7 +7298,8 @@
    "https://www.cmespinosa.mg.gov.br": "erro: URLError",
    "https://www.camaraespinosa.mg.gov.br": 301,
    "https://cmespinosa.mg.gov.br": "erro: URLError",
-   "https://camaraespinosa.mg.gov.br": 200,
+   "https://camaraespinosa.mg.gov.br": 404,
+   "https://www.camaradeespinosa.mg.gov.br": "erro: URLError",
    "https://www.espinosa.mg.gov.br": 200,
    "https://leismunicipais.com.br/prefeitura/mg/espinosa": 403
   },
@@ -8155,49 +7314,11 @@
   "prefeitura": "https://www.claudio.mg.gov.br",
   "leismunicipais": null,
   "plataformas": [
-   "camara:leismunicipais",
-   "camara:plone/interlegis",
-   "camara:sapl",
    "prefeitura:betha",
    "prefeitura:instar",
    "prefeitura:leismunicipais"
   ],
   "links": [
-   {
-    "texto": "SAPL",
-    "url": "https://sapl.claudio.mg.leg.br/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Leis Municipais",
-    "url": "https://leismunicipais.com.br/camara/mg/claudio/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Matérias Legislativas",
-    "url": "https://sapl.claudio.mg.leg.br",
-    "origem": "camara"
-   },
-   {
-    "texto": "Parlamentares",
-    "url": "https://sapl.claudio.mg.leg.br/parlamentar/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Legislaturas",
-    "url": "https://www.claudio.mg.leg.br/processo-legislativo/legislaturas",
-    "origem": "camara"
-   },
-   {
-    "texto": "Mesa Diretora",
-    "url": "https://sapl.claudio.mg.leg.br/mesa-diretora/",
-    "origem": "camara"
-   },
-   {
-    "texto": "Comissões",
-    "url": "https://sapl.claudio.mg.leg.br/comissao/",
-    "origem": "camara"
-   },
    {
     "texto": "Leis Municipais     Clique para acessar",
     "url": "https://leismunicipais.com.br/prefeitura/mg/claudio",
